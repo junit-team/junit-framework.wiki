@@ -1,0 +1,35 @@
+Let's collect suggestions for the upcoming JUnit Lambda here...
+
+## API for Running and Reporting Tests
+
+The API should support:
+- Starting all tests in a given project / folder / class
+- Starting a subset of tests given some filtering criteria
+- Watching the progress of running tests
+- Collecting the result of tests run 
+
+The API might support:
+- Running tests in parallel (where possible)
+- Choose test order so that the latest changes will be tested first (like in JUnit max)
+- Run test conitnuously (triggered by changes in production code or test code)
+
+## Extending JUnit core
+
+There are diverse aspects that could be extended or changed from JUnit's core behaviour:
+- Wrapping single tests or groups of test with some set-up and/or tear-down, like the ExternalResource rule of JUnit 4
+- Have a different way of collecting tests (like in ClasspathSuite)
+- Parse a different file format to specify tests (eg. Fit tests, cucumber tests)
+- Plug in your own test framework to use JUnit's execution and reporting framework
+
+## Use of Latest Java Langugage Features
+
+- Use Lambdas to specify code that should fail with exceptions
+- Use Lambdas to specify hierachies of tests 
+- Use Lambdas to allow test creation on the fly
+- Use Lambdas to allow the creation of expensive test reports only in case of a test failure
+- Use interface default methods for ...
+- Use inherited attributes for ...
+
+## Diverse
+
+- Provide backwards compatibility to JUnit 4 or have a reasonable migration path
