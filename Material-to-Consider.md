@@ -1,7 +1,8 @@
 Let's add existing stuff (like JUnit 4 extensions) that might be valuable input for JUnit Lambda...
 
 ## External Material
-
+- [Quo Vadis JUnit](https://github.com/junit-team/junit/wiki/Quo-Vadis-JUnit)
+  - Started by an open-space session during XP-Days Germany in October 2014
 - [LambdaSpec](https://github.com/ktoso/lambda-spec): RSpec like testing with Java lambdas.
   - [Article on the topic](http://www.blog.project13.pl/index.php/coding/1830/proof-of-concept-lambdaspec-how-testing-will-look-with-java8/)
 - [Jumi](http://jumi.fi/): Parallel test execution by default. Backwards compatible to JUnit.
