@@ -14,12 +14,13 @@ JUnit is a simple framework for writing tests of Java code using Java.
 
 ### Summary
 
-It's better to enable new functionality by creating or augmenting an extension point rather than adding the functionality as a core feature
+It's better to enable new functionality by creating or augmenting an extension point rather than adding the functionality as a core feature.
 
 ### Reasoning
 
 - JUnit has never tried to be a swiss army knife 
 - Third party developers move more quickly than we do
+- Once we create an API, we often cannot easily modify it. Third party libraries can make mistakes and fix them because they have fewer users.
 
 ### Examples
 
@@ -29,7 +30,7 @@ We could have added built in support for things like test names and temporary fo
 
 #### Parameterized tests
 
-This is a counter example. We provided parameterized tests via our own Runner. On the one hand, third parties have been able to re-use the Runner interface to provide their own API for specifying test parameters. On the other hand, a test class has one runner, so you can't use `Parameterized` with one of the Runners provided by Spring.
+This is both an example of what to do and a counter example. We provided parameterized tests via our own Runner. On the one hand, third parties have been able to re-use the Runner interface to provide their own API for specifying test parameters. On the other hand, a test class has one runner, so you can't use `Parameterized` with one of the Runners provided by Spring.
 
 Instead, we could provide extension points to allow third-party developers to specify a strategy for parameterized tests
 
