@@ -6,7 +6,7 @@ This is a work in progress. There are likely things here that people may disagre
 
 # What is JUnit
 
-JUnit is a simple framework for writing tests of Java code using Java.
+JUnit is a simple framework for writing repeatable tests of Java code using Java.
 
 # Principles
 
