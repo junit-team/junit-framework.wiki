@@ -7,6 +7,7 @@ The API should support:
 - Starting a subset of tests given some filtering criteria
 - Watching the progress of running tests
 - Collecting the result of tests run 
+- The registration of more than one SPI (test execution engine)
 
 The API might support:
 - Running tests in parallel (where possible)
@@ -19,7 +20,6 @@ There are diverse aspects that could be extended or changed from JUnit's core be
 - Wrapping single tests or groups of test with some set-up and/or tear-down, like the ExternalResource rule of JUnit 4
 - Have a different way of collecting tests (like in ClasspathSuite)
 - Parse a different file format to specify tests (eg. Fit tests, cucumber tests)
-- Plug in your own test framework to use JUnit's execution and reporting framework
 
 ## Use of Latest Java Langugage Features
 
