@@ -58,3 +58,8 @@ It should be possible to understand how JUnit will treat a class based on readin
 To quote David Saff:
 
 > I have sometimes been in the situation in which someone used a test framework in an extremely clever way that I couldn't find without serious digging. Because of this cleverness, tests failed in ways that looked like they were finding bugs in the production code, or (much worse!) tests passed that should have failed, because it wasn't clear that there was a convention that needed to be followed for the tests to have any meaning at all.
+
+### Examples
+
+- The quote from David was in a thread about supporting meta annotations
+- This has come up when people have proposed adding behavior via package-level annotations
