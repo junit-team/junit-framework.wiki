@@ -1,6 +1,6 @@
 Let's collect suggestions for the upcoming JUnit Lambda here...
 
-## API for Running and Reporting Tests
+## API and SPI for Running and Reporting Tests
 
 The API should support:
 - Starting all tests in a given project / folder / class
@@ -21,7 +21,7 @@ The API might support:
 - Connect test run data with other data like coverage information
 - New tests being dynamically added during the test run (data providers, allowing tests to "queue up" new tests etc) - kcooney
 
-## Extending JUnit core
+## Extending and Modifying  JUnit's standard behaviour
 
 There are diverse aspects that could be extended or changed from JUnit's core behaviour:
 - Wrapping single tests or groups of test with some set-up and/or tear-down, like the ExternalResource rule of JUnit 4
