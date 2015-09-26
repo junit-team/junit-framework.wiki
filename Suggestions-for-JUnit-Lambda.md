@@ -1,8 +1,8 @@
 Let's collect suggestions for the upcoming JUnit Lambda here...
 
-## Code principals
+## Core principals
 
-I think listing some code principles of what JUnit should be and the focus of this project would be good - kcooney
+See the [Core Principals](Core-Principles) wiki.
 
 ## API and SPI for Running and Reporting Tests
 
