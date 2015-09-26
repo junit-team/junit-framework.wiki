@@ -61,8 +61,9 @@ There are diverse aspects that could be extended or changed from JUnit's core be
   - Change base package to 4allow separation between JUnit <= 4 from 5?
 - What JDK versions should be supported?
   - Max version for Android?
-  - Could the Runner API require higher version than JUnit core? 
+  - Could the Runner API require higher version than JUnit core? *wouldn't the core API need to call into the runner API?*
 - Should we consider Jigsaw for modularization?
+  - Jigsaw seems to be designed for the JDK itself, not third-party Libraries.
 - Minimum things to keep from JUnit 4 (maybe only as alternatives to new approaches)
   - @Test
   - @Theory
