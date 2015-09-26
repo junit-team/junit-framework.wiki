@@ -6,13 +6,17 @@ The API should support:
 - Starting all tests in a given project / folder / class
 - Starting a subset of tests given some filtering criteria
 - Watching the progress of running tests
-- Collecting the result of tests run 
+- Collecting the result of tests run with all necessary details (eg Stack trace, source position)
+- Navigation from test result to source (which might or might not be Java code)
+- Controlling test execution from a different process or JVM
+- Stopping test execution midway
 - The registration of more than one SPI (test execution engine)
 
 The API might support:
 - Running tests in parallel (where possible)
 - Choose test order so that the latest changes will be tested first (like in JUnit max)
 - Run test conitnuously (triggered by changes in production code or test code)
+- Connect test run data with other data like coverage information
 
 ## Extending JUnit core
 
