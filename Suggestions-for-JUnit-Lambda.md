@@ -26,7 +26,7 @@ The API might support:
 - Running tests in parallel (where possible)
   - This sounds more important that some things on the "must support" list - kcooney
 - Choose test order so that the latest changes will be tested first (like in JUnit max)
-- Run test conitnuously (triggered by changes in production code or test code)
+- Run test continuously (triggered by changes in production code or test code)
 - Connect test run data with other data like coverage information
 - New tests being dynamically added during the test run (data providers, allowing tests to "queue up" new tests etc) - kcooney
 
