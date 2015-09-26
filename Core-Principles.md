@@ -1,46 +1,58 @@
-# Prefer extension points over features
+# What are Core Principles?
 
-## Summary
+Core principles describe the general philosophy we use when considering adding features or making changes to JUnit.
+
+This is a work in progress. There are likely things here that people may disagree with, and we have violated these principles in the past. Still, it's useful having a place to bounce around ideas of how we decided to evolve JUnit.
+
+# What is JUnit
+
+JUnit is a simple framework for writing tests of Java code using Java.
+
+# Principles
+
+## Prefer extension points over features
+
+### Summary
 
 It's better to enable new functionality by creating or augmenting an extension point rather than adding the functionality as a core feature
 
-## Reasoning
+### Reasoning
 
 - JUnit has never tried to be a swiss army knife 
 - Third party developers move more quickly than we do
 
-## Examples
+### Examples
 
-### Rules
+#### Rules
 
 We could have added built in support for things like test names and temporary folders. Instead, we created extension points (`@Rule` and later `@ClassRule`) and provided the functionality via implementations of those extension points.
 
-### Parameterized tests
+#### Parameterized tests
 
 This is a counter example. We provided parameterized tests via our own Runner. On the one hand, third parties have been able to re-use the Runner interface to provide their own API for specifying test parameters. On the other hand, a test class has one runner, so you can't use `Parameterized` with one of the Runners provided by Spring.
 
 Instead, we could provide extension points to allow third-party developers to specify a strategy for parameterized tests
 
-# It should be hard to write tests that behave differently based on how they are run
+## It should be hard to write tests that behave differently based on how they are run
 
-## Summary
+### Summary
 
-## Reasoning
+### Reasoning
 
 Tests often fail. In fact, it's their raison d'être to fail when there are problems. If a test fails when run in one mode (a build tool) but not in another (IDEs) it makes it hard to debug problems and easy to introduce new failures.
 
-## Examples
+### Examples
 
 - Running tests in an IDE vs a build tool
 - Running all classes in a package vs a test suite vs a single class vs a single method
 
-# Tests should be easy to understand
+## Tests should be easy to understand
 
-## Summary
+### Summary
 
 It should be possible to understand how JUnit will treat a class based on reading the test class (and base class) and looking at the annotations.
 
-## Reasoning
+### Reasoning
 
 To quote David Saff:
 
