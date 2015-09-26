@@ -7,7 +7,7 @@ I think listing some code principles of what JUnit should be and the focus of th
 - Prefer extension points over features
   - JUnit has never tried to be a swiss army knife 
   - Third party developers move more quickly than we do
-  - Examples: consider providing extension points to allow third-party developers to specify a strategy for parameterized tests
+  - Example: consider providing extension points to allow third-party developers to specify a strategy for parameterized tests
 
 ## API and SPI for Running and Reporting Tests
 
