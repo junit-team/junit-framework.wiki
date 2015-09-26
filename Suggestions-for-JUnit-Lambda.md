@@ -31,7 +31,7 @@ There are diverse aspects that could be extended or changed from JUnit's core be
   - parametrization
   - ordering/sorting
   - dependency injection
-  - rule-like objects that act on the ass level and the method level
+  - rule-like objects that act on the class level and the method level
 
 ## Use of Latest Java Langugage Features
 
