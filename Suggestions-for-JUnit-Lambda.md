@@ -1,5 +1,13 @@
 Let's collect suggestions for the upcoming JUnit Lambda here...
 
+## Code principals
+
+I think listing some code principles of what JUnit should be and the focus of this project would be good - kcooney
+
+- Prefer extension points over features
+  - JUnit has never tried to be a swiss army knife 
+  - Third party developers move more quickly than we do
+
 ## API and SPI for Running and Reporting Tests
 
 The API should support:
