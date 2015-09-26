@@ -54,6 +54,15 @@ There are diverse aspects that could be extended or changed from JUnit's core be
 - Use interface default methods for ...
 - Use inherited attributes for ...
 
-## Diverse
+## Diverse 
 
-- Provide backwards compatibility to JUnit 4 or have a reasonable migration path
+- Provide backwards compatibility to JUnit 4 or have a reasonable migration path?
+  - Change base package to 4allow separation between JUnit <= 4 from 5?
+- What JDK versions should be supported?
+  - Max version for Android?
+  - Could the Runner API require higher version than JUnit core? 
+- Should we consider Jigsaw for modularization?
+- Minimum things to keep from JUnit 4 (maybe only as alternatives to new approaches)
+  - @Test
+  - @Theory
+  - Assert.nameYourFavouriteAssertionMethod
