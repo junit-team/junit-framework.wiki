@@ -8,6 +8,11 @@ I think listing some code principles of what JUnit should be and the focus of th
   - JUnit has never tried to be a swiss army knife 
   - Third party developers move more quickly than we do
   - Example: consider providing extension points to allow third-party developers to specify a strategy for parameterized tests
+- it should be hard to write tests that behave differently based on how they are run
+  - IDE vs build tool
+  - All classes in a package vs a test suite vs a single class vs a single method
+- it should be possible to understand how JUnit will treat a class based on reading the test class (and base class) and looking at the annotations
+  - to quote David Saff' "I have sometimes been in the situation in which someone used a test framework in an extremely clever way that I couldn't find without serious digging. Because of this cleverness, tests failed in ways that looked like they were finding bugs in the production code, or (much worse!) tests passed that should have failed, because it wasn't clear that there was a convention that needed to be followed for the tests to have any meaning at all."
 
 ## API and SPI for Running and Reporting Tests
 
