@@ -24,6 +24,11 @@ There are diverse aspects that could be extended or changed from JUnit's core be
 - Wrapping single tests or groups of test with some set-up and/or tear-down, like the ExternalResource rule of JUnit 4
 - Have a different way of collecting tests (like in ClasspathSuite)
 - Parse a different file format to specify tests (eg. Fit tests, cucumber tests)
+- Providing extension points that enable behavior that currently requires a runner
+  - parametrization
+  - ordering/sorting
+  - dependency injection
+  - rule-like objects that act on the ass level and the method level
 
 ## Use of Latest Java Langugage Features
 
