@@ -19,7 +19,7 @@ The API might support:
 - Choose test order so that the latest changes will be tested first (like in JUnit max)
 - Run test conitnuously (triggered by changes in production code or test code)
 - Connect test run data with other data like coverage information
-- New tests being dynamically badded during the test run (data providers, allowing tests to "queue up" new tests etc) - kcooney
+- New tests being dynamically added during the test run (data providers, allowing tests to "queue up" new tests etc) - kcooney
 
 ## Extending JUnit core
 
