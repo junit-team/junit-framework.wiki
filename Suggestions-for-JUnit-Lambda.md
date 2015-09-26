@@ -32,7 +32,7 @@ There are diverse aspects that could be extended or changed from JUnit's core be
   - ordering/sorting
   - dependency injection
   - rule-like objects that act on the class level and the method level
-- life cycle events (ez: allowing an extension to have a long-lived service that stops when it is notified that the test run is ending
+- life cycle events (ex: allowing an extension to have a long-lived service that stops when it is notified that the test run is ending)
 - better support for integration tests - kcooney
   - possibly can be done by third parties if we added support for dependency injection and class/test-run lifecyxlw events
 
