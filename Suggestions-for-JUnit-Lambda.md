@@ -12,6 +12,7 @@ The API should support:
 - Starting a subset of tests given some filtering criteria
 - Watching the progress of running tests
 - Collecting the result of tests run with all necessary details (eg Stack trace, source position)
+  - capture stdout/stderr per test
 - Navigation from test result to source (which might or might not be Java code)
 - Controlling test execution from a different process or JVM
 - Stopping test execution midway
@@ -19,7 +20,8 @@ The API should support:
 
 The API might support:
 - Running tests in parallel (where possible)
-  - This sounds more important that some things on the "must support" list - kcooney
+  - This sounds more important that some things on the "must support" list - kcooney (+1 @ttddyy)
+  - configurable in many details (e.g.: `ParallelComputer` in surefire, not the one in `org.junit.experimental`)
 - Choose test order so that the latest changes will be tested first (like in JUnit max)
 - Run test continuously (triggered by changes in production code or test code)
 - Connect test run data with other data like coverage information
