@@ -12,7 +12,7 @@ The API should support:
 - Starting a subset of tests given some filtering criteria
 - Watching the progress of running tests
 - Collecting the result of tests run with all necessary details (eg Stack trace, source position)
-  - capture stdout/stderr per test
+  - capture stdout/stderr per test - @ttddyy
 - Navigation from test result to source (which might or might not be Java code)
 - Controlling test execution from a different process or JVM
 - Stopping test execution midway
@@ -26,6 +26,8 @@ The API might support:
 - Run test continuously (triggered by changes in production code or test code)
 - Connect test run data with other data like coverage information
 - New tests being dynamically added during the test run (data providers, allowing tests to "queue up" new tests etc) - kcooney
+- since jenkins is the major CI, it would be nice to have report generator in standard package - @ttddyy
+
 
 ## Extending and Modifying  JUnit's standard behaviour
 
