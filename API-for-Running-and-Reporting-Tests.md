@@ -1,0 +1,28 @@
+## API and SPI for Running and Reporting Tests
+
+### Should support:
+- Starting all tests in a given project / folder / class
+  - I think allowing third parties to provide test discovery strategies could be an interesting solution to this - kcooney
+- Starting a subset of tests given some filtering criteria
+- Watching the progress of running tests
+- Collecting the result of tests run with all necessary details (eg Stack trace, source position)
+  - capture stdout/stderr per test - @ttddyy
+- Navigation from test result to source (which might or might not be Java code)
+- Controlling test execution from a different process or JVM
+- Stopping test execution midway
+- The registration of more than one SPI (test execution engine)
+
+### Might Support
+
+- Running tests in parallel (where possible)
+  - This sounds more important that some things on the "must support" list - kcooney (+1 @ttddyy)
+  - configurable in many details (e.g.: `ParallelComputer` & `ParallelComputerBuilder` in surefire, not the one in `org.junit.experimental`) - @ttddyy
+- Choose test order so that the latest changes will be tested first (like in JUnit max)
+- Run test continuously (triggered by changes in production code or test code)
+- Connect test run data with other data like coverage information
+- New tests being dynamically added during the test run (data providers, allowing tests to "queue up" new tests etc) - kcooney
+- since jenkins is the major CI, it would be nice to have report generator in standard package - @ttddyy
+
+### Test Result Format
+
+- The Exchange Format of the Test report (currently an XML Format) is also important. As far as I know, there is no easy API to handle the files and no specification (DTD, XSD..) for this XML format. The files are consumed by a lot of tools (IDEs or CI Tools like Jenkins). Merging multiple report files or producing a dashboard is also an important feature. I know only an Ant Task to achieve this. @jmini
