@@ -24,3 +24,4 @@
 ### Test Result Format
 
 - The Exchange Format of the Test report (currently an XML Format) is also important. As far as I know, there is no easy API to handle the files and no specification (DTD, XSD..) for this XML format. The files are consumed by a lot of tools (IDEs or CI Tools like Jenkins). Merging multiple report files or producing a dashboard is also an important feature. I know only an Ant Task to achieve this. @jmini
+  - The XML format was created by the Apache Ant team, and is produced by various build tools, not JUnit. There are various specifications, but no official specification. We might want to consider providing a supported API (and spec) for the files. I personally think we should leave building dashboards to other projects - kcooney
