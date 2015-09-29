@@ -28,7 +28,6 @@ The API might support:
 - New tests being dynamically added during the test run (data providers, allowing tests to "queue up" new tests etc) - kcooney
 - since jenkins is the major CI, it would be nice to have report generator in standard package - @ttddyy
 
-
 ## Extending and Modifying  JUnit's standard behaviour
 
 There are diverse aspects that could be extended or changed from JUnit's core behaviour:
@@ -68,3 +67,4 @@ There are diverse aspects that could be extended or changed from JUnit's core be
   - @Test
   - @Theory
   - Assert.nameYourFavouriteAssertionMethod
+- The Exchange Format of the Test report (currently an XML Format) is also important. As far as I know, there is no easy API to handle the files and no specification (DTD, XSD..) for this XML format. The files are consumed by a lot of tools (IDEs or CI Tools like Jenkins). Merging multiple report files or producing a dashboard is also an important feature. I know only an Ant Task to achieve this. @jmini
