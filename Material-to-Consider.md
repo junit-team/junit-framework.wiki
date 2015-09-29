@@ -13,6 +13,7 @@ Let's add existing stuff (like JUnit 4 extensions) that might be valuable input 
 - [Combining matchers, streams and lambdas](http://blog.jooq.org/2014/05/30/java-8-friday-most-internal-dsls-are-outdated/)
 - [JUnit Java8 Runner](https://github.com/motlin/JUnit-Java-8-Runner): Allowing test methods in interfaces.
 - [JUnit Quickcheck](https://github.com/pholser/junit-quickcheck): A quickcheck reimplementation in Java building on JUnit theories
+- [Better Category Support](https://groups.yahoo.com/neo/groups/junit/conversations/topics/24177): Category support in JUnit 4.x lags behind NUnit. Specifically the need to use @SuiteClasses() puts categories back in the world of JUnit 3 where we had to predefine the suite before run time. - Mark Levison @mlevison
 
 ## Early proposals from JUnit team
 
@@ -23,4 +24,3 @@ Let's add existing stuff (like JUnit 4 extensions) that might be valuable input 
 ###Proposal 2 : Using different kinds of decorators, categories and other ideas
 
 - [Examples](https://github.com/junit-team/junit-lambda/tree/proposals/src/test/java/org/junit/lambda/proposal02/examples)
-
