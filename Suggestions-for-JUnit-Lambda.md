@@ -43,8 +43,9 @@ There are diverse aspects that could be extended or changed from JUnit's core be
 - life cycle events (ex: allowing an extension to have a long-lived service that stops when it is notified that the test run is ending)
 - better support for integration tests - kcooney
   - possibly can be done by third parties if we added support for dependency injection and class/test-run life cycle events
+- Support Assert.xyz methods in asynchronous flows / threads. - hoegertn
 
-## Use of Latest Java Langugage Features
+## Use of Latest Java Language Features
 
 - Use Lambdas to specify code that should fail with exceptions
 - Use Lambdas to specify hierachies of tests 
