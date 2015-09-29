@@ -1,5 +1,3 @@
-## API and SPI for Running and Reporting Tests
-
 ### Should support:
 - Starting all tests in a given project / folder / class
   - I think allowing third parties to provide test discovery strategies could be an interesting solution to this - kcooney
