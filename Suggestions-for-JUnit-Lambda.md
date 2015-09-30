@@ -43,7 +43,7 @@ From the requirements I try to come up with a rough class/component structure th
 
 ### TestSourceFinder
 
-A TestSourceFinder finds TestSources. Whe JUnit gets invoked it can either use it's default implementations or get additional implementations provided. This would allow for completely different creation of tests, like tests based on story files, webpages and what not.
+A TestSourceFinder finds TestSources. When JUnit gets invoked it can either use it's default implementations or get additional implementations provided. This would allow for completely different creation of tests, like tests based on story files, webpages and what not.
 
 ### DefaultTestSource
 
@@ -59,7 +59,7 @@ A TestSource upon invocation will register tests for executions. I'd expect the 
 
 * JUnit5TestSource registers test by instantiating the new test classes, when the approach of test registration in initializer is used.
 
-In order to allow execution of single tests a test source should 
+In order to allow execution of single tests, a test source should 
 
 1. register itself, or a specification of itself together with the test
 
@@ -71,7 +71,7 @@ Additionally the TestSource should be able to register tags and/or key-value pai
 
 ### Rules
 
-Rules similar to what we have in JUnit4 should be applicable based on tags/key-value pairs and allow for execution of code before, after and instead of a test or a test set defined by a common tag/key-value pair.
+Rules similar to what we have in JUnit4 should be applicable based on tags/key-value pairs and allow for execution of code before, after and instantiation of a test or a test set defined by a common tag/key-value pair.
 
 Ideally Rules would be used to implement as much as possible of the core functionality. Especially parallel execution, ordering, setup/teardown and parameterized test should be handled by rules. This ensures that Rules are flexible enough to support a wide range of use cases.
 
