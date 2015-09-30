@@ -35,7 +35,8 @@ See [Extending-JUnit's-Standard-Behaviour](Extending-JUnit's-Standard-Behaviour)
   - @Test
   - @Theory
   - Assert.nameYourFavouriteAssertionMethod
-- As author of [Degraph](http://schauder.github.io/degraph/) I think a cycle free design on package level is really helpful to create a clean structure. and of course I'd be glad to help creating that and verifying it using Degraph.
+- As author of [Degraph](http://schauder.github.io/degraph/) I think a cycle free design on package level is really helpful to create a clean structure. and of course I'd be glad to help creating that and verifying it using Degraph. - *@schauder*
+- Question: Should JUnit include its own assertions, delegegate to a different library or now assertions at all?
 
 ## Components Design Sketch
 
