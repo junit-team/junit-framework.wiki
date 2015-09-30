@@ -18,7 +18,8 @@
 - Choose test order so that the latest changes will be tested first (like in JUnit max)
 - Run test continuously (triggered by changes in production code or test code)
 - Connect test run data with other data like coverage information
-- New tests being dynamically added during the test run (data providers, allowing tests to "queue up" new tests etc) - kcooney
+- New tests being dynamically added during the test run (data providers, allowing tests to "queue up" new tests etc) - kcooney; I'm sceptical about this one. I haven't seen the need to do this so far and it makes it impossible to have setup run before and after an arbitrary group of tests defined by some tag, because at any time a test with that tag might get added. Therefore I think registration of tests should be limited to a phase before tests get executed. Although I think it should be possible to start executing tests in a different thread while still working on the registration - *Jens Schauder*.
+
 - since jenkins is the major CI, it would be nice to have report generator in standard package - @ttddyy
 
 ### Test Result Format
