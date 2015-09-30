@@ -5,6 +5,7 @@
 - Watching the progress of running tests
 - Collecting the result of tests run with all necessary details (eg Stack trace, source position)
   - capture stdout/stderr per test - @ttddyy
+    - given that a) tests can start threads and b) tests can run in parallel, doing this will be slow and inaccurate. At best, we could provide a way for the code starting the test run to attach a listener and add additional data to the result - kcooney
 - Navigation from test result to source (which might or might not be Java code)
 - Controlling test execution from a different process or JVM
 - Stopping test execution midway
