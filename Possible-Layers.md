@@ -24,7 +24,6 @@ None
   - Possibly implemented by modifying a tree (like in JUnit4) or providing a view
   - Select by name or annotations
   - Use case: run all tests in this package (and possibly sub-classes) annotated with `@Fast` or `@Smoke`
-
 - Running the tests
   - This may be a layer on top of the model
   - Include an API that allows operations to run in parallel
