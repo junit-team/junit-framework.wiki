@@ -26,6 +26,20 @@
 - since jenkins is the major CI, it would be nice to have report generator in standard package - @ttddyy
 - Allow multiple parameters(data providers) and consumer tests in single class. (e.g.: [junit-dataprovider](https://github.com/TNG/junit-dataprovider))  - @ttddyy
 
+
+## Reporting / Listener API
+
+There should be a separate API for informing interested parties (IDEs, CI-Server, Console ...) about what is going on inside JUnit
+
+* start/end of JUnit
+* start/end of setup/teardown of a test
+* start/end of a test (including testresult)
+* custom info events that can be used by a TestSource / TestEngine to further structure a test. Examples could be something like JBehave which might use
+    * info: Scenario
+    * info: Given
+    * info: When
+    * info: Then
+
 ### Test Result Format
 
 - The Exchange Format of the Test report (currently an XML Format) is also important. As far as I know, there is no easy API to handle the files and no specification (DTD, XSD..) for this XML format. The files are consumed by a lot of tools (IDEs or CI Tools like Jenkins). Merging multiple report files or producing a dashboard is also an important feature. I know only an Ant Task to achieve this. @jmini
