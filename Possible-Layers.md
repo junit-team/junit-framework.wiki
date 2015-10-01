@@ -24,6 +24,7 @@ None
   - Possibly implemented by modifying a tree (like in JUnit4) or providing a view
   - Select by name or annotations
 - Running the tests
+  - This may be a layer on top of the model
   - Include an API that allows operations to run in parallel
     - Some kind of executor-type API
     - Some kind of fork join API
