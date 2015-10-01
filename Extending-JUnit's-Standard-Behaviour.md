@@ -1,6 +1,7 @@
 There are diverse aspects that could be extended or changed from JUnit's core behaviour:
 - Wrapping single tests or groups of test with some set-up and/or tear-down, like the ExternalResource rule of JUnit 4
 - Have a different way of collecting tests (like in ClasspathSuite)
+  - If we do this, please have a standard annotation to specify that a test class is just a collection of other tests (maybe `@ExplicitSuite`). If I have an `SmokeTests` source file in my package that selects tests annotated with `@smoke`, and someone tells their IDE to run all tests in the package, the tests included in `SmokeTests` shouldn't be run twice
 - Parse a different file format to specify tests (eg. Fit tests, cucumber tests)
 - Providing extension points that enable behavior that currently requires a runner - kcooney
   - parametrization
