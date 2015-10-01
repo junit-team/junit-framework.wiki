@@ -1,3 +1,5 @@
+Contributed by schauder
+
 From the requirements I try to come up with a rough class/component structure that might enable the requested features.
 
 ### TestSourceFinder
