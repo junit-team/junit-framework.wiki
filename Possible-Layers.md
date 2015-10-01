@@ -35,7 +35,7 @@ None
 ## Possible Functionality
 
 - Identifying possible points of parameterization
-  - For example, if a test class or method is parameterized by some data provider, the total number of values may not be known upfront
+  - For example, if a test class or method is parameterized by some data provider, the total number of values may not be known upfront, but the IDE could show that it is parameterized and expect that it will be called multiple times
 - Sorting or ordering tests
   - It's unclear if all types of tests could support sorting or ordering
   - It's possible that sorting and ordering is a part of how the tests are run, not how the model is represented
@@ -52,13 +52,15 @@ None
 ## Challenges
 
 - How do you represent a "test" and a "suite" in a way that is flexible?
-- How do allow users of the model API to map a node with code, and vise-versa?
+- How do allow users of the model API to go from source code to a node in the model, and vise-versa?
 - How do you map the model structure to the runtime structure?
   - In JUnit4 terms, map `Description` objects to `Runner` objects
   - Use case: selecting a single test method in an IDE and running it, without the IDE knowing what kind of test it is
 - How to support multiple types of tests (JUnit3 vs JUnit4 vs lambda based)
   - ....without hard-coding the known types upfront?
 - Need to be able to serialize the model in a way that we can maintain going forward
+- Do we support running the same test multiple times
+  - ex: You have one suite that runs all tests against an in-memory database, and another suite that creates a MySQL database on some test server and runs the tests. In JUnit4, you couldn't create a suite that includes both suites.
 
 # Discovery
 
