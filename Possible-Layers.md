@@ -55,6 +55,9 @@ None
 - How do you map the model structure to the runtime structure?
   - In JUnit4 terms, map `Description` objects to `Runner` objects
   - Use case: selecting a single test method in an IDE and running it, without the IDE knowing what kind of test it is
+- Is filtering and sorting done on the model (and the runtime is told what tests to run) or done by the engines, and the engines update the model (the JUnit4 model)
+  - The advantage of the JUnit4 model is that the Runner can encapsulate the logic of how to handle per-test or per-class setup and teardown in the face of filtering and sorting
+  - The disadvantage of the JUnit4 model is the logic for filtering and sorting is split between the runner and the core code. In addition, most of the logic is shared via inheritance (in `ParentRunner`)
 - How to support multiple types of tests (JUnit3 vs JUnit4 vs lambda based)
   - ....without hard-coding the known types upfront?
 - Need to be able to serialize the model in a way that we can maintain going forward
@@ -109,7 +112,9 @@ Caller must be able to the Notification layer plus the Model layer to determine
 
 # Test Engines
 
-A test engine handles running a particular type of test (JUnit3, JUnit4, JUnit Lambda)
+A test engine handles running a particular type of test (JUnit3, JUnit4, JUnit Lambda). It produces a portion of the Model, and provides an API for running tests.
+
+Some of the functionality described in the Model layer might belong here instead, including sorting and filtering.
 
 ## Dependencies
 
