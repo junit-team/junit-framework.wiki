@@ -41,3 +41,4 @@ See [Extending-JUnit's-Standard-Behaviour](Extending-JUnit's-Standard-Behaviour)
 ## Design Ideas
 
 - [Components Design Sketch](Components-Design-Sketch)
+- [Possible Layers](Possible-Layers)
