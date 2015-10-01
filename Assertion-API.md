@@ -4,6 +4,11 @@ The point of providing an assertion API/library:
 * Better reporting
 * Improve readability and structure
 
+Reasons to consider not writing another assertion library
+* Projects like Hamcrest, Fest and Truth already do this job quite well.
+* Designing a new API for assertions is much harder than many people think
+* The core JUnit code doesn't need to be made aware of the specific assertion library that the developer uses, so assertion libraries can be released as a separate project
+
 Nice things from the current Junit `Assert` API:
 
 * Methods are easy to understand and abundant
