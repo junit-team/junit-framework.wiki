@@ -8,7 +8,7 @@ A TestSourceFinder finds TestSources. When JUnit gets invoked it can either use 
 
 ### DefaultTestSource
 
-JUnit might/should provide default implementation (DefaultTestSource) that finds all TestSources in one or more directories, the current classpath or a filtered part of the classpath possibly filtered by some ANT-like expression (where '*' stands for anything but a '.' and '**' stands for anything). 
+JUnit might/should provide default implementation (DefaultTestSource) that finds all TestSources in one or more directories, the current classpath or a filtered part of the classpath possibly filtered by some ANT-like expression (where '\*' stands for anything but a '.' and '\*\*' stands for anything). 
 
 ### TestSource
 
