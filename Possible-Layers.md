@@ -2,13 +2,15 @@ Contributed by kcooney
 
 Here are some ideas on possible layers that we could build. Each of these layers could be an area of independent development.
 
+Note that the features listed are not a definitive list; they are primarily there to help define what functionality could go in which layer.
+
 # Model
 
 The model layer provides classes to represent a collection of tests.
 
 This layer should be very generic, and could possibly represent not only JUnit3 and JUnit4 style tests, but Lambda-based tests and possibly tests from other test frameworks (like Fit and TestNG).
 
-We may want to use build tools (Gradle, Maven) and IDEs for inspiration, since these systems often support more than one type of test.
+We may want to use build tools (Gradle, thenMaven) and IDEs for inspiration, since these systems often support more than one type of test.
 
 ## Dependencies
 
