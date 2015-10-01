@@ -28,15 +28,12 @@ See [Extending-JUnit's-Standard-Behaviour](Extending-JUnit's-Standard-Behaviour)
 - What JDK versions should be supported?
   - Max version for Android?
   - Could the Runner API require higher version than JUnit core?
-    
-    > I am confused by this... wouldn't the core API need to call into the runner API? - [kcooney]
+    - _I am confused by this... wouldn't the core API need to call into the runner API? - kcooney_
 
 - Should we consider Jigsaw for modularization?
-  > Jigsaw seems to be designed for the JDK itself, not third-party Libraries. - kcooney
-
-    > Not quite. According to a talk by Brian Goetz at JAX this year, Jigsaw will bring a new modularization system for Java applications in general - maybe this helps [kmpukall]
-
-    > Either way, thus requiring Jigsaw in the core code would mean JUnit wouldn't work on Android - kcooney
+  - _Jigsaw seems to be designed for the JDK itself, not third-party Libraries. - kcooney_
+    - _Not quite. According to a talk by Brian Goetz at JAX this year, Jigsaw will bring a new modularization system for Java applications in general - maybe this helps [kmpukall]_
+    - _Either way, thus requiring Jigsaw in the core code would mean JUnit wouldn't work on Android - kcooney_
 - Minimum things to keep from JUnit 4 (maybe only as alternatives to new approaches)
   - @Test
   - @Theory
