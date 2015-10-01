@@ -18,7 +18,7 @@ None
 
 - Identifying tests
   - Type of test (leaf node vs. parent)
-  - Artifacts that represent the test (class, test file, etc)
+  - Artifacts that represent the test (class, method, fit test file, etc)
   - Test attributes (annotations, possibly tags)
 - Filtering or selecting tests
   - Possibly implemented by modifying a tree (like in JUnit4) or providing a view
