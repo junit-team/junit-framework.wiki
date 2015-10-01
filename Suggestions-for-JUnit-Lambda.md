@@ -32,9 +32,11 @@ See [Extending-JUnit's-Standard-Behaviour](Extending-JUnit's-Standard-Behaviour)
     > I am confused by this... wouldn't the core API need to call into the runner API? - [kcooney]
 
 - Should we consider Jigsaw for modularization?
-  > Jigsaw seems to be designed for the JDK itself, not third-party Libraries. - [kcooney]
+  > Jigsaw seems to be designed for the JDK itself, not third-party Libraries. - kcooney
+
     > Not quite. According to a talk by Brian Goetz at JAX this year, Jigsaw will bring a new modularization system for Java applications in general - maybe this helps [kmpukall]
-    > Either way, thus requiring Jigsaw in the core code would mean JUnit wouldn't work on Android [kcooney]
+
+    > Either way, thus requiring Jigsaw in the core code would mean JUnit wouldn't work on Android - kcooney
 - Minimum things to keep from JUnit 4 (maybe only as alternatives to new approaches)
   - @Test
   - @Theory
