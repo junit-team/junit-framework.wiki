@@ -128,3 +128,8 @@ Some of the functionality described in the Model layer might belong here instead
 - For legacy reasons, the JUnit4 engine and the JUnit3 engine may need to know about each other
 - How to start experimenting with Lambda-based ways of writing tests without waiting for the Model and Notification APIs to be created?
   - One possible solution: do the first implementation using the `Runner` APIs
+
+## Ideas
+
+- Test out the API with a "clean room" implementation of test engine that runs JUnit4-style tests that are not annotated with `@RunWith`
+- Test out the API with an adapter that delegates to a `Runner`
