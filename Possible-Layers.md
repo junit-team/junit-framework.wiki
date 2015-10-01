@@ -1,0 +1,87 @@
+Contributed by kcooney
+
+Here are some ideas on possible layers that we could build. Each of these layers could be an area of independent development.
+
+# Model
+
+The model layer provides classes to represent a collection of tests.
+
+This layer should be very generic, and could possibly represent not only JUnit3 and JUnit4 style tests, but Lambda-based tests and possibly tests from other test frameworks (like TestNG).
+
+We may want to use build tools (Gradle, Maven) and IDEs for inspiration, since these systems often support more than one type of test.
+
+## Dependencies
+
+None
+
+## Required Functionality
+
+- Identifying tests
+  - Leaf nodes
+  - Parent nodes
+  - Test classes (or other artifacts)
+- Filtering or selecting tests
+  - Possibly implemented by modifying a tree (like in JUnit4) or providing a view
+  - Select by name or annotations
+- Running the tests
+  - Include an API that allows operations to run in parallel
+    - Some kind of executor-type API
+    - Some kind of fork join API
+
+## Possible Functionality
+
+- Identifying possible points of parameterization
+  - For example, if a test class or method is parameterized by some data provider, the total number of values may not be known upfront
+- Sorting or ordering tests
+  - It's unclear if all types of tests could support sorting or ordering
+  - It's possible that sorting and ordering is a part of how the tests are run, not how the model is represented
+  - It's possible that sorting and ordering is something specified by the class (or test resource) not the model (both in terms of specifying the ordering and implementing the reordering)
+  - May be challenging to use the model API to specify a given ordering if the model represents tests written with different APIs (JUnit3 vs JUnit4 vs story files)
+- Modifying the model
+  - Ex: running a test even though it annotated with `@Ignore`
+
+## Challenges
+
+- How do you represent a "test" and a "suite" in a way that is flexible?
+- How do allow users of the model API to map a node with code, and vise-versa?
+- How do you map the model structure to the runtime structure?
+  - In JUnit4 terms, map `Description` objects to `Runner` objects
+  - Use case: selecting a single test method in an IDE and running it, without the IDE knowing what kind of test it is
+- How to support multiple types of tests (JUnit3 vs JUnit4 vs lambda based)
+  - ....without hard-coding the known types upfront?
+
+# Discovery
+
+The discovery layer has functionality for finding tests.
+
+## Dependencies
+
+- Model
+
+# Notification
+
+The notification layer allows code to view the progress of running tests on a model.
+
+## Dependencies
+
+- Model
+
+## Required Functionality
+
+Notifications for
+- test run started/ending
+- leaf node started/ended
+- parent node started/ended
+- test skipped
+- test interrupted
+
+Caller must be able to the Notification layer plus the Model layer to determine
+
+- tests scheduled (to render in UI)
+- tests passed/failed
+- exceptions (for failed tests)
+- parameters
+- test interrupted (i.e. started but didn't finish because test run was stopped)
+- test canceled (i.e. not run because test run was stopped)
+- timing
+
