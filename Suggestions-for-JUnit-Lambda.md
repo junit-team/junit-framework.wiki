@@ -40,6 +40,8 @@ See [Extending-JUnit's-Standard-Behaviour](Extending-JUnit's-Standard-Behaviour)
 
 ## Components Design Sketch
 
+- I vote for making this a new page. More generally, I think we should focus this wiki on high-level ideas and requirements, not on specific design proposals. Hopefully the team members will take advantage of the time together some prototyping (preferably using pair programming) and the design will come from there. - kcooney
+
 From the requirements I try to come up with a rough class/component structure that might enable the requested features.
 
 ### TestSourceFinder
@@ -75,6 +77,8 @@ Additionally the TestSource should be able to register tags and/or key-value pai
 Rules similar to what we have in JUnit4 should be applicable based on tags/key-value pairs and allow for execution of code before, after and instantiation of a test or a test set defined by a common tag/key-value pair.
 
 Ideally Rules would be used to implement as much as possible of the core functionality. Especially parallel execution, ordering, setup/teardown and parameterized test should be handled by rules. This ensures that Rules are flexible enough to support a wide range of use cases.
+
+- that's a lot of functionality for one concept. Some of these are vastly different responsibilities than are provided by `@Rule` and `@ClassRule `. What's the benefit to having this be one thing vs. 2 or 3? - kcooney
 
 In order to handle arbitrary tags, it must be possible to register Rules independent from TestSources. 
 
