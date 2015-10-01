@@ -69,6 +69,7 @@ The discovery layer has functionality for finding tests.
 ## Dependencies
 
 - Model
+- Test Engine Registry
 
 # Notification
 
