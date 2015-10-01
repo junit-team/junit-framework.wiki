@@ -42,6 +42,19 @@ See [Extending-JUnit's-Standard-Behaviour](Extending-JUnit's-Standard-Behaviour)
 - Question: Should JUnit include its own assertions, delegegate to a different library or no assertions at all? *@schauder*
 - Replace Categories that have to be classes with tags and/or key-value pairs *@schauder*
 
+## Reporting / Listener API
+
+There should be a separate API for informing interested parties (IDEs, CI-Server, Console ...) about what is going on inside JUnit
+
+* start/end of JUnit
+* start/end of setup/teardown of a test
+* start/end of a test (including testresult)
+* custom info events that can be used by a TestSource / TestEngine to further structure a test. Examples could be something like JBehave which might use
+    * info: Scenario
+    * info: Given
+    * info: When
+    * info: Then
+
 ## Design Ideas
 
 - [Components Design Sketch](Components-Design-Sketch)
