@@ -85,3 +85,21 @@ Caller must be able to the Notification layer plus the Model layer to determine
 - test canceled (i.e. not run because test run was stopped)
 - timing
 
+## Challenges
+
+- Based on our experience with JUnit, we might want two APIs: a listener API (to get the status of the test run) and a notification API (to publish status changes)
+
+# Test Engines
+
+A test engine handles running a particular type of test (JUnit3, JUnit4, JUnit Lambda)
+
+## Dependencies
+
+- Model
+- Notification
+
+## Challenges
+
+- Making the API required to add a new engine simple but flexible
+- Way to register engines
+- For legacy reasons, the JUnit4 engine and the JUnit3 engine may need to know about each other
