@@ -6,7 +6,7 @@ Here are some ideas on possible layers that we could build. Each of these layers
 
 The model layer provides classes to represent a collection of tests.
 
-This layer should be very generic, and could possibly represent not only JUnit3 and JUnit4 style tests, but Lambda-based tests and possibly tests from other test frameworks (like TestNG).
+This layer should be very generic, and could possibly represent not only JUnit3 and JUnit4 style tests, but Lambda-based tests and possibly tests from other test frameworks (like Fit and TestNG).
 
 We may want to use build tools (Gradle, Maven) and IDEs for inspiration, since these systems often support more than one type of test.
 
@@ -27,6 +27,7 @@ None
   - Include an API that allows operations to run in parallel
     - Some kind of executor-type API
     - Some kind of fork join API
+  - Stopping a test run
 
 ## Possible Functionality
 
@@ -49,6 +50,7 @@ None
   - Use case: selecting a single test method in an IDE and running it, without the IDE knowing what kind of test it is
 - How to support multiple types of tests (JUnit3 vs JUnit4 vs lambda based)
   - ....without hard-coding the known types upfront?
+- Need to be able to serialize the model in a way that we can maintain going forward
 
 # Discovery
 
@@ -84,6 +86,12 @@ Caller must be able to the Notification layer plus the Model layer to determine
 - test interrupted (i.e. started but didn't finish because test run was stopped)
 - test canceled (i.e. not run because test run was stopped)
 - timing
+
+## Possible Functionality
+
+- Notification of long-lived services starting up
+- Status of thread creation/destruction
+
 
 ## Challenges
 
