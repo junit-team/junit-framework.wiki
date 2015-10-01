@@ -126,3 +126,5 @@ Some of the functionality described in the Model layer might belong here instead
 - Making the API required to add a new engine simple but flexible
 - Way to register engines
 - For legacy reasons, the JUnit4 engine and the JUnit3 engine may need to know about each other
+- How to start experimenting with Lambda-based ways of writing tests without waiting for the Model and Notification APIs to be created?
+  - One possible solution: do the first implementation using the `Runner` APIs
