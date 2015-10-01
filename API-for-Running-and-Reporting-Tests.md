@@ -25,7 +25,7 @@
 
 - since jenkins is the major CI, it would be nice to have report generator in standard package - @ttddyy
 - Allow multiple parameters(data providers) and consumer tests in single class. (e.g.: [junit-dataprovider](https://github.com/TNG/junit-dataprovider))  - @ttddyy
-  - I think we should design an extension mechanism that allows third-party libraries to design their own APIs for providing parameters (without defining a new runner). We can either provide our own implementation, or work with an existing open source project (like JUnit-params) to update their library to work without a custom runner (either via meta-annotations or an annotation like `@MethodParameterizer`) - kcooney
+  - I think we should design an extension mechanism that allows third-party libraries to design their own APIs for providing parameters (without defining a new runner). We can either provide our own implementation, or work with an existing open source project (like JUnit-params) to update their library to work without a custom runner (either via meta-annotations or an annotation like `@MethodParameterizer(JUnitParams.class)`) - kcooney
 
 ## Reporting / Listener API
 
