@@ -1,0 +1,47 @@
+The point of providing an assertion API/library:
+
+* Allows developers to code more explicitly. Somewhat self-documenting.
+* Better reporting
+* Improve readability and structure
+
+Nice things from the current Junit `Assert` API:
+
+* Methods are easy to understand and abundant
+* Promotes safe coding practice when possible (e.g. floating point comparison)
+* Has a powerful and extensible destructuring and reporting DSL (Hamcrest)
+
+Possibilities for the new API:
+
+Cut-down to work with predicates only
+=====================================
+[Java 8 Friday: Most Internal DSLs are Outdated](http://blog.jooq.org/2014/05/30/java-8-friday-most-internal-dsls-are-outdated/) (also referenced on the Materials page)
+
+Pros: Minimal code, fewer bugs, no maintenance
+Cons:
+* Failed tests are hard to diagnose and debug. (No helpful error messages. Stack trace involving lambdas are most often not helpful.)
+* Intentions are sometimes unclear (what's this `Stream` of `Matcher`s black magic?)
+
+Bridge Hamcrest
+===============
+Need to find a way to bridge between Hamcrest `Matcher`s and `FunctionalInteface`s. This includes `Function`s as well, because all matchers that take an argument can effectively be seen as applying a transform on the input.
+
+Pros:
+* User keeps existing investment in Hamcrest while benefiting from lambdas
+Cons:
+* Implementation/syntax could be confusing
+
+## Details:
+`Matcher` has two jobs: assert and describe, so has to find a way for a `Predicate` to do both.
+
+### Annotation
+Java 8 allows almost any expression to be annotated, so any lambda expression can come with a simple description in an annotation.
+
+### Serialized lambda
+According to [stackoverflow](http://stackoverflow.com/a/19845393/499922), you can get the name of a serialized function reference (works in Oracle java, but not in Eclipse), so function references can be self-describing.
+
+E.g. one can write `assertThat(x, after(X::getSomething, is(y))` and the error message can be something like "Expecting ${x.toString()} after X::getSomething is ${y} but is ${z}".
+
+Fluent API
+==========
+
+(Developing)
