@@ -34,6 +34,7 @@ See [Extending-JUnit's-Standard-Behaviour](Extending-JUnit's-Standard-Behaviour)
 - Should we consider Jigsaw for modularization?
   - Jigsaw seems to be designed for the JDK itself, not third-party Libraries.
     - _Not quite. According to a talk by Brian Goetz at JAX this year, Jigsaw will bring a new modularization system for Java applications in general - maybe this helps [kmpukall]_
+    - _Either way, thus requiring Jigsaw in the core code would mean JUnit wouldn't work on Android [kcooney]_
 - Minimum things to keep from JUnit 4 (maybe only as alternatives to new approaches)
   - @Test
   - @Theory
