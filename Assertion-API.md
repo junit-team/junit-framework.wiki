@@ -5,7 +5,7 @@ The point of providing an assertion API/library:
 * Improve readability and structure
 
 Reasons to consider not writing another assertion library
-* Projects like Hamcrest, Fest and Truth already do this job quite well.
+* Projects like Hamcrest, Fest, AssertJ and Truth already do this job quite well.
 * Designing a new API for assertions is much harder than many people think
 * The core JUnit code doesn't need to be made aware of the specific assertion library that the developer uses, so assertion libraries can be released as a separate project
 
@@ -22,6 +22,7 @@ Cut-down to work with predicates only
 [Java 8 Friday: Most Internal DSLs are Outdated](http://blog.jooq.org/2014/05/30/java-8-friday-most-internal-dsls-are-outdated/) (also referenced on the Materials page)
 
 Pros: Minimal code, fewer bugs, no maintenance
+
 Cons:
 * Failed tests are hard to diagnose and debug. (No helpful error messages. Stack trace involving lambdas are most often not helpful.)
 * Intentions are sometimes unclear (what's this `Stream` of `Matcher`s black magic?)
@@ -32,6 +33,7 @@ Need to find a way to bridge between Hamcrest `Matcher`s and `FunctionalInteface
 
 Pros:
 * User keeps existing investment in Hamcrest while benefiting from lambdas
+
 Cons:
 * Implementation/syntax could be confusing
 
