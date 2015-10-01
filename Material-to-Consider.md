@@ -14,6 +14,9 @@ Let's add existing stuff (like JUnit 4 extensions) that might be valuable input 
 - [JUnit Java8 Runner](https://github.com/motlin/JUnit-Java-8-Runner): Allowing test methods in interfaces.
 - [JUnit Quickcheck](https://github.com/pholser/junit-quickcheck): A quickcheck reimplementation in Java building on JUnit theories
 - [Better Category Support](https://groups.yahoo.com/neo/groups/junit/conversations/topics/24177): Category support in JUnit 4.x lags behind NUnit. Specifically the need to use @SuiteClasses() puts categories back in the world of JUnit 3 where we had to predefine the suite before run time. - Mark Levison @mlevison
+- Parameterization
+  - [junit-dataprovider](https://github.com/TNG/junit-dataprovider)
+  - [junitparams](https://github.com/Pragmatists/junitparams)
 
 ## Early proposals from JUnit team
 
