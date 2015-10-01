@@ -17,12 +17,14 @@ None
 ## Required Functionality
 
 - Identifying tests
-  - Leaf nodes
-  - Parent nodes
-  - Test classes (or other artifacts)
+  - Type of test (leaf node vs. parent)
+  - Artifacts that represent the test (class, test file, etc)
+  - Test attributes (annotations, possibly tags)
 - Filtering or selecting tests
   - Possibly implemented by modifying a tree (like in JUnit4) or providing a view
   - Select by name or annotations
+  - Use case: run all tests in this package (and possibly sub-classes) annotated with `@Fast` or `@Smoke`
+
 - Running the tests
   - This may be a layer on top of the model
   - Include an API that allows operations to run in parallel
@@ -41,6 +43,11 @@ None
   - May be challenging to use the model API to specify a given ordering if the model represents tests written with different APIs (JUnit3 vs JUnit4 vs story files)
 - Modifying the model
   - Ex: running a test even though it annotated with `@Ignore`
+- Specifying dependencies
+  - Ex: specifying that a test method/class requires some service to be already running
+  - Ex: test dependencies
+    - Yes, many of us want tests to be independent, but so many users seem to want dependent tests
+    - Dependencies are a constraint on reordering, and possibly on filtering
 
 ## Challenges
 
