@@ -24,6 +24,7 @@
   - I'm sceptical about this one. I haven't seen the need to do this so far and it makes it impossible to have setup run before and after an arbitrary group of tests defined by some tag, because at any time a test with that tag might get added. Therefore I think registration of tests should be limited to a phase before tests get executed. Although I think it should be possible to start executing tests in a different thread while still working on the registration - *Jens Schauder*.
 
 - since jenkins is the major CI, it would be nice to have report generator in standard package - @ttddyy
+- Allow multiple parameters(data providers) and consumer tests in single class. (e.g.: [junit-dataprovider](https://github.com/TNG/junit-dataprovider))  - @ttddyy
 
 ### Test Result Format
 
