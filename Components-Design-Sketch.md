@@ -36,7 +36,9 @@ Rules similar to what we have in JUnit4 should be applicable based on tags/key-v
 
 Ideally Rules would be used to implement as much as possible of the core functionality. Especially parallel execution, ordering, setup/teardown and parameterized test should be handled by rules. This ensures that Rules are flexible enough to support a wide range of use cases.
 
-- that's a lot of functionality for one concept. Some of these are vastly different responsibilities than are provided by `@Rule` and `@ClassRule `. What's the benefit to having this be one thing vs. 2 or 3? - kcooney
+> that's a lot of functionality for one concept. Some of these are vastly different responsibilities than are provided by `@Rule` and `@ClassRule `. What's the benefit to having this be one thing vs. 2 or 3? - *kcooney*
+
+> The idea to make all this stuff work based on one concept, is to force that concept into becoming really universal so one can mix and match instances of that concept for any purpose anybody might come up with. The idea would be to make it like lists in LISP: really simple, yet powerful and omnipresent. Of course there is the other way of making it a hellish complicated thing, which can do all kinds of things but nobody understands it. That would be a bad thing. *schauder*
 
 In order to handle arbitrary tags, it must be possible to register Rules independent from TestSources. 
 
