@@ -40,7 +40,7 @@ See [Extending-JUnit's-Standard-Behaviour](Extending-JUnit's-Standard-Behaviour)
   - Assert.nameYourFavouriteAssertionMethod
 - As author of [Degraph](http://schauder.github.io/degraph/) I think a cycle free design on package level is really helpful to create a clean structure. and of course I'd be glad to help creating that and verifying it using Degraph. - *@schauder*
 - Question: Should JUnit include its own assertions, delegegate to a different library or no assertions at all? *@schauder*
-  - discussion on this page: [Assertion API](https://github.com/junit-team/junit-lambda/wiki/Assertion-API)
+  - discussion on this page: [Assertion API](Assertion-API)
 - Replace Categories that have to be classes with tags and/or key-value pairs *@schauder*
 
 
