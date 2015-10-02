@@ -55,7 +55,7 @@ E.g. one can write `assertThat(x, after(X::getSomething, is(y))` and the error m
 
 # Fluent
 
-Traditionally, expanding the volcabulary of a fluent system (e.g. AssertJ) requires implementing special classes and using loads of generic tricks. This is not simple nor lambda friendly. I propose we create a new one with minimal built-in asserts but be super extensible through the following methods:
+Traditionally, expanding the vocabulary of a fluent system (e.g. AssertJ) requires implementing special classes and using loads of generic tricks. This is not simple nor lambda friendly. I propose we create a new one with minimal built-in asserts but be super extensible through the following methods:
 
 1. Ad-hoc definition: supply a `Predicate`/`Function` with some descriptions: `assertThat(person).whose(p => p.getAge(), "age").is(i => i > 30, "greater than 30)`
 2. Poor man's traits: extention through combining interfaces:
