@@ -53,7 +53,7 @@ According to [stackoverflow](http://stackoverflow.com/a/19845393/499922), you ca
 
 E.g. one can write `assertThat(x, after(X::getSomething, is(y))` and the error message can be something like "Expecting ${x.toString()} after X::getSomething is ${y} but is ${z}".
 
-# Fluent+Traits
+# Fluent
 
 Traditionally, expanding the volcabulary of a fluent system (e.g. AssertJ) requires implementing special classes and using loads of generic tricks. This is not simple or lambda friendly. I propose we create a new one with minimal built-in asserts but be super extensible through the following methods:
 
@@ -61,37 +61,60 @@ Traditionally, expanding the volcabulary of a fluent system (e.g. AssertJ) requi
 2. Poor man's traits: extention through combining `FunctionalInterface`s:
 
 ```
-    interface Person {
-        String getName();
-        int getAge();
+interface Person {
+    String getName();
+    int getAge();
+}
+
+interface Assertions<T> {
+    T actual();
+
+    default void is(T expected) {
+        // ...
     }
-    
-    interface Assertions<T> {
-        T actual();
-    
-        default void is(T expected) {
-            // ...
-        }
+}
+
+interface IntegerAssertion extends Assertions<Integer> {
+    default void isGreaterThan(int max) { 
+        // ...
     }
-    
-    interface IntegerAssertion extends Assertions<Integer> {
-        default void isGreaterThan(int max) { 
-            // ...
-        }
+}
+
+interface PersonAssertion extends Assertions<Person> {
+    default IntegerAssertion whoseAge() {
+        return actual()::getAge;
     }
-    
-    interface PersonAssertion extends Assertions<Person> {
-        default IntegerAssertion whoseAge() {
-            return actual()::getAge;
-        }
-    
+}
+
+// Say the build-in library is:
+interface Asserts {
+    default PersonAssertion assertThat(Person p) {
+        return () -> p;
+    }
+}
+
+// One can trivially extend:
+interface MyAsserts extends Asserts {
+    interface BetterPersonAssertion extends PersonAssertion {
         default Assertions<String> whoseName() {
             return actual()::getName;
         }
     }
 
-    // Usage: (need to make this less ugly of course)
-    ((PersonAssertion) (() -> p)).whoseAge().isGreaterThan(30);
+    @Override
+    default BetterPersonAssertion assertThat(Person p) {
+        return () -> p;
+    }
+}
+
+// Usage:
+class PersonTest implements MyAsserts {
+    @Test
+    public void checkSoemthing() throws Exception {
+        Person p = null;
+        assertThat(p).whoseAge().isGreaterThan(30);
+    }
+}
 ```
 
 # Do we need an assertion API/library in JUnit
