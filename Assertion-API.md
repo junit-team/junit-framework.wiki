@@ -8,6 +8,7 @@ Reasons to consider not writing another assertion library
 * Projects like Hamcrest, Fest, AssertJ and Truth already do this job quite well.
 * Designing a new API for assertions is much harder than many people think
 * The core JUnit code doesn't need to be made aware of the specific assertion library that the developer uses, so assertion libraries can be released as a separate project
+[More discussion](#do-we-need-an-assertion-apilibrary-in-junit)
 
 Nice things from the current Junit `Assert` API:
 
@@ -51,6 +52,47 @@ Java 8 allows almost any expression to be annotated, so any lambda expression ca
 According to [stackoverflow](http://stackoverflow.com/a/19845393/499922), you can get the name of a serialized function reference (works in Oracle java, but not in Eclipse), so function references can be self-describing.
 
 E.g. one can write `assertThat(x, after(X::getSomething, is(y))` and the error message can be something like "Expecting ${x.toString()} after X::getSomething is ${y} but is ${z}".
+
+# Fluent+Traits
+
+Traditionally, expanding the volcabulary of a fluent system (e.g. AssertJ) requires implementing special classes and using loads of generic tricks. This is not simple or lambda friendly. I propose we create a new one with minimal built-in asserts but be super extensible through the following methods:
+
+1. Ad-hoc definition: supply a `Predicate`/`Function` with some descriptions: `assertThat(person).whose(p => p.getAge(), "age").is(i => i > 30, "greater than 30)`
+2. Poor man's traits: extention through combining `FunctionalInterface`s:
+
+```
+    interface Person {
+        String getName();
+        int getAge();
+    }
+    
+    interface Assertions<T> {
+        T actual();
+    
+        default void is(T expected) {
+            // ...
+        }
+    }
+    
+    interface IntegerAssertion extends Assertions<Integer> {
+        default void isGreaterThan(int max) { 
+            // ...
+        }
+    }
+    
+    interface PersonAssertion extends Assertions<Person> {
+        default IntegerAssertion whoseAge() {
+            return actual()::getAge;
+        }
+    
+        default Assertions<String> whoseName() {
+            return actual()::getName;
+        }
+    }
+
+    // Usage: (need to make this less ugly of course)
+    ((PersonAssertion) (() -> p)).whoseAge().isGreaterThan(30);
+```
 
 # Do we need an assertion API/library in JUnit
 
