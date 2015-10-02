@@ -14,7 +14,7 @@
 ### Might Support
 
 - Running tests in parallel (where possible)
-  - This sounds more important that some things on the "must support" list - kcooney (+1 @ttddyy)
+  - _This sounds more important that some things on the "must support" list_ - kcooney (+1 @ttddyy)
   - configurable in many details (e.g.: `ParallelComputer` & `ParallelComputerBuilder` in surefire, not the one in `org.junit.experimental`) - @ttddyy
 - Choose test order so that the latest changes will be tested first (like in JUnit max)
 - Run test continuously (triggered by changes in production code or test code)
