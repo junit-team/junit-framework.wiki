@@ -36,10 +36,10 @@ Rules similar to what we have in JUnit4 should be applicable based on tags/key-v
 
 Ideally Rules would be used to implement as much as possible of the core functionality. Especially parallel execution, ordering, setup/teardown and parameterized test should be handled by rules. This ensures that Rules are flexible enough to support a wide range of use cases.
 
-- that's a lot of functionality for one concept. Some of these are vastly different responsibilities than are provided by `@Rule` and `@ClassRule `. What's the benefit to having this be one thing vs. 2 or 3? - *kcooney*
+- _that's a lot of functionality for one concept. Some of these are vastly different responsibilities than are provided by `@Rule` and `@ClassRule `. What's the benefit to having this be one thing vs. 2 or 3?_ - *kcooney*
 
-  - The idea to make all this stuff work based on one concept, is to force that concept into becoming really universal so one can mix and match instances of that concept for any purpose anybody might come up with. The idea would be to make it like lists in LISP: really simple, yet powerful and omnipresent. Of course there is the other way of making it a hellish complicated thing, which can do all kinds of things but nobody understands it. That would be a bad thing. *schauder*
-  - if the API can be simple, then I would agree (but please don't call it a Rule), In most cases, I think we should follow the Single Responsibility Principal. More generally, I would prefer to hash out design ideas like this with prototyping in pairs - kcooney
+  - _The idea to make all this stuff work based on one concept, is to force that concept into becoming really universal so one can mix and match instances of that concept for any purpose anybody might come up with. The idea would be to make it like lists in LISP: really simple, yet powerful and omnipresent. Of course there is the other way of making it a hellish complicated thing, which can do all kinds of things but nobody understands it. That would be a bad thing._ *schauder*
+  - _if the API can be simple, then I would agree (but please don't call it a Rule), In most cases, I think we should follow the Single Responsibility Principal. More generally, I would prefer to hash out design ideas like this with prototyping in pairs_ - kcooney
 
 In order to handle arbitrary tags, it must be possible to register Rules independent from TestSources. 
 
