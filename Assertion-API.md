@@ -2,7 +2,7 @@ The point of providing an assertion API/library:
 
 * Allows developers to code more explicitly. Somewhat self-documenting.
 * Better reporting
-* Improve readability and structure
+* Improves readability and structure
 
 Reasons to consider not writing another assertion library
 * Projects like Hamcrest, Fest, AssertJ and Truth already do this job quite well.
@@ -12,8 +12,8 @@ Reasons to consider not writing another assertion library
 Nice things from the current Junit `Assert` API:
 
 * Methods are easy to understand and abundant
-* Promotes safe coding practice when possible (e.g. floating point comparison)
-* Has a powerful and extensible destructuring and reporting DSL (Hamcrest)
+* Promotes safe coding practices when possible (e.g. floating point comparison)
+* Uses a powerful and extensible destructuring and reporting DSL (Hamcrest)
 
 Possibilities for the new API:
 
@@ -24,7 +24,7 @@ Possibilities for the new API:
 Pros: Minimal code, fewer bugs, no maintenance
 
 Cons:
-* Failed tests are hard to diagnose and debug. (No helpful error messages. Stack trace involving lambdas are most often not helpful.)
+* Failed tests are hard to diagnose and debug. (No helpful error messages. Stack traces involving lambdas are most often not helpful.)
 * Intentions are sometimes unclear (what's this `Stream` of `Matcher`s black magic?)
 
 > The cons only apply when one uses only predicates, but instead of predicates we could use function of type T -> `Option[Description]` for asserting on `T`. *schauder*
@@ -52,6 +52,6 @@ According to [stackoverflow](http://stackoverflow.com/a/19845393/499922), you ca
 
 E.g. one can write `assertThat(x, after(X::getSomething, is(y))` and the error message can be something like "Expecting ${x.toString()} after X::getSomething is ${y} but is ${z}".
 
-# Fluent API
+# Do we need an assertion API/library in JUnit
 
-(Developing)
+Most test frameworks (including non-Java ones) include assertion facilities and searches for "JUnit assert" [eclipse](https://www.google.co.uk/trends/explore#q=junit assert%2C assertj%2Bfest assertion%2Bgoogle truth assertion%2BCheck4J%2C hamcrest) other popular libraries combined, so it's safe to say the users expect one to be there. However, as part of a test framework, we should probable aim for a simple and extensible one. The current `Assert` class achieves the latter with Hamcrest, but it is not lambda friendly. So I think we should provide another way of extension. -- @billc.cn
