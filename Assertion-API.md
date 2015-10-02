@@ -17,8 +17,8 @@ Nice things from the current Junit `Assert` API:
 
 Possibilities for the new API:
 
-Cut-down to work with predicates only
-=====================================
+# Cut-down to work with predicates only
+
 [Java 8 Friday: Most Internal DSLs are Outdated](http://blog.jooq.org/2014/05/30/java-8-friday-most-internal-dsls-are-outdated/) (also referenced on the Materials page)
 
 Pros: Minimal code, fewer bugs, no maintenance
@@ -27,8 +27,10 @@ Cons:
 * Failed tests are hard to diagnose and debug. (No helpful error messages. Stack trace involving lambdas are most often not helpful.)
 * Intentions are sometimes unclear (what's this `Stream` of `Matcher`s black magic?)
 
-Bridge Hamcrest
-===============
+> The cons only apply when one uses only predicates, but instead of predicates we could use function of type T -> `Option[Description]` for asserting on `T`. 
+
+# Bridge Hamcrest
+
 Need to find a way to bridge between Hamcrest `Matcher`s and `FunctionalInteface`s. This includes `Function`s as well, because all matchers that take an argument can effectively be seen as applying a transform on the input.
 
 Pros:
@@ -48,7 +50,6 @@ According to [stackoverflow](http://stackoverflow.com/a/19845393/499922), you ca
 
 E.g. one can write `assertThat(x, after(X::getSomething, is(y))` and the error message can be something like "Expecting ${x.toString()} after X::getSomething is ${y} but is ${z}".
 
-Fluent API
-==========
+# Fluent API
 
 (Developing)
