@@ -120,6 +120,7 @@ class PersonTest implements MyAsserts {
 ```
 Cons:
 * Yet another library. High levels of overlap with AssertJ/Google Truth
+
 Pros:
 * Clear and simple
 * Library-neutral: Can easily bridge any existing assertion library (Hamcrest, AssertJ, etc.)
