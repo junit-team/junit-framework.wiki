@@ -5,7 +5,7 @@
 - Watching the progress of running tests
 - Collecting the result of tests run with all necessary details (eg Stack trace, source position)
   - capture stdout/stderr per test - @ttddyy
-    - given that a) tests can start threads and b) tests can run in parallel, doing this will be slow and inaccurate. Instead, we could provide a way for the code starting the test run to attach a listener and add additional data to the test run report, so third-party developers could add this - kcooney
+    - _given that a) tests can start threads and b) tests can run in parallel, doing this will be slow and inaccurate. Instead, we could provide a way for the code starting the test run to attach a listener and add additional data to the test run report, so third-party developers could add this- - kcooney
 - Navigation from test result to source (which might or might not be Java code)
 - Controlling test execution from a different process or JVM
 - Stopping test execution midway
@@ -21,11 +21,11 @@
 - Connect test run data with other data like coverage information
 - Parameters for a test being determined during a test run (aka Data Providers)
 - New tests being dynamically added during the test run (allowing tests to "queue up" new tests etc) - kcooney
-  - I'm sceptical about this one. I haven't seen the need to do this so far and it makes it impossible to have setup run before and after an arbitrary group of tests defined by some tag, because at any time a test with that tag might get added. Therefore I think registration of tests should be limited to a phase before tests get executed. Although I think it should be possible to start executing tests in a different thread while still working on the registration - *Jens Schauder*.
+  - _I'm sceptical about this one. I haven't seen the need to do this so far and it makes it impossible to have setup run before and after an arbitrary group of tests defined by some tag, because at any time a test with that tag might get added. Therefore I think registration of tests should be limited to a phase before tests get executed. Although I think it should be possible to start executing tests in a different thread while still working on the registration_ - *Jens Schauder*.
 
 - since jenkins is the major CI, it would be nice to have report generator in standard package - @ttddyy
 - Allow multiple parameters(data providers) and consumer tests in single class. (e.g.: [junit-dataprovider](https://github.com/TNG/junit-dataprovider))  - @ttddyy
-  - I think we should design an extension mechanism that allows third-party libraries to design their own APIs for providing parameters (without defining a new runner). We can either provide our own implementation, or work with an existing open source project (like JUnit-params) to update their library to work without a custom runner (either via meta-annotations or an annotation like `@MethodParameterizer(JUnitParams.class)`) - kcooney
+  - _I think we should design an extension mechanism that allows third-party libraries to design their own APIs for providing parameters (without defining a new runner). We can either provide our own implementation, or work with an existing open source project (like JUnit-params) to update their library to work without a custom runner (either via meta-annotations or an annotation like `@MethodParameterizer(JUnitParams.class)`)_ - kcooney
 
 ## Reporting / Listener API
 
@@ -43,4 +43,4 @@ There should be a separate API for informing interested parties (IDEs, CI-Server
 ### Test Result Format
 
 - The Exchange Format of the Test report (currently an XML Format) is also important. As far as I know, there is no easy API to handle the files and no specification (DTD, XSD..) for this XML format. The files are consumed by a lot of tools (IDEs or CI Tools like Jenkins). Merging multiple report files or producing a dashboard is also an important feature. I know only an Ant Task to achieve this. @jmini
-  - The XML format was created by the Apache Ant team, and is produced by various build tools, not JUnit. There is an [XSD specification](https://windyroad.com.au/dl/Open%20Source/JUnit.xsd). Most (if not all) IDEs use a custom format, because you cannot stream the XML report format during the test run, and IDE users want immediate feedback. We could provide a supported API for the XML format, but I think we should consider designing a streaming test result API (and possibility have a listener implementation that produced the Ant XML format from that API). I personally think we should leave building dashboards to other projects - kcooney
+  - _The XML format was created by the Apache Ant team, and is produced by various build tools, not JUnit. There is an [XSD specification](https://windyroad.com.au/dl/Open%20Source/JUnit.xsd). Most (if not all) IDEs use a custom format, because you cannot stream the XML report format during the test run, and IDE users want immediate feedback. We could provide a supported API for the XML format, but I think we should consider designing a streaming test result API (and possibility have a listener implementation that produced the Ant XML format from that API). I personally think we should leave building dashboards to other projects_ - kcooney
