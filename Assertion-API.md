@@ -27,9 +27,11 @@ Cons:
 * Failed tests are hard to diagnose and debug. (No helpful error messages. Stack trace involving lambdas are most often not helpful.)
 * Intentions are sometimes unclear (what's this `Stream` of `Matcher`s black magic?)
 
-> The cons only apply when one uses only predicates, but instead of predicates we could use function of type T -> `Option[Description]` for asserting on `T`. 
+> The cons only apply when one uses only predicates, but instead of predicates we could use function of type T -> `Option[Description]` for asserting on `T`. *schauder*
 
 # Bridge Hamcrest
+
+> we could provide bridges to Hamcrest and other popular assertion libraries as optional dependencies. After seeing AssertJ, I'm not very happy with JUnit pushing Hamcrest *schauder*
 
 Need to find a way to bridge between Hamcrest `Matcher`s and `FunctionalInteface`s. This includes `Function`s as well, because all matchers that take an argument can effectively be seen as applying a transform on the input.
 
