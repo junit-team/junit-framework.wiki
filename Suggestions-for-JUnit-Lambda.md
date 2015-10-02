@@ -27,6 +27,7 @@ See [Extending-JUnit's-Standard-Behaviour](Extending-JUnit's-Standard-Behaviour)
   - Change base package to 4allow separation between JUnit <= 4 from 5?
 - What JDK versions should be supported?
   - Max version for Android?
+    - _I strongly feel that the core JUnit library would work on Android. If we need to use language features not supported by Android (lambdas, default methods etc) we should do that in an extension library. We could use APIs not supported by Android by checking the SDK version._ - kcooney
   - Could the Runner API require higher version than JUnit core?
     - _I am confused by this... wouldn't the core API need to call into the runner API? - kcooney_
 
