@@ -55,10 +55,10 @@ E.g. one can write `assertThat(x, after(X::getSomething, is(y))` and the error m
 
 # Fluent
 
-Traditionally, expanding the volcabulary of a fluent system (e.g. AssertJ) requires implementing special classes and using loads of generic tricks. This is not simple or lambda friendly. I propose we create a new one with minimal built-in asserts but be super extensible through the following methods:
+Traditionally, expanding the volcabulary of a fluent system (e.g. AssertJ) requires implementing special classes and using loads of generic tricks. This is not simple nor lambda friendly. I propose we create a new one with minimal built-in asserts but be super extensible through the following methods:
 
 1. Ad-hoc definition: supply a `Predicate`/`Function` with some descriptions: `assertThat(person).whose(p => p.getAge(), "age").is(i => i > 30, "greater than 30)`
-2. Poor man's traits: extention through combining `FunctionalInterface`s:
+2. Poor man's traits: extention through combining interfaces:
 
 ```
 interface Person {
@@ -72,6 +72,8 @@ interface Assertions<T> {
     default void is(T expected) {
         // ...
     }
+
+    // Ad-hoc, other defaults...
 }
 
 interface IntegerAssertion extends Assertions<Integer> {
@@ -116,6 +118,12 @@ class PersonTest implements MyAsserts {
     }
 }
 ```
+Cons:
+* Yet another library. High levels of overlap with AssertJ/Google Truth
+Pros:
+* Clear and simple
+* Library-neutral: Can easily bridge any existing assertion library (Hamcrest, AssertJ, etc.)
+* Augmentable/Upgradeable: As everything is glued together using interfaces only, one can overlay an entirely different set of code (e.g. to improve error reporting, to bridge another assertion library) on top without affecting user code.
 
 # Do we need an assertion API/library in JUnit
 
