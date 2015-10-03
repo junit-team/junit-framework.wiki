@@ -5,7 +5,8 @@ This wiki is supposed to both collect ideas from the community and to document t
 - Feel free to rearrange stuff to give it structure or make it easier to understand.
 - Please DO NOT delete ideas just because you don't like them or think your approach is superior.
 - If you just want to add one or few lines, add it to an existing page. Otherwise create a new page.
-- You can contribute anonymously or add your name to your contribution. 
+- You can contribute anonymously or add your name to your contribution. Like this - schauder
+- Comments should _be italic_ to make them easier to distinguish from feature proposals.
 
 ## Collecting Material and Suggestions
 
@@ -15,3 +16,4 @@ This wiki is supposed to both collect ideas from the community and to document t
 ## Documenting the Prototype Implementation
 
 The first official prototype will come into being when the implementation phase of JUnit Lambda will start (late October 2015)
+
