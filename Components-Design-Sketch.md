@@ -40,6 +40,7 @@ Ideally Rules would be used to implement as much as possible of the core functio
 
   - _The idea to make all this stuff work based on one concept, is to force that concept into becoming really universal so one can mix and match instances of that concept for any purpose anybody might come up with. The idea would be to make it like lists in LISP: really simple, yet powerful and omnipresent. Of course there is the other way of making it a hellish complicated thing, which can do all kinds of things but nobody understands it. That would be a bad thing._ - schauder
   - _if the API can be simple, then I would agree (but please don't call it a Rule), In most cases, I think we should follow the Single Responsibility Principal. More generally, I would prefer to hash out design ideas like this with prototyping in pairs_ - kcooney
+  - _About the SRP: The single responsibility of such an interface would be: modifiy a registered set of tests; I choose the term Rule just because I guess everybody here knows the term. I'm not at all glued to it._ - schauder
 
 In order to handle arbitrary tags, it must be possible to register Rules independent from TestSources. 
 
