@@ -47,7 +47,7 @@ Ideally Rules would be used to implement as much as possible of the core functio
 
 In order to handle arbitrary tags, it must be possible to register Rules independent from TestSources. 
 
-#### Proposal 2 - MetaRule, StatementFactory,
+#### Proposal 2 - MetaRule and StatementFactory
 
 ##### `MetaRule`
 
