@@ -7,7 +7,7 @@ There are diverse aspects that could be extended or changed from JUnit's core be
   - parametrization
   - ordering/sorting
   - dependency injection
-    - possibly support this simply with extension points that allow the extension to create the test class or do post-creational updates of the test class
+    - possibly support dependency injection and parameterization simply with extension points that allow the extension to create the test class or do post-creational updates of the test class
   - rule-like objects that act on the class level and the method level
 - life cycle events (ex: allowing an extension to have a long-lived service that stops when it is notified that the test run is ending)
 - better support for integration tests - kcooney
