@@ -51,8 +51,8 @@ In order to handle arbitrary tags, it must be possible to register Rules indepen
 
 ##### `MetaRule`
 
-**Purpose:** augment behavior at the method or class level
-**Design Pattern:** Decorator
+- **Purpose:** augment behavior at the method or class level
+- **Design Pattern:** Decorator
 
 A `MetaRule` would allow a single object to decorate the `Statement` chain at a class level and method level. It should be easy to have the meta rule create an object that lives for the life cycle of the class or suite that it modifies (without having to store that object in an evil static field).
 
@@ -66,8 +66,8 @@ Use cases include:
 
 ##### `StatementFactory`
 
-**Purpose:** create instances of the test class
-**Design Pattern:** Factory
+- **Purpose:** create instances of the test class
+- **Design Pattern:** Factory
 
 A `MethodFactory` would allow a single object to create one or more `Statement ` instances that run a test.
 
