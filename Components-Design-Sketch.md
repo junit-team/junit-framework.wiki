@@ -47,7 +47,7 @@ Ideally Rules would be used to implement as much as possible of the core functio
 
 In order to handle arbitrary tags, it must be possible to register Rules independent from TestSources. 
 
-#### Proposal 2 - MetaRule, StatementFactory, Modifier
+#### Proposal 2 - MetaRule, StatementFactory,
 
 ##### `MetaRule`
 
@@ -78,9 +78,9 @@ Use cases include:
 - Parameterized tests
 - Dependency injection using constructor injection
 
-##### `Modifier`
+### `Modifier`
 
-- **Purpose:** sort or reorder the test tree
+- **Purpose:** sort, reorder or trim the test tree
 - **Design Pattern:** Visitor
 
 ### TestListener
