@@ -81,7 +81,9 @@ Use cases include:
 ##### `Ordering`
 
 - **Purpose:** sort or reorder tests
-- **Design Pattern:**
+- **Design Pattern:** Sorter
+
+
 
 ##### `Filter`
 
