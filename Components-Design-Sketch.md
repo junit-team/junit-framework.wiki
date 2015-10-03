@@ -30,7 +30,7 @@ This is to allow IDEs and similar tools to reexecute tests or test sets efficien
 
 Additionally the TestSource should be able to register tags and/or key-value pairs with each test, probably the information above should just be a special case of such tags or key-value pairs.
 
-### Test Exrebs Points
+### Test Extension Points
 
 #### Proposal 1 - one extension point
 
