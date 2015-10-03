@@ -30,7 +30,9 @@ This is to allow IDEs and similar tools to reexecute tests or test sets efficien
 
 Additionally the TestSource should be able to register tags and/or key-value pairs with each test, probably the information above should just be a special case of such tags or key-value pairs.
 
-### Rules
+### Test Exrebs Points
+
+#### Proposal 1 - one extension point
 
 Rules similar to what we have in JUnit4 should be applicable based on tags/key-value pairs and allow for execution of code before, after and instantiation of a test or a test set defined by a common tag/key-value pair.
 
@@ -44,6 +46,41 @@ Ideally Rules would be used to implement as much as possible of the core functio
   - _Current rules act as a decorator for a single test or suite. Reordering tests are different responsibilities in JUnit currently; I'm very curious how one would create a simple interface that can do both. Parameterization is certainly a different responsibility because it involves creating an instance of the test multiple times for each method (I am having a very hard time understanding how we could allow more than one object to parameterize a test method, but we support multiple rules modifying the tests in a class). In any case, I still believe we shouldn't focus too much on design on the wiki, and instead do design in pairs in person (or for those that can't go in person, over code reviews)._ - kcooney
 
 In order to handle arbitrary tags, it must be possible to register Rules independent from TestSources. 
+
+#### Proposal 2 - MetaRule, StatementFactory, Orderering, Filter
+
+##### `MetaRule`
+
+**Purpose:** augment behavior at the method or class level
+**Design Pattern:** Decorator
+
+A `MetaRule` would allow a single object to decorate the `Statement` chain at a class level and method level. It should be easy to have the meta rule create an object that lives for the life cycle of the class or suite that it modifies (without having to store that object in an evil static field).
+
+A test class can have many meta rules.
+
+Use cases include:
+
+- Start a server before any test methods run, and have each method get the connection parameters from the rule
+- Create a temporary database before any test methods start, and rollback the transactions after every test method
+- Create a dependency injection container before any if the test methods run, and inject data into the test using method injection
+
+##### `StatementFactory`
+
+**Purpose:** create instances of the test class
+**Design Pattern:** Factory
+
+A `MethodFactory` would allow a single object to create one or more `Statement ` instances that run a test.
+
+A test class can have only one StatementFactory.
+
+Use cases include:
+
+- Parameterized tests
+- Dependency injection using constructor injection
+
+##### Ordering
+
+##### Filter
 
 ### TestListener
 
