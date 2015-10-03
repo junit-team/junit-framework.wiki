@@ -78,7 +78,7 @@ Use cases include:
 - Parameterized tests
 - Dependency injection using constructor injection
 
-### `Modifier`
+### Modifier
 
 - **Purpose:** sort, reorder or trim the test tree
 - **Design Pattern:** Visitor
