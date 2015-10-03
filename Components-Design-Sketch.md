@@ -78,9 +78,15 @@ Use cases include:
 - Parameterized tests
 - Dependency injection using constructor injection
 
-##### Ordering
+##### `Ordering`
 
-##### Filter
+- **Purpose:** sort or reorder tests
+- **Design Pattern:**
+
+##### `Filter`
+
+- **Purpose:** remove or select tests
+- **Design Pattern:**
 
 ### TestListener
 
