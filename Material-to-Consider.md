@@ -17,6 +17,7 @@ Let's add existing stuff (like JUnit 4 extensions) that might be valuable input 
 - Parameterization
   - [junit-dataprovider](https://github.com/TNG/junit-dataprovider)
   - [junitparams](https://github.com/Pragmatists/junitparams)
+- A little repository where I play around with my ideas, how JUnit Lambda might look like: https://github.com/schauder/junit-lambda-spike
 
 ## Early proposals from JUnit team
 
