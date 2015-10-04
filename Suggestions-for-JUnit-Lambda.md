@@ -21,6 +21,10 @@ See [Extending-JUnit's-Standard-Behaviour](Extending-JUnit's-Standard-Behaviour)
 - Use interface default methods for ...
 - Use inherited attributes for ...
 
+## Contexts as an abstraction over Class/Testbased setup and teardown
+
+See [Contexts as an abstraction over Class/Testbased setup and teardown](Contexts as an abstraction over Class/Testbased setup and teardown)
+ 
 ## Diverse 
 
 - Provide backwards compatibility to JUnit 4 or have a reasonable migration path?
