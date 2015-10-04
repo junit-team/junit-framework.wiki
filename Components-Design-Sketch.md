@@ -55,6 +55,8 @@ Ideally Rules would be used to implement as much as possible of the core functio
 
     _Of course there could be syntactic sugar for this, but that would be responsibility of the TestSource._ - schauder
 
+  - [_I think I found the abstraction I was looking for_](https://github.com/junit-team/junit-lambda/wiki/Contexts-as-an-abstraction-over-Class-Testbased-setup-and-teardown) - schauder
+
 In order to handle arbitrary tags, it must be possible to register Rules independent from TestSources. 
 
 #### Proposal 2 - MetaRule and StatementFactory
