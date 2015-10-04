@@ -44,6 +44,16 @@ Ideally Rules would be used to implement as much as possible of the core functio
   - _if the API can be simple, then I would agree (but please don't call it a Rule), In most cases, I think we should follow the Single Responsibility Principal. More generally, I would prefer to hash out design ideas like this with prototyping in pairs_ - kcooney
   - _About the SRP: The single responsibility of such an interface would be: modifiy a registered set of tests; I choose the term Rule just because I guess everybody here knows the term. I'm not at all glued to it._ - schauder
   - _Current rules act as a decorator for a single test or suite. Reordering tests are different responsibilities in JUnit currently; I'm very curious how one would create a simple interface that can do both. Parameterization is certainly a different responsibility because it involves creating an instance of the test multiple times for each method (I am having a very hard time understanding how we could allow more than one object to parameterize a test method, but we support multiple rules modifying the tests in a class). In any case, I still believe we shouldn't focus too much on design on the wiki, and instead do design in pairs in person (or for those that can't go in person, over code reviews)._ - kcooney
+  - _With tests being lambdas I don't see the need for a facility for parameterized tests. One can simply iterate over the test parameters and register multiple test. Something like this_
+
+            public class MyTest{{
+                for(int i=0; i++; i<10)
+                    test("Test #" + i, ()->{
+                        // test what ever you need to test using i
+                    });
+            }}
+
+    _Of course there could be syntactic sugar for this, but that would be responsibility of the TestSource._ - schauder
 
 In order to handle arbitrary tags, it must be possible to register Rules independent from TestSources. 
 
