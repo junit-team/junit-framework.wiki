@@ -22,6 +22,7 @@
 - Parameters for a test being determined during a test run (aka Data Providers)
 - New tests being dynamically added during the test run (allowing tests to "queue up" new tests etc) - kcooney
   - _I'm sceptical about this one. I haven't seen the need to do this so far and it makes it impossible to have setup run before and after an arbitrary group of tests defined by some tag, because at any time a test with that tag might get added. Therefore I think registration of tests should be limited to a phase before tests get executed. Although I think it should be possible to start executing tests in a different thread while still working on the registration_ - *Jens Schauder*.
+  - The main example of this I've seen is wanting to generate tests from rows in a data file or dynamically computed collection.  Current requirements mean that either the data file has to be opened before any tests run (holding on to resources much longer than necessary), or the whole data file has to be treated as a single test.  Jens, do you have an example of what "an arbitrary group of tests defined by some tag" means more specifically?  I think there may be a way to get both here.
 
 - since jenkins is the major CI, it would be nice to have report generator in standard package - @ttddyy
 - Allow multiple parameters(data providers) and consumer tests in single class. (e.g.: [junit-dataprovider](https://github.com/TNG/junit-dataprovider))  - @ttddyy
