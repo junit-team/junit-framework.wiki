@@ -34,6 +34,43 @@ This is both an example of what to do and a counter example. We provided paramet
 
 Instead, we could provide extension points to allow third-party developers to specify a strategy for parameterized tests
 
+#### Parameterized tests, a second take
+- by saff
+
+"If you release it, you're going to maintain it."
+
+Parameterized was never intended to be a first-class citizen of the JUnit interface; I wrote it late in the JUnit 4.0 development cycle as a demonstration that since Runner could be used to enable parameters in tests, we didn't need a built-in, irreplaceable parameter-parsing functionality.  I knew from the first that it wasn't full-featured, nor flexible enough for power users.
+
+However, by releasing it in the main JUnit source tree, with docs in the main JUnit javadoc, it was naturally seen by users that "this is how JUnit developers want us to write parameterized tests", and so there's been a constant flow of feature requests to beef up this quick one-off demonstration code, and a surprising number of people see using a third-party package like JUnitParams to be somehow going against the philosophy of JUnit, rather than the real intent all along.
+
+The Theories runner had very similar problems.
+
+I'd strongly recommend that in JUnit 5, the team be very careful with what they release with the package, and to publish a fair amount of even seemingly "core" functionality as written examples to inspire third-party experimentation.
+
+## Complementarily, an extension point should be good at one thing
+
+- by saff
+
+### Summary
+
+Let an extension point be good at what it's good at, and don't be afraid to introduce new extension points to handle weak points in existing ones.
+
+### Reasoning
+
+- It's tempting to enable new functionality by extending the interface of an existing extension point, or deprecating an old interface to add a new one.
+- However, it can be difficult to retrofit the new interface for happy implementors of the old extension point
+- And as an extension point grows more and more flexibility, the ways its methods combine can get quite complicated.
+
+### Examples
+
+#### Runner
+
+I've been told on multiple occasions that Runner is a failure as an extension point because two Runners cannot be combined.  But Runner's primary goal was always that it allowed complete replacement of the functionality of the built-in behavior; there's no well-defined composition of complete replacement.
+
+Instead, we worked to add extension points to many of the already-defined Runners, like Rules (mentioned above), to make it easier to write extensions that want to do "what the built-in behavior does, with one small change", which has more easily defined semantics of composition.
+
+This has an additional advantage, in that custom runners other than the built-in ones can also, if they wish, look for and execute Rules, making Rules re-usable across many Runners.
+
 ## It should be hard to write tests that behave differently based on how they are run
 
 ### Summary
