@@ -105,7 +105,7 @@ To quote David Saff:
 - The quote from David was in a thread about supporting meta annotations
 - This has come up when people have proposed adding behavior via package-level annotations
 
-## Minimize third-party dependencies (to zero, if at all possible!)
+## Minimize dependencies (especially third-party)
 
 - by saff
 
@@ -126,3 +126,9 @@ JUnit should very, very rarely (if ever!) add dependencies to third-party librar
 JUnit added an explicit dependency on Hamcrest in order to effectively offload the development of an assertion library to a different party.  Not long after, Hamcrest 1.2 was released, which introduced compile-breaking changes in Matcher typing.  Some users were tied to Hamcrest 1.1 because they were using it in their production code.  Soon, others were similarly tied to Hamcrest 1.2, for similar reasons.  It suddenly became impossible to release a single version of JUnit that would compile for both sets of users.
 
 Sadly, this tight integration was never really necessary; it would have been easy to have simply suggested that users use both packages together, and static import the assertThat method from hamcrest into their JUnit tests.
+
+#### JDK level
+
+We have also tended to be very conservative in requiring new JDK versions; there are often good reasons why people need to be able to test and maintain code that requires old JDK versions, and to break that just because there's a new release, or there's a small API improvement that promises cleaner code, is not worth it.
+
+This will be especially tricky as the JUnit Lambda team looks at Java 8 features.  On the one hand, Java 8 is a language change potentially as big as Java 5, which prompted the birth of the totally new JUnit 4 API.  On the other hand, adoption of Java 8 may be even slower than Java 5, especially on platforms like Android, so unnecessarily requiring Java 8 for features that don't strictly need it will limit the new API's reach, and it may be necessary to eschew nice Java-8-enabled idioms _within_ the JUnit code base even while supporting developers who want to use Java-8-enabled features in their client test code.
