@@ -12,6 +12,8 @@ JUnit is a simple framework for writing repeatable tests of Java code using Java
 
 ## Prefer extension points over features
 
+- by kcooney
+
 ### Summary
 
 It's better to enable new functionality by creating or augmenting an extension point rather than adding the functionality as a core feature.
@@ -72,6 +74,8 @@ Instead, we worked to add extension points to many of the already-defined Runner
 This has an additional advantage, in that custom runners other than the built-in ones can also, if they wish, look for and execute Rules, making Rules re-usable across many Runners.
 
 ## It should be hard to write tests that behave differently based on how they are run
+
+- by kcooney
 
 ### Summary
 
