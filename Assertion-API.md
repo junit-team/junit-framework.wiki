@@ -53,6 +53,8 @@ According to [stackoverflow](http://stackoverflow.com/a/19845393/499922), you ca
 
 E.g. one can write `assertThat(x, after(X::getSomething, is(y))` and the error message can be something like "Expecting ${x.toString()} after X::getSomething is ${y} but is ${z}".
 
+- saff: I spent many weeks trying to get something magical like this to work in a way that I could recommend, and I don't think it's doable.  (a) As mentioned above, serialization of lambdas appears to be implementation-dependent.  (b) it breaks down when the user wants to talk about operations beyond just a single method call, something that happens a lot of the time in Java 8 code.
+
 # Fluent
 
 Traditionally, expanding the vocabulary of a fluent system (e.g. AssertJ) requires implementing special classes and using loads of generic tricks. This is not simple nor lambda friendly. I propose we create a new one with minimal built-in asserts but be super extensible through the following methods:
