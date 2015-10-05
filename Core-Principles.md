@@ -107,6 +107,8 @@ To quote David Saff:
 
 ## Minimize third-party dependencies (to zero, if at all possible!)
 
+- by saff
+
 ### Summary
 
 JUnit should very, very rarely (if ever!) add dependencies to third-party libraries.  Instead, JUnit should, if needed, include extension points that make it easy for those libraries, or (fourth-party?) integrators, to write the glue code
