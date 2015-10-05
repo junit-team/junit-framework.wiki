@@ -100,3 +100,23 @@ To quote David Saff:
 
 - The quote from David was in a thread about supporting meta annotations
 - This has come up when people have proposed adding behavior via package-level annotations
+
+## Minimize third-party dependencies (to zero, if at all possible!)
+
+### Summary
+
+JUnit should very, very rarely (if ever!) add dependencies to third-party libraries.  Instead, JUnit should, if needed, include extension points that make it easy for those libraries, or (fourth-party?) integrators, to write the glue code
+
+### Reasoning
+
+- JUnit has always been a small development group.
+- Third-party libraries can be upgraded in breaking ways.
+- Keeping up with these changes can suck all of the development group's time.
+
+### Example
+
+#### Hamcrest
+
+JUnit added an explicit dependency on Hamcrest in order to effectively offload the development of an assertion library to a different party.  Not long after, Hamcrest 1.2 was released, which introduced compile-breaking changes in Matcher typing.  Some users were tied to Hamcrest 1.1 because they were using it in their production code.  Soon, others were similarly tied to Hamcrest 1.2, for similar reasons.  It suddenly became impossible to release a single version of JUnit that would compile for both sets of users.
+
+Sadly, this tight integration was never really necessary; it would have been easy to have simply suggested that users use both packages together, and static import the assertThat method from hamcrest into their JUnit tests.
