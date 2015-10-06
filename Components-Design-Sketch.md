@@ -54,6 +54,7 @@ Ideally Rules would be used to implement as much as possible of the core functio
             }}
 
     _Of course there could be syntactic sugar for this, but that would be responsibility of the TestSource._ - schauder
+    - _Two reasons I am not fond of that solution 1) we want to support parameterized tests even for projects that cannot use Java 8, 2) we don't want to eagerly load all parameterized data upfront_ - kcooney
 
   - [_I think I found the abstraction I was looking for_](https://github.com/junit-team/junit-lambda/wiki/Contexts-as-an-abstraction-over-Class-Testbased-setup-and-teardown) - schauder
 
