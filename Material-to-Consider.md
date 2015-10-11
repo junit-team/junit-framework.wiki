@@ -17,6 +17,7 @@ Let's add existing stuff (like JUnit 4 extensions) that might be valuable input 
 - Parameterization
   - [junit-dataprovider](https://github.com/TNG/junit-dataprovider)
   - [junitparams](https://github.com/Pragmatists/junitparams)
+  - [lambda-parameterized](https://github.com/buchner/lambda-parameterized): Proof of concept for type safe parameterized JUnit 4 tests with the help of  lambda expressions.
 - A little repository where I play around with my ideas, how JUnit Lambda might look like: https://github.com/schauder/junit-lambda-spike
 - _[Tumbler-Glass](https://tumbler-glass.googlecode.com/hg/apidocs/tumbler/Tumbler.html), a metadata injection and reporting tool_ - mlschechter
 - [Some Java8 experiments](https://github.com/bechte/JUT)
