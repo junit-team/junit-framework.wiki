@@ -3,12 +3,15 @@ There are diverse aspects that could be extended or changed from JUnit's core be
 - Have a different way of collecting tests (like in ClasspathSuite)
   - If we do this, please have a standard annotation to specify that a test class is just a collection of other tests (maybe `@ExplicitSuite`). If I have an `SmokeTests` source file in my package that selects tests annotated with `@smoke`, and someone tells their IDE to run all tests in the package, the tests included in `SmokeTests` shouldn't be run twice (once individually, and once as part of the suite). - kcooney
 - Parse a different file format to specify tests (eg. Fit tests, cucumber tests) (_[Gherkin](https://github.com/cucumber/cucumber/wiki/Gherkin) specification support would also be nice to have_ - mlschechter)
-- Providing extension points that enable behavior that currently requires a runner - kcooney (_I think this is where the intent is also to address the current limitation that execution/behavior/reporting currently provided via a runner cannot be aggregated; for example, adding Spring contexts to tests using [JUnitParams](https://github.com/Pragmatists/JUnitParams)_ - mlschechter)
+- Providing extension points that enable behavior that currently requires a runner - kcooney 
   - parameterization
   - ordering/sorting
   - dependency injection
     - possibly support dependency injection and parameterization simply with extension points that allow the extension to create the test class or do post-creational updates of the test class
   - rule-like objects that act on the class level and the method level
+  - 
+  - _I think this is where the intent is also to address the current limitation that execution/behavior/reporting currently provided via a runner cannot be aggregated; for example, adding Spring contexts to tests using [JUnitParams](https://github.com/Pragmatists/JUnitParams)_ - mlschechter)
+    - _I am not convinced that finding a way to aggregate runners is the best solution; I am not even sure it is possible. IMHO too much behavior is buried in `ParentRunner` and more focused extension points that provided better separation of concerns could make writing a custom runner unnecessary in most cases (including Spring)._ - kcooney
 - life cycle events (ex: allowing an extension to have a long-lived service that stops when it is notified that the test run is ending)
 - better support for integration tests - kcooney
   - possibly can be done by third parties if we added support for dependency injection and class/test-run life cycle events
