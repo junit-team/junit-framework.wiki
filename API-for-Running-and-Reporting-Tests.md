@@ -2,6 +2,7 @@
 - Starting all tests in a given project / folder / class
   - I think allowing third parties to provide test discovery strategies could be an interesting solution to this - kcooney
 - Starting a subset of tests given some filtering criteria
+  - including subset of parameterized tests
 - Watching the progress of running tests
 - Collecting the result of tests run with all necessary details (eg Stack trace, source position)
   - capture stdout/stderr per test - @ttddyy
