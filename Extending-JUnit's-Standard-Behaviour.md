@@ -15,3 +15,6 @@ There are diverse aspects that could be extended or changed from JUnit's core be
 - better support for integration tests - kcooney
   - possibly can be done by third parties if we added support for dependency injection and class/test-run life cycle events
 - Support Assert.xyz methods in asynchronous flows / threads. - hoegertn
+- What if instantiation of individual tests were "lazy": Tests instantiated and executed one at a time rather than all instantiated then all executed? What if the decision about what next test to instantiate and execute could be based on factors such as the outcome of the previous test?
+  - One thing that holds back [junit-quickcheck](https://github.com/pholser/junit-quickcheck) from full-fledged QuickCheck-ness is its lack of shrinking. When a theory fails on a given set of inputs, a shrinking QuickCheck would continue to execute the theory with progressively "smaller" inputs (whatever an input's "size" means, based on its type) until the theory passes or until the inputs can get no smaller. Then, for that theory you have a (hopefully) way smaller counterexample to diagnose your code with.
+  - It would be great if the thing that executes junit-quickcheck theories could have the opportunity to inject a new execution of a failing theory with smaller inputs into the execution "plan" of the JUnit run. 
