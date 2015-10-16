@@ -22,7 +22,7 @@ Let's add existing stuff (like JUnit 4 extensions) that might be valuable input 
 - A little repository where I play around with my ideas, how JUnit Lambda might look like: https://github.com/schauder/junit-lambda-spike
 - _[Tumbler-Glass](https://tumbler-glass.googlecode.com/hg/apidocs/tumbler/Tumbler.html), a metadata injection and reporting tool_ - mlschechter
 - [Some Java8 experiments](https://github.com/bechte/JUT)
-
+- [Lambda-Behave](https://github.com/RichardWarburton/lambda-behave): A test framework for Java 8 based on lambdas. 
 ## Early proposals from JUnit team
 
 ###Proposal 1 : Using initialization blocks and lambdas to define tests
