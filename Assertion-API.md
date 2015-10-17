@@ -5,7 +5,7 @@ The point of providing an assertion API/library:
 * Improves readability and structure
 
 Reasons to consider not writing another assertion library
-* Projects like Hamcrest, Fest, AssertJ and Truth already do this job quite well.
+* Projects like [Hamcrest](http://hamcrest.org/JavaHamcrest/), [Fest](https://github.com/alexruiz/fest-assert-2.x), [AssertJ](http://joel-costigliola.github.io/assertj/) and [Truth](http://google.github.io/truth/) already do this job quite well.
 * Designing a new API for assertions is much harder than many people think
 * The core JUnit code doesn't need to be made aware of the specific assertion library that the developer uses, so assertion libraries can be released as a separate project
 [More discussion](#do-we-need-an-assertion-apilibrary-in-junit)
@@ -133,3 +133,5 @@ Pros:
 _Most test frameworks (including non-Java ones) include assertion facilities and searches for "JUnit assert" [eclipse](https://www.google.co.uk/trends/explore#q=junit assert%2C assertj%2Bfest assertion%2Bgoogle truth assertion%2BCheck4J%2C hamcrest) other popular libraries combined, so it's safe to say the users expect one to be there. However, as part of a test framework, we should probable aim for a simple and extensible one. The current `Assert` class achieves the latter with Hamcrest, but it is not lambda friendly. So I think we should provide another way of extension_. -- @billc.cn
 
 _The question isn't whether JUnit should have an assertion API (it has one already). The question is whether we should build a new assertion API and ship it as part of JUnit Lambda. Again, the core JUnit code would not depend on such an API, so it is a good candidate for functionality that can be created and grow outside of JUnit-core. If you are really passionate about making such an API, how about creating a new project under github/junit-team for this and experiment there? If people love it, we can add it to JUnit-Lambda._ - kcooney
+
+_I would prefer more effort to be spent on the "API for Running and Reporting Tests" than on a new assertion API/library. With AssertJ, Hamcrest and Truth there are three assertion libraries under active development. At least AssertJ (never used Truth and have not used Hamcrest for years) is far ahead of anything JUnit could offer. - @PascalSchumacher 
