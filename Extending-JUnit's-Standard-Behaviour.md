@@ -47,10 +47,6 @@ Provide first-class support for executing _integration tests_ in contrast to JUn
 * better support for integration tests - kcooney
   * possibly can be done by third parties if we added support for dependency injection and class/test-run life cycle events
 
-### Asynchronous Test Executions & Assertions
-
-Support `Assert.xyz(...)` methods in asynchronous flows / threads. - @hoegertn
-
 ### Conditional Test Execution
 
 What if the execution of individual tests were _conditional_ at run-time, with subsequent tests executed or ignored based on programmatic logic instead of a predetermined list of test methods per test class?
