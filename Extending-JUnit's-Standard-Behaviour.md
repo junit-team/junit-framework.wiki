@@ -33,8 +33,8 @@ Provide extension points that enable behavior that currently requires a runner, 
 * rule-like objects that act on the class level and the method level
  * _This is a "must have" feature._ - @sbrannen
  * _I think this is where the intent is also to address the current limitation that execution/behavior/reporting currently provided via a runner cannot be aggregated; for example, adding Spring contexts to tests using [JUnitParams](https://github.com/Pragmatists/JUnitParams)._ - @mlschechter
-   * _I am not convinced that finding a way to aggregate runners is the best solution; I am not even sure it is possible. IMHO too much behavior is buried in `ParentRunner`, and more focused extension points that provide better separation of concerns could make writing a custom runner unnecessary in most cases (including Spring)._ - @kcooney
-   * _I agree with your assessment of `ParentRunner`; I was looking for confirmation that this would be the place where we could add requirements that would clarify that the extension mechanism would be capable of what the above use case describes._ - @mlschechter
+    * _I am not convinced that finding a way to aggregate runners is the best solution; I am not even sure it is possible. IMHO too much behavior is buried in `ParentRunner`, and more focused extension points that provide better separation of concerns could make writing a custom runner unnecessary in most cases (including Spring)._ - @kcooney
+    * _I agree with your assessment of `ParentRunner`; I was looking for confirmation that this would be the place where we could add requirements that would clarify that the extension mechanism would be capable of what the above use case describes._ - @mlschechter
 
 ### Lifecycle Events
 
