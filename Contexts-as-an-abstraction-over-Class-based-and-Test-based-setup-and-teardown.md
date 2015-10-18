@@ -1,10 +1,12 @@
-originally created by - schauder
+## Overview
 
-In JUnit 4 and before there seems to be an abstraction missing. When looking at https://github.com/junit-team/junit-lambda/blob/proposals/src/test/java/org/junit/lambda/proposal02/examples/NestedTestContexts.java that TestContexts might be the thing I'm looking for.
+Originally created by @schauder.
+
+In JUnit 4 and prior versions there seems to be an abstraction missing. When looking at the [NestedTestContexts](https://github.com/junit-team/junit-lambda/blob/proposals/src/test/java/org/junit/lambda/proposal02/examples/NestedTestContexts.java) example, that `TestContext` might be the thing I'm looking for.
 
 ## What is bugging me
 
-In Junit4 we have
+In JUnit 4 we have
 
 * Before/After & Rules which work on a individual test level
 
@@ -20,24 +22,24 @@ I was missing the later two multiple times. For example consider integration tes
 
 ## Enter TestContext
 
-There is one RootContext that does not have a parent. All other TestContext have exactly one parent. Every test is a TestContext.
+There is one `RootContext` that does not have a parent. Every other `TestContext` has exactly one parent. Each test is a `TestContext`.
 
-Test modifiers (like the Rules from JUnit4), setup/teardown can be registered on TestContexts. 
+Test modifiers (like Rules from JUnit 4), setup/teardown can be registered on TestContexts. 
 
 Those test modifiers can among other things change the ordering of contained TestContexts.
 
-TestModifiers can get applied on a TestContexts on all levels.
+TestModifiers can get applied on a TestContext on all levels.
 
-JUnit4 style tests can create a TestContext for the TestClass and apply Rules/Before/After accordingly.
+JUnit 4 style tests can create a TestContext for the TestClass and apply Rules/Before/After accordingly.
 
-Probably it makes sense to build the TestContext hierarchie based on the package hierachie for Java code based tests, but JBehave kind of tests might differ.
+Probably it makes sense to build the TestContext hierarchy based on the package hierachy for Java code based tests, but JBehave kind of tests might differ.
 
 ## TestModifier
 
-TestModifier need the following:
+`TestModifier` needs the following:
 
 * Behavior (obviously)
 
-* A TestContext to which they are applied. TestModifiers have no effect what so ever on tests that are not contained (directly or indirectly) that TestContext.
+* A TestContext to which they are applied. TestModifiers have no effect whatsoever on tests that are not contained (directly or indirectly) in that TestContext.
 
 * The level on which they are triggered. So you might have a TestModifier on the `de.schauderhaft` package that gets invoked for each test (leaf nodes) of the TestContext hierarchy. I'm not sure if it makes sense to allow other levels than _the TestContext the TestModifier was registered for_ and _each test contained_ needs.
