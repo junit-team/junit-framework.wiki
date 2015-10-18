@@ -10,7 +10,7 @@ Wrapping single tests or groups of tests with some set-up and/or tear-down, like
 
 Have a different way of collecting tests (like in `ClasspathSuite`).
 
-* If we do this, please have a standard annotation to specify that a test class is just a collection of other tests (maybe `@ExplicitSuite`). If I have a `SmokeTests` source file in my package that selects tests annotated with `@Smoke` and someone tells their IDE to run all tests in the package, the tests included in `SmokeTests` msut not be run twice (once individually, and once as part of the suite). - @kcooney
+* _If we do this, please have a standard annotation to specify that a test class is just a collection of other tests (maybe `@ExplicitSuite`). If I have a `SmokeTests` source file in my package that selects tests annotated with `@Smoke` and someone tells their IDE to run all tests in the package, the tests included in `SmokeTests` msut not be run twice (once individually, and once as part of the suite)._ - @kcooney
 
 ### Test File Format
 
