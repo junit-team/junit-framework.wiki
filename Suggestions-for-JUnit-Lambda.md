@@ -14,7 +14,7 @@ See [API for Running and Reporting Tests](API-for-Running-and-Reporting-Tests).
 
 ## Extending and Modifying JUnit's standard behavior
 
-See [Extending-JUnit's-Standard-Behaviour](Extending-JUnit's-Standard-Behaviour).
+See [Extending JUnit's Standard Behaviour](Extending-JUnit's-Standard-Behaviour).
 
 ## Use of Latest Java Language Features
 
