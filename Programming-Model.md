@@ -4,4 +4,5 @@ This page incorporates ideas of what the JUnit Lambda programming model could lo
 
 # Asynchronous Test Execution & Assertions
 
-Support `Assert.xyz(...)` methods in asynchronous flows / threads. - @hoegertn
+* Support `Assert.xyz(...)` methods in asynchronous flows / threads. - @hoegertn
+* See also: [Assertion API](https://github.com/junit-team/junit-lambda/wiki/Assertion-Api)
