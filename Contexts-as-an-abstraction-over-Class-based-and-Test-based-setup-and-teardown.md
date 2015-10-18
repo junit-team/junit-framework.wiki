@@ -4,7 +4,7 @@ Originally created by @schauder.
 
 In JUnit 4 and prior versions there seems to be an abstraction missing. When looking at the [NestedTestContexts](https://github.com/junit-team/junit-lambda/blob/proposals/src/test/java/org/junit/lambda/proposal02/examples/NestedTestContexts.java) example, that `TestContext` might be the thing I'm looking for.
 
-## What is bugging me
+## Background
 
 In JUnit 4 we have
 
@@ -20,7 +20,7 @@ In JUnit 4 we have
 
 I was missing the later two multiple times. For example consider integration tests which all needed a certain setup based on a Spring context. Or limiting all tests to an execution time of n seconds.
 
-## Enter TestContext
+## TestContext
 
 There is one `RootContext` that does not have a parent. Every other `TestContext` has exactly one parent. Each test is a `TestContext`.
 
