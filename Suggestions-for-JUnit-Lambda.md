@@ -27,7 +27,7 @@ See [Extending-JUnit's-Standard-Behaviour](Extending-JUnit's-Standard-Behaviour)
 
 ## Contexts as an abstraction over Class- and Test-based setup and teardown
 
-See [Contexts as an abstraction over Class/Testbased setup and teardown](Contexts-as-an-abstraction-over-Class-Testbased-setup-and-teardown).
+See [Contexts as an abstraction over Class-based and Test-based setup and teardown](Contexts-as-an-abstraction-over-Class-based-and-Test-based-setup-and-teardown).
 
 ## Miscellaneous 
 
