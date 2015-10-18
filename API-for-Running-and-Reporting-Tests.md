@@ -28,7 +28,8 @@
 
 - since jenkins is the major CI, it would be nice to have report generator in standard package - @ttddyy
 - Allow multiple parameters(data providers) and consumer tests in single class. (e.g.: [junit-dataprovider](https://github.com/TNG/junit-dataprovider))  - @ttddyy
-  - _I think we should design an extension mechanism that allows third-party libraries to design their own APIs for providing parameters (without defining a new runner). We can either provide our own implementation, or work with an existing open source project (like JUnit-params) to update their library to work without a custom runner (either via meta-annotations or an annotation like `@MethodParameterizer(JUnitParams.class)`)_ - kcooney
+  - _I think we should design an extension mechanism that allows third-party libraries to design their own APIs for providing parameters (without defining a new runner). We can either provide our own implementation, or work with an existing open source project (like JUnit-params) to update their library to work without a custom runner (either via meta-annotations or an annotation like `@MethodParameterizer(JUnitParams.class)`)_ - @kcooney
+  - _I agree with @kcooney that we need to provide generic support for method argument resolution via a new extension model. Extensions should be able to register themselves for both instance-level dependency injection and method-level dependency injection (i.e., by resolving method arguments from their own custom source, whether it be from a data set for parameterized tests, from a Spring `ApplicationContext`, etc.). This functionality is analogous to Spring MVC's generic support for `HandlerMethodArgumentResolver`._ - @sbrannen
 
 ## Reporting / Listener API
 
