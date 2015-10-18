@@ -1,6 +1,6 @@
 There are numerous aspects of JUnit's core behavior that could be extensible via a first-class plugin or extension model.
 
-Please note that there is considerable overlap between this page and [API for Running and Reporting Tests](https://github.com/junit-team/junit-lambda/wiki/API-for-Running-and-Reporting-Tests)
+Please note that there is considerable overlap between this page and [API for Running and Reporting Tests](https://github.com/junit-team/junit-lambda/wiki/API-for-Running-and-Reporting-Tests).
 
 ### Test Method Invocation Wrapping
 
