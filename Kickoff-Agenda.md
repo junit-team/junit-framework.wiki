@@ -4,6 +4,11 @@
 - 09.45 - 10.15 Introduction
 - 10.15 - 10.30 Overview, History, Areas of Focus
 - 10.30 - 11.00 Coffee Break
+- 11.00 - 11.30 T1
+- 11.30 - 12.00 T2
+- 12.00 - 13.00 Lunch break
+- 13.00 - 13.30 T3
+- 13.30 - 14.00 T4
 
 ## Topics
 
