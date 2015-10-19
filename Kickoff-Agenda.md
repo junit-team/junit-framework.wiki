@@ -61,6 +61,10 @@ _TBD_
 - Conditional test execution
  - Ex: `@Category`, `@Ignore`, assumptions
  - `TestSkippedException` vs. `AssumptionViolatedException`
+ - programmatic support:
+  - `assumeThat(...)`, `assumeTrue(...)`
+  - `assumingThat(condition).thenExecute(() -> {})`
+  - `assumingThat(x).is(y).thenExecute(() -> {})`
 
 ### JUnit 5's extension model (Sam)
 
@@ -73,10 +77,6 @@ _TBD_
 - Conditional test execution
  - disabling/enabling of a test based on a _condition_
  - Ex: `@Category`, `@Ignore`, assumptions
- - programmatic support:
-  - `assumeThat(...)`, `assumeTrue(...)`
-  - `assumingThat(condition).thenExecute(() -> {})`
-  - `assumingThat(x).is(y).thenExecute(() -> {})`
 - pluggable expression parser (SPI) for evaluating conditions or generating names for parameterized test cases (e.g. `@Test(name="bla ${foo.bar}")`)?
 - Meta-annotations
 
