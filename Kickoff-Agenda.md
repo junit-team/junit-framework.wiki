@@ -53,6 +53,7 @@
 - disabling/enabling tests based on conditions, e.g. categories, `@Ignore`, assumptions
 - programmatic support: whenEnabled(condition, () -> {});
 - pluggable expression parser (SPI) for evaluating conditions or generating names for parameterized test cases (e.g. `@Test(name="bla ${foo.bar}")`)?
+- Meta-annotations
 
 ### API/SPI for executing/reporting test runs (Stefan, Matthias as backup)
 
