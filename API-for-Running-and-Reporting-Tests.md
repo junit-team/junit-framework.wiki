@@ -4,9 +4,9 @@ Please note that there is considerable overlap between this page and [Extending 
 
 ### Should support:
 - Starting all tests in a given project / folder / class
-  - I think allowing third parties to provide test discovery strategies could be an interesting solution to this - kcooney
+  - I think allowing third parties to provide test discovery strategies could be an interesting solution to this - @kcooney
   - I totally agree. The IDE / tools do know better which tests to run and where to find them. - @bechte
-  - I don't agree. By now it works with JUnit pretty well, but in the past I have seen multiple instances where the build tool did not execute the same tests as the IDE due to differences in the discovery process. Since I at least would like a discovery process from arbitrary sources (class files, text files, urls ...), JUnit should provide the API for this.
+  - I don't agree. By now it works with JUnit pretty well, but in the past I have seen multiple instances where the build tool did not execute the same tests as the IDE due to differences in the discovery process. Since I at least would like a discovery process from arbitrary sources (class files, text files, urls ...), JUnit should provide the API for this. - @schauder
 - Starting a subset of tests given some filtering criteria
   - including subset of parameterized tests
   - Filtering should be very flexible, not only by grouping with @Category. I could think of things like an easy query-dsl. But we should not dive into details here, rather we should provide a mechanism that is flexible and can provide details of filtering later on. - @bechte
@@ -23,7 +23,7 @@ Please note that there is considerable overlap between this page and [Extending 
 - Controlling test execution from a different process or JVM
 - Stopping test execution midway
 - The registration of more than one SPI (test execution engine)
-  - I'm not quite sure about this one. What is actually meant with "test execution engine"? Are we talking about different "runners" or completely different tools (like cucumber). In the first place, I would like JUnit to focus on itself and running Java tests. We should keep in mind, that there might be some kind of test proxys, allowing other tools to hook into the process. - @bechte
+  - I'm not quite sure about this one. What is actually meant with "test execution engine"? Are we talking about different "runners" or completely different tools (like cucumber). In the first place, I would like JUnit to focus on itself and running Java tests. We should keep in mind, that there might be some kind of test proxies, allowing other tools to hook into the process. - @bechte
 
 ### Might Support
 
@@ -37,10 +37,10 @@ Please note that there is considerable overlap between this page and [Extending 
   - To me, this seems something an IDE should handle for us!? - @bechte
 - Connect test run data with other data like coverage information
 - Parameters for a test being determined during a test run (aka Data Providers)
-- New tests being dynamically added during the test run (allowing tests to "queue up" new tests etc) - kcooney
-  - _I'm sceptical about this one. I haven't seen the need to do this so far and it makes it impossible to have setup run before and after an arbitrary group of tests defined by some tag, because at any time a test with that tag might get added. Therefore I think registration of tests should be limited to a phase before tests get executed. Although I think it should be possible to start executing tests in a different thread while still working on the registration_ - *Jens Schauder*.
+- New tests being dynamically added during the test run (allowing tests to "queue up" new tests etc) - @kcooney
+  - _I'm skeptical about this one. I haven't seen the need to do this so far and it makes it impossible to have setup run before and after an arbitrary group of tests defined by some tag, because at any time a test with that tag might get added. Therefore I think registration of tests should be limited to a phase before tests get executed. Although I think it should be possible to start executing tests in a different thread while still working on the registration._ - @schauder
   - The main example of this I've seen is wanting to generate tests from rows in a data file or dynamically computed collection.  Current requirements mean that either the data file has to be opened before any tests run (holding on to resources much longer than necessary), or the whole data file has to be treated as a single test.  Jens, do you have an example of what "an arbitrary group of tests defined by some tag" means more specifically?  I think there may be a way to get both here.
-  - What I mean by 'tag's is a generalization of JUnit4s categories. Tags could be things like `Needs-database` `uses-interface-y` and it should be able to wrap some kind of modifiers similar to Rules around tests with specific tags. Including, but not limited to running only tests with/without a tag. I think a way to solve the conflict would be to make the <test-discovery> - <test-registration> - <test-execution> like a pipeline, so that already registered tests can get executed, while still new tests are getting added. But code in the execution phase should not be able to add more tests. At least I'm still afraid that this would introduce problems later on. - schauder
+  - What I mean by 'tag's is a generalization of JUnit4s categories. Tags could be things like `Needs-database` `uses-interface-y` and it should be able to wrap some kind of modifiers similar to Rules around tests with specific tags. Including, but not limited to running only tests with/without a tag. I think a way to solve the conflict would be to make the <test-discovery> - <test-registration> - <test-execution> like a pipeline, so that already registered tests can get executed, while still new tests are getting added. But code in the execution phase should not be able to add more tests. At least I'm still afraid that this would introduce problems later on. - @schauder
   - In the future there should be no need to build the whole test tree upfront. IMO this is a downside of the current JUnit implementation. The framework should be flexible, allowing tests execute several times and to have report more than one result. I agree, that it will be dangerous to have some kind of queue which can be manipulated. But if a test is executed, the test itself should have to possibility to execute several tests in the context it is in. - @bechte
 - since jenkins is the major CI, it would be nice to have report generator in standard package - @ttddyy
 - Allow multiple parameters(data providers) and consumer tests in single class. (e.g.: [junit-dataprovider](https://github.com/TNG/junit-dataprovider))  - @ttddyy
