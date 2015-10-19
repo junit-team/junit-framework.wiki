@@ -93,6 +93,9 @@ _TBD_
 - lifecycle events
 - stopping/pause/restarting the current execution
 - launch parameters/configuration
-	- parallelized test cases
-	- pattern
-	- category?
+ - parallelized test cases
+ - pattern
+ - category?
+- report generation
+ - consider introducing a standardized XML format
+ - food for thought: [Generate JUnit XML report from JUnitCore](http://ttddyy.github.io/generate-junit-xml-report-from-junitcore/)
