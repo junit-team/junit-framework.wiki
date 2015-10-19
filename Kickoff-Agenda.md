@@ -33,7 +33,7 @@ _TBD_
 
 ## Topics
 
-### General topics (Johannes)
+### General Topics (Johannes)
 
 - min. required Java version?
 - third-party dependencies?
@@ -48,7 +48,7 @@ _TBD_
 - migration paths and migration tools?
 - feature matrix comparing different JUnit versions
 
-### Programming model (Marc)
+### Programming Model (Marc)
 
 - Test definition
 - Dynamic test registration (at runtime)
@@ -66,7 +66,7 @@ _TBD_
   - `assumingThat(condition).thenExecute(() -> {})`
   - `assumingThat(x).is(y).thenExecute(() -> {})`
 
-### JUnit 5's extension model (Sam)
+### JUnit 5's Extension Model (Sam)
 
 - Lifecycle callbacks (synchronous)
  - bootstrap vs. test execution
@@ -81,7 +81,7 @@ _TBD_
 - pluggable expression parser (SPI) for evaluating conditions or generating names for parameterized test cases (e.g. `@Test(name="bla ${foo.bar}")`)?
 - Meta-annotations
 
-### API/SPI for executing/reporting test runs (Stefan, Matthias as backup)
+### Test Execution and Reporting API/SPI (Stefan, Matthias as backup)
 
 - Test discovery on classpath/file system
 - Sorting/ordering
