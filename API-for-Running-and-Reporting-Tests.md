@@ -6,6 +6,7 @@ Please note that there is considerable overlap between this page and [Extending 
 - Starting all tests in a given project / folder / class
   - I think allowing third parties to provide test discovery strategies could be an interesting solution to this - kcooney
   - I totally agree. The IDE / tools do know better which tests to run and where to find them. - @bechte
+  - I don't agree. By now it works with JUnit pretty well, but in the past I have seen multiple instances where the build tool did not execute the same tests as the IDE due to differences in the discovery process. Since I at least would like a discovery process from arbitrary sources (class files, text files, urls ...), JUnit should provide the API for this.
 - Starting a subset of tests given some filtering criteria
   - including subset of parameterized tests
   - Filtering should be very flexible, not only by grouping with @Category. I could think of things like an easy query-dsl. But we should not dive into details here, rather we should provide a mechanism that is flexible and can provide details of filtering later on. - @bechte
@@ -16,7 +17,9 @@ Please note that there is considerable overlap between this page and [Extending 
     - _given that a) tests can start threads and b) tests can run in parallel, doing this will be slow and inaccurate. Instead, we could provide a way for the code starting the test run to attach a listener and add additional data to the test run report, so third-party developers could add this_ - kcooney
     - Interesting idea. Probably, not all data is required for all tests. Maybe we should not explicitly include this functionality in the framework, but provide an additional library that will take care of it? Therefore, the framework should provide an extension point such that this requirement can be fulfilled by a third-party library. - @bechte
 - Navigation from test result to source (which might or might not be Java code)
-  - A clear must-have. It should be possible to be directed to both, the test code and the production code - @bechte
+  - A clear must-have. It should be possible to be directed to both, the test code and the production code - 
+  - Don't agree: What does it even mean to navigate for a library? How are we supposed to identify the production code? Heck in many cases I as a developer can't tell what is getting tested. While JUnit should provide some reference to the source of a test (the Java class + method signature or line number, a text file + specification name), finding the source code (for a Java class) or identifying the likely relevant production code (by stripping Test from the class name) should be left to the IDE.
+@bechte
 - Controlling test execution from a different process or JVM
 - Stopping test execution midway
 - The registration of more than one SPI (test execution engine)
