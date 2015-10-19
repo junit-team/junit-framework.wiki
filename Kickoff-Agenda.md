@@ -69,6 +69,7 @@ _TBD_
 ### JUnit 5's extension model (Sam)
 
 - Lifecycle callbacks (synchronous)
+ - bootstrap vs. test execution
 - Method injection: Pluggable mechanism
 - Communication between extensions
 - Test discovery within a class
