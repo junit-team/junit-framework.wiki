@@ -1,3 +1,10 @@
+## Tuesday
+
+- 09.30 - 09.45 Welcome
+- 09.45 - 10.15 Introduction
+- 10.15 - 10.30 Overview, History, Areas of Focus
+- 10.30 - 11.00 Coffee Break
+
 ## Topics
 
 ### General stuff (Johannes)
