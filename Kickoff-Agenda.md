@@ -90,12 +90,12 @@ _TBD_
 - cross-process communication from IDEs and build tools using immutable data structures
 - communication protocol should be explicit and part of the API
 - report additional data and attach it to the test execution result (e.g. by returning a `Map` from test methods)
-- lifecycle events
-- stopping/pause/restarting the current execution
-- launch parameters/configuration
- - parallelized test cases
- - pattern
- - category?
-- report generation
+- lifecycle events (asynchronous)
+- stop/pause/restart the current execution
+- Launch Parameters (configuration)
+ - parallel test execution
+ - pattern/selector for which tests to execute
+ - category of tests to execute
+- Report generation
  - consider introducing a standardized XML format
  - food for thought: [Generate JUnit XML report from JUnitCore](http://ttddyy.github.io/generate-junit-xml-report-from-junitcore/)
