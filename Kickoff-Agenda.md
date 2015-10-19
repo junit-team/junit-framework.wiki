@@ -37,7 +37,7 @@ _TBD_
 
 - min. required Java version?
 - third-party dependencies?
-- modularisation
+- modularization
   - „add-on-modules“ (e.g. system-rules)
 - what should be kept from JUnit 4?
 - assertion library?
@@ -45,7 +45,7 @@ _TBD_
 - assumption library?
 - skipping tests
 - compatibility: using JUnit 3, 4, and 5 at the same time
-- migration paths?
+- migration paths and migration tools?
 - feature matrix comparing different JUnit versions
 
 ### Programming model (Marc)
@@ -57,8 +57,10 @@ _TBD_
 - Lazy evaluation of failure messages
 - Aggregated assertions
 - Interaction with extensions
-- nested „contexts“
-- categories?
+- Nested _contexts_
+- Conditional test execution
+ - Ex: `@Category`, `@Ignore`, assumptions
+ - `TestSkippedException` vs. `AssumptionViolatedException`
 
 ### JUnit 5's extension model (Sam)
 
@@ -67,9 +69,14 @@ _TBD_
 - Communication between extensions
 - Test discovery within a class
 - Test execution
-- nested „contexts“
-- disabling/enabling tests based on conditions, e.g. categories, `@Ignore`, assumptions
-- programmatic support: whenEnabled(condition, () -> {});
+- Nested _contexts_
+- Conditional test execution
+ - disabling/enabling of a test based on a _condition_
+ - Ex: `@Category`, `@Ignore`, assumptions
+ - programmatic support:
+  - `assumeThat(...)`, `assumeTrue(...)`
+  - `assumingThat(condition).thenExecute(() -> {})`
+  - `assumingThat(x).is(y).thenExecute(() -> {})`
 - pluggable expression parser (SPI) for evaluating conditions or generating names for parameterized test cases (e.g. `@Test(name="bla ${foo.bar}")`)?
 - Meta-annotations
 
