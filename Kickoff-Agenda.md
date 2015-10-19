@@ -35,9 +35,9 @@
 - Test discovery within a class
 - Test execution
 - nested „contexts“
-- disabling/enabling tests based on conditions, e.g. categories, @Ignore, assumptions
+- disabling/enabling tests based on conditions, e.g. categories, `@Ignore`, assumptions
 - programmatic support: whenEnabled(condition, () -> {});
-- pluggable expression parser (SPI) for evaluating conditions or generating names for parameterized test cases (e.g. @Test(name=„bla ${foo.bar}“))?
+- pluggable expression parser (SPI) for evaluating conditions or generating names for parameterized test cases (e.g. `@Test(name="bla ${foo.bar}")`)?
 
 ### API/SPI for executing/reporting test runs (Stefan, Matthias as backup)
 
@@ -47,7 +47,7 @@
 - Re-runnable, navigable test location source specification/description
 - cross-process communication from IDEs and build tools using immutable data structures
 - communication protocol should be explicit and part of the API
-- report additional data and attach it to the test execution result (e.g. by returning a Map from test methods)
+- report additional data and attach it to the test execution result (e.g. by returning a `Map` from test methods)
 - lifecycle events
 - stopping/pause/restarting the current execution
 - launch parameters/configuration
