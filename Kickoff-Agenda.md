@@ -1,0 +1,56 @@
+## Topics
+
+### General stuff (Johannes)
+
+- min. required Java version?
+- third-party dependencies?
+- modularisation
+  - „add-on-modules“ (e.g. system-rules)
+- what should be kept from JUnit 4?
+- assertion library?
+  - communicate successful assertions?
+- assumption library?
+- skipping tests
+- compatibility: using JUnit 3, 4, and 5 at the same time
+- migration paths?
+- feature matrix comparing different JUnit versions
+
+### Programming model (Marc)
+
+- Test definition
+- Dynamic test registration (at runtime)
+- Hierarchical structures/contexts
+- Exception testing
+- Lazy evaluation of failure messages
+- Aggregated assertions
+- Interaction with extensions
+- nested „contexts“
+- categories?
+
+### JUnit 5's extension model (Sam)
+
+- Lifecycle callbacks (synchronous)
+- Method injection: Pluggable mechanism
+- Communication between extensions
+- Test discovery within a class
+- Test execution
+- nested „contexts“
+- disabling/enabling tests based on conditions, e.g. categories, @Ignore, assumptions
+- programmatic support: whenEnabled(condition, () -> {});
+- pluggable expression parser (SPI) for evaluating conditions or generating names for parameterized test cases (e.g. @Test(name=„bla ${foo.bar}“))?
+
+### API/SPI for executing/reporting test runs (Stefan, Matthias as backup)
+
+- Test discovery on classpath/file system
+- Sorting/ordering
+- Filtering?
+- Re-runnable, navigable test location source specification/description
+- cross-process communication from IDEs and build tools using immutable data structures
+- communication protocol should be explicit and part of the API
+- report additional data and attach it to the test execution result (e.g. by returning a Map from test methods)
+- lifecycle events
+- stopping/pause/restarting the current execution
+- launch parameters/configuration
+	- parallelized test cases
+	- pattern
+	- category?
