@@ -4,7 +4,7 @@
 - 09.45 - 10.15 Introduction
 - 10.15 - 10.30 Overview, History, Areas of Focus
 - 10.30 - 11.00 Coffee Break
-- 11.00 - 11.30 General stuff (Johannes)
+- 11.00 - 11.30 General topics (Johannes)
 - 11.30 - 12.00 Programming model (Marc)
 - 12.00 - 13.00 Lunch break
 - 13.00 - 13.30 JUnit 5's extension model (Sam)
@@ -27,12 +27,13 @@
 
 ## Thursday
 
-- 09:00 
-- 
+_TBD_
+
+----
 
 ## Topics
 
-### General stuff (Johannes)
+### General topics (Johannes)
 
 - min. required Java version?
 - third-party dependencies?
