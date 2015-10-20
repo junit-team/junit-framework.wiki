@@ -1,4 +1,4 @@
-Collection of suggestions for the upcoming JUnit Lambda project (a.k.a., JUnit 5).
+Collection of suggestions for the upcoming JUnit Lambda project or JUnit 5.
 
 ## Core principals
 
