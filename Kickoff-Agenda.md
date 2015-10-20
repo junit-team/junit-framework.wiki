@@ -8,7 +8,6 @@
 - 11.30 - 12.00 Programming model (Marc)
 - 12.00 - 13.00 Lunch break
 - 13.00 - 13.30 JUnit 5's extension model (Sam)
-- 13.30 - 14.00 Execution/Reporting API/SPI (Stefan, Matthias as backup)
 - 14.00 - 14.30 Coffee Break
 - 14.30 - 15.15 Unconference-style group presentations/discussions
 - 15.15 - 16.00 Unconference-style group presentations/discussions
@@ -17,17 +16,25 @@
 
 ## Wednesday
 
-- 09.00 - 11.00 Prototype Execution/Reporting API/SPI and Programming/extension model in two groups
-- 11.00 - 12.00 Collect/share prototype ideas
-- 12.00 - 13.00 Lunch break
-- 13.00 - 15.00 Prototype Execution/Reporting API/SPI and Programming/extension model in two groups
-- 15.00 - 16.00 Collect/share prototype ideas
-- 16.00 - 17.00 Wrap-up, plan day 3
+- 09.00 Test API in IntelliJ IDEA (Anna)
+- 10.00 Execution/Reporting API/SPI (Stefan, Matthias as backup)
+- 11.00 Coffee break
+- 11.30 Unconference-style group presentations/discussions
+- 12.15 Wrap-up
+- 12.30 Lunch break
+- 13.30 Plan rest of the day
+- 14.00 
+- 15.30 Coffee break
+- 16.00 Wrap-up, plan day 3
+- 17.00 Break
 - 18.00 Dinner
 
 ## Thursday
 
 _TBD_
+
+- Prototype Execution/Reporting API/SPI and Programming/extension model in two groups
+- Collect/share prototype ideas
 
 ----
 
