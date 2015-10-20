@@ -33,6 +33,7 @@ Please note that there is considerable overlap between this page and [Extending 
   - Running a test suite in parallel is really a booster. But we need to be aware of contexts and application state. Parallelism forces us to isolate each test even more. Introducing some kind of "application context" could introduce sideeffects. We should handle those in the framework. - @bechte
 - Choose test order so that the latest changes will be tested first (like in JUnit max)
   - I don't like the idea of ordering tests. There is no such thing like a natural order. Furthermore, I would like to framework to find the test dynamically during run-time, such that third-party providers might extend tests cases (like param/data providers). This clearly interferes with the idea of an order. - @bechte
+  - I don't like the idea of ordering tests, but many people have asked for this feature (see recent bugs and pull requests for randomizing execution order). We also already have support for sorting  I think we should allow extensions to randomize the execution order of a test, suite or test run, but provide no default implementation for choosing the random order. See my pull for Ordering for one approach. - @kcooney
 - Run test continuously (triggered by changes in production code or test code)
   - To me, this seems something an IDE should handle for us!? - @bechte
 - Connect test run data with other data like coverage information
