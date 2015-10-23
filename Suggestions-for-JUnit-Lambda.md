@@ -51,6 +51,7 @@ See [Contexts as an abstraction over Class-based and Test-based setup and teardo
 - Should JUnit include its own assertions, delegate to a different library, or no assertions at all? *@schauder*
   - discussion on this page: [Assertion API](Assertion-API)
 - Replace Categories based on classes with tags and/or key-value pairs - *@schauder*
+- Separate handling of failed preconditions (prior to calling the method being tested) and assertions. *@aaalwa*
 
 
 ## Design Ideas
