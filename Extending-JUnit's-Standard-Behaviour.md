@@ -38,7 +38,7 @@ Provide extension points that enable behavior that currently requires a runner, 
 * test generation
  * _Programmatically add test instances from generator classes. Making generators would allow deferred tests registration._ - @ttddyy
 * feature auto detection (mainly for third party library)
-  * _In spring framework, external jar libraries can contain `spring.factories` file which spring can detect from classpath and use it to extend functionality. For example, spring-boot uses it for autoconfiguration, actuator, etc. Also used in spring test-context-framework for `TestExecutionListener` detection. This may be too aggressive but would be a good extension point._ - @ttddyy
+  * _In spring framework, it has a factory loading mechanism(`SpringFactoriesLoader`) which detects `spring.factories` file from classpath resources. External jar libraries can provide `spring.factories` file in its jar file for spring to pick up. Spring detects it and plugs library logic into its lifecycle. For example, spring-boot uses this mechanism for autoconfiguration, actuator, etc. Also spring test-context-framework uses it for `TestExecutionListener` detection. This may be too aggressive but would be a good extension point especially for third party libraries._ - @ttddyy
 
 
 
