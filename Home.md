@@ -16,7 +16,10 @@ Anybody with an interest in JUnit Lambda and a GitHub account can edit the wiki 
 - [Material](https://github.com/junit-team/junit-lambda/wiki/Material-to-Consider)
 - [Suggestions for new implementation](https://github.com/junit-team/junit-lambda/wiki/Suggestions-for-JUnit-Lambda)
 
-# Documenting the Prototype Implementation
+# Prototype Implementation
 
-The first official prototype will come into being once the implementation phase of JUnit Lambda has commenced, which is currently scheduled for late October 2015.
+We're in the midst of working on a Prototype for JUnit Lambda the progress of which you can follow
+in the repository's master branch.
+
+If you want to contribute by commenting and discussing the API, use [the project's issue tracker](https://github.com/junit-team/junit-lambda/issues), add something to [the feedback page](https://github.com/junit-team/junit-lambda/wiki/Prototype-Feedback)  or comment on [Twitter](https://twitter.com/junitlambda).
 
