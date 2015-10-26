@@ -2,6 +2,15 @@
 
 This wiki is being used to collect ideas from the community and document the ongoing development effort of JUnit Lambda.
 
+# Prototype Implementation
+
+We're in the midst of working on a Prototype for JUnit Lambda the progress of which you can follow
+in the repository's master branch.
+
+If you want to contribute by commenting and discussing the APIs and SPIs, use [the project's issue tracker](https://github.com/junit-team/junit-lambda/issues), add something to [the feedback page](https://github.com/junit-team/junit-lambda/wiki/Prototype-Feedback), or comment on [Twitter](https://twitter.com/junitlambda).
+
+#Contributing to the Wiki
+
 Anybody with an interest in JUnit Lambda and a GitHub account can edit the wiki pages. However, you should stick to a few basic rules:
 
 * Feel free to add stuff, to comment on ideas, and to correct mistakes like typos and wrong URLs. 
@@ -15,11 +24,4 @@ Anybody with an interest in JUnit Lambda and a GitHub account can edit the wiki 
 
 - [Material](https://github.com/junit-team/junit-lambda/wiki/Material-to-Consider)
 - [Suggestions for new implementation](https://github.com/junit-team/junit-lambda/wiki/Suggestions-for-JUnit-Lambda)
-
-# Prototype Implementation
-
-We're in the midst of working on a Prototype for JUnit Lambda the progress of which you can follow
-in the repository's master branch.
-
-If you want to contribute by commenting and discussing the API, use [the project's issue tracker](https://github.com/junit-team/junit-lambda/issues), add something to [the feedback page](https://github.com/junit-team/junit-lambda/wiki/Prototype-Feedback)  or comment on [Twitter](https://twitter.com/junitlambda).
 
