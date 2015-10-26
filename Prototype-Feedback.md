@@ -1,1 +1,1 @@
-Give us your feedback to the current prototype APIs!
+Give us your feedback on the current prototype APIs and SPIs!
