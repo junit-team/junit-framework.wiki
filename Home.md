@@ -9,6 +9,16 @@ in the repository's master branch.
 
 If you want to contribute by commenting and discussing the APIs and SPIs, use [the project's issue tracker](https://github.com/junit-team/junit-lambda/issues), add something to [the feedback page](https://github.com/junit-team/junit-lambda/wiki/Prototype-Feedback), or comment on [Twitter](https://twitter.com/junitlambda).
 
+## Kickoff Meeting
+
+From Oct 20 to 22 we held a kick-off meeting in Karlsruhe, Germany. 
+
+[Here's more detail] about the results.
+
+## Architectural Sketch
+
+## Glossary
+
 #Contributing to the Wiki
 
 Anybody with an interest in JUnit Lambda and a GitHub account can edit the wiki pages. However, you should stick to a few basic rules:
