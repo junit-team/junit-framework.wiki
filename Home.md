@@ -17,9 +17,13 @@ From Oct 20 to 22 we held a kick-off meeting in Karlsruhe, Germany.
 
 ## Architectural Sketch
 
+Here...
+
 ## Glossary
 
-#Contributing to the Wiki
+One goal is to build JUnit Lambda using a Ubiquituos Language. We collect the terms we use in code and documentation in a [common glossary](Glossary).
+
+# Contributing to the Wiki
 
 Anybody with an interest in JUnit Lambda and a GitHub account can edit the wiki pages. However, you should stick to a few basic rules:
 
