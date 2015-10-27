@@ -13,7 +13,7 @@ If you want to contribute by commenting and discussing the APIs and SPIs, use [t
 
 From Oct 20 to 22 we held a kick-off meeting in Karlsruhe, Germany. 
 
-[Here's more detail] about the results.
+[Here's more detail](Kickoff-Meeting) about the results.
 
 ## Architectural Sketch
 
