@@ -1,10 +1,10 @@
 Presentations of day 1 and day 2:
-- [General topics]()
+- [General topics](https://drive.google.com/file/d/0B51-BIrnQgqvVmZnV0hEekYwRVk/view?usp=sharing)
 - [New programming model](https://drive.google.com/file/d/0BziZchbm-6kAa0xsLWxreENKa1k/view?usp=sharing)
-- [New extension model]
+- New extension model
 - Input from Jetbrains / IntelliJ
 - Input from Gradleware
-- [API for Test Discovery and Launching]
+- API for Test Discovery and Launching
 
 Photos:
 
