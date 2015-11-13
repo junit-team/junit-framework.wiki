@@ -1,13 +1,8 @@
-# The JUnit Lambda Wiki
-
 This wiki is being used to collect ideas from the community and document the ongoing development effort of _JUnit Lambda_ aka _JUnit5_ aka _JUnit Generation 5_.
 
-## Phase 1: Kickoff Meeting
+# Phase 1: Kickoff Meeting
 
-From Oct 20 to 22 we held a kick-off meeting in Karlsruhe, Germany. 
-
-[Here's more detail](Kickoff-Meeting) about the results.
-
+From Oct 20 to 22 we held a [kick-off meeting](Kickoff-Meeting) in Karlsruhe, Germany. 
 
 # Phase 2: The Prototype
 
