@@ -1,10 +1,10 @@
 # JUnit Lambda Wiki
 
-This wiki is being used to document the ongoing development effort of _JUnit Lambda_ aka _JUnit5_ aka _JUnit Generation 5_. The initial phases are partially funded through our [campaign on Indiegogo](https://www.indiegogo.com/projects/junit-lambda#/).
+This wiki is being used to document the ongoing development effort of _JUnit Lambda_ aka _JUnit5_ aka _JUnit Generation 5_.
 
 ## Phase 0: Crowdfunding Campaign
 
-From July till Oct 2015, we collected some money to fund the early development phases of JUnit5 in a [crowdfunding campaign](Crowdfunding-Campaign). 
+From July till Oct 2015, we collected some money to fund the initial development phases of JUnit5 in a [crowdfunding campaign](Crowdfunding-Campaign).
 
 ## Phase 1: Kickoff Meeting
 
@@ -21,4 +21,4 @@ We plan to start working on "the real product" directly afterwards and are hopef
 
 ### Glossary
 
-One goal is to build JUnit Lambda using a Ubiquituos Language. We collect the terms we use in code and documentation in a [common glossary](Glossary).
+One goal is to build JUnit Lambda using a ubiquitous language. We collect the terms we use in code and documentation in a [common glossary](Glossary).
