@@ -1,1 +1,1 @@
-[Back to Wiki Home](https://github.com/junit-team/junit-lambda/wiki)
+[Wiki Home](Home) [The Prototype](Prototype)
