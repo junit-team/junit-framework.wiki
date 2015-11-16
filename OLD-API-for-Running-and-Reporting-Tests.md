@@ -1,6 +1,6 @@
 ### Overview
 
-Please note that there is considerable overlap between this page and [Extending JUnit's Standard Behaviour](Extending-JUnit's-Standard-Behaviour).
+Please note that there is considerable overlap between this page and [Extending JUnit's Standard Behaviour](OLD-Extending-JUnit's-Standard-Behaviour).
 
 ### Should support:
 - Starting all tests in a given project / folder / class

@@ -8,7 +8,7 @@ A TestSourceFinder finds TestSources. When JUnit gets invoked it can either use 
 
 ### DefaultTestSource
 
-JUnit might/should provide default implementation (DefaultTestSource) that finds all TestSources in one or more directories, the current classpath or a filtered part of the classpath possibly filtered by some ANT-like expression (where '\*' stands for anything but a '.' and '\*\*' stands for anything). 
+JUnit might/should provide default implementation (DefaultTestSource) that finds all TestSources in one or more directories, the current classpath or a filtered part of the classpath possibly filtered by some ANT-like expression (where '\*' stands for anything but a '.' and '\*\*' stands for anything).
 
 ### TestSource
 
@@ -20,7 +20,7 @@ A TestSource upon invocation will register tests for executions. I'd expect the 
 
 * JUnit5TestSource registers test by instantiating the new test classes, when the approach of test registration in initializer is used.
 
-In order to allow execution of single tests, a test source should 
+In order to allow execution of single tests, a test source should
 
 1. register itself, or a specification of itself together with the test
 
@@ -56,9 +56,9 @@ Ideally Rules would be used to implement as much as possible of the core functio
     _Of course there could be syntactic sugar for this, but that would be responsibility of the TestSource._ - schauder
     - _Two reasons I am not fond of that solution 1) we want to support parameterized tests even for projects that cannot use Java 8, 2) we don't want to eagerly load all parameterized data upfront_ - kcooney
 
-  - [_I think I found the abstraction I was looking for_](Contexts-as-an-abstraction-over-Class-based-and-Test-based-setup-and-teardown) - @schauder
+  - [_I think I found the abstraction I was looking for_](OLD-Contexts-as-an-abstraction-over-Class-based-and-Test-based-setup-and-teardown) - @schauder
 
-In order to handle arbitrary tags, it must be possible to register Rules independent from TestSources. 
+In order to handle arbitrary tags, it must be possible to register Rules independent from TestSources.
 
 #### Proposal 2 - MetaRule and StatementFactory
 
