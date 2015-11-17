@@ -1,1 +1,1 @@
-[Home](../Home) | [Prototype](../Prototype)
+[Home](Home) | [Prototype](Prototype)
