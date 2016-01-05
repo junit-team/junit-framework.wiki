@@ -2,7 +2,9 @@
 
 This wiki is being used to document the ongoing development effort of _JUnit Lambda_ aka _JUnit 5_ aka _JUnit Generation 5_.
 
-We are currently in _Phase 2_, building the prototype. Jump straight to the [prototype](Prototype) page for full details.
+We are currently in _Phase 3_, working toward an _alpha_ release.
+
+For information on the prototype, jump straight to the [prototype](Prototype) page for full details.
 
 ## Phase 0: Crowdfunding Campaign
 
