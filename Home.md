@@ -14,11 +14,11 @@ From October 20th to 22nd, 2015 we held a [kick-off meeting](Kickoff-Meeting) in
 
 ## Phase 2: The Prototype
 
-Since October 23rd we've been working on a [prototype](Prototype) for JUnit Lambda which you can see in this repository's [`prototype-1`](https://github.com/junit-team/junit-lambda/tree/prototype-1) tag.
+From October 23rd till the end of November we worked on a [prototype](Prototype) for JUnit Lambda which you can see in this repository's [`prototype-1`](https://github.com/junit-team/junit-lambda/tree/prototype-1) tag.
 
 ## Phase 3: Heading for an Alpha
 
-The JUnit Lambda team will reconvene on November 30th to discuss community feedback and the next steps. We plan to start working on "the real product" immediately afterwards and hope to have an Alpha version ready by February 2016.
+The JUnit Lambda team is currently working on milestone [`Alpha 1`](https://github.com/junit-team/junit-lambda/milestones/Alpha%201) which is deemed to be ready by early February 2016.
 
 ### Glossary
 
