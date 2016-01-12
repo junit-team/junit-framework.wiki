@@ -305,7 +305,7 @@ public class JUnit4SamplesSuite {
 
 This suite will discover and run all tests in the `com.example` package and its subpackages.
 
-There are more options to discover and filter tests besides `@Packages`. Please have a look at the [Javadoc](https://junit.ci.cloudbees.com/job/JUnit_Lambda/javadoc/org/junit/gen5/junit4runner/package-summary.html) or the [code](https://github.com/junit-team/junit-lambda/blob/prototype-1/junit4-launcher-runner/src/main/java/org/junit/gen5/junit4runner/JUnit5.java).
+There are more options to discover and filter tests besides `@Packages`. Please have a look at the [Javadoc](https://junit.ci.cloudbees.com/job/JUnit_Lambda/javadoc/org/junit/gen5/junit4runner/package-summary.html) or the [code](https://github.com/junit-team/junit5/blob/prototype-1/junit4-launcher-runner/src/main/java/org/junit/gen5/junit4runner/JUnit5.java).
 
 ----
 

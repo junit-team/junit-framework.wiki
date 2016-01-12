@@ -85,8 +85,8 @@ Based on discussions with IDE and build tool developers from Eclipse, Gradle, an
 
 ----
 
-[CONTRIBUTING]: https://github.com/junit-team/junit-lambda/blob/prototype-1/CONTRIBUTING.md
-[issue tracker]: https://github.com/junit-team/junit-lambda/issues
+[CONTRIBUTING]: https://github.com/junit-team/junit5/blob/prototype-1/CONTRIBUTING.md
+[issue tracker]: https://github.com/junit-team/junit5/issues
 [junit5-gradle-consumer]: https://github.com/junit-team/junit5-samples/tree/prototype-1/junit5-gradle-consumer
 [junit5-maven-consumer]: https://github.com/junit-team/junit5-samples/tree/prototype-1/junit5-maven-consumer
 [junit5-samples]: https://github.com/junit-team/junit5-samples

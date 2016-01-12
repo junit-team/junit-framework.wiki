@@ -2,7 +2,7 @@
 
 Originally created by @schauder.
 
-In JUnit 4 and prior versions there seems to be an abstraction missing. When looking at the [NestedTestContexts](https://github.com/junit-team/junit-lambda/blob/proposals/src/test/java/org/junit/lambda/proposal02/examples/NestedTestContexts.java) example, that `TestContext` might be the thing I'm looking for.
+In JUnit 4 and prior versions there seems to be an abstraction missing. When looking at the [NestedTestContexts](https://github.com/junit-team/junit5/blob/proposals/src/test/java/org/junit/lambda/proposal02/examples/NestedTestContexts.java) example, that `TestContext` might be the thing I'm looking for.
 
 ## Background
 
