@@ -24,7 +24,7 @@ From October 20th to 22nd, 2015 we held a [kick-off meeting](Kickoff-Meeting) in
 
 ### Phase 2: The Prototype
 
-From October 23rd until the end of November we worked on a [prototype](Prototype) for JUnit Lambda which you can see in this repository's [`prototype-1`](https://github.com/junit-team/junit5/tree/prototype-1) tag.
+From October 23rd until the end of November 2015 we worked on a [prototype](Prototype) for JUnit Lambda which you can see in this repository's [`prototype-1`](https://github.com/junit-team/junit5/tree/prototype-1) tag.
 
 ### Phase 3: Heading for an Alpha
 
