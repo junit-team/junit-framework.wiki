@@ -1,6 +1,6 @@
 # The Indiegogo Crowdfunding Campaign
 
-The [campaign was live](https://www.indiegogo.com/projects/junit5/#/) from June till October 2015 on indiegogo.
+The [campaign was live](https://www.indiegogo.com/projects/junit-lambda) from June till October 2015 on indiegogo.
 
 ## Material and Suggestions from Campaign Feedback
 
