@@ -32,7 +32,7 @@ The JUnit team released the [`Alpha`](https://github.com/junit-team/junit5/relea
 
 ### Phase 4: Working Toward a First Milestone
 
-The JUnit team is currently working on the first official [`5.0 M1`](https://github.com/junit-team/junit5/milestones/5.0%20M1) milestone which is tentatively scheduled for release before the end of Q1, 2016.
+The JUnit team is currently working on the first official [`5.0 M1`](https://github.com/junit-team/junit5/milestones/5.0%20M1) milestone which is tentatively scheduled for release by the end of May 2016.
 
 ----
 
