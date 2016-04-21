@@ -34,6 +34,18 @@ The JUnit team released the [`Alpha`](https://github.com/junit-team/junit5/relea
 
 The JUnit team is currently working on the first official [`5.0 M1`](https://github.com/junit-team/junit5/milestones/5.0%20M1) milestone which is tentatively scheduled for release by the end of May 2016.
 
+### Phase 5: Additional Milestones
+
+After M1 has been released, the JUnit team plans to release additional milestones during Spring and Summer 2016.
+
+### Phase 6: Release Candidates
+
+Once the JUnit team and community are satisfied with the stability and core feature set of released milestones, the JUnit team plans to publish one or more release candidates (e.g., RC1, RC2, etc.) before a final GA release.
+
+### Phase 7: GA Release
+
+Depending on time constraints, resources, and community feedback, the JUnit team hopes to be able to release JUnit 5.0 GA by the end of 2016.
+
 ----
 
 ## Glossary
