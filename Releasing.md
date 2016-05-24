@@ -1,4 +1,4 @@
-- [ ] Release [ota4j](https://github.com/ota4j-team/opentest4j)
+- [ ] Release [ota4j](https://github.com/ota4j-team/opentest4j/wiki/Releasing)
 - [ ] Change `ota4jVersion` in `gradle.properties` accordingly
 - [ ] Change `version` in `gradle.properties` to the version about to be released
 - [ ] Execute `gradle clean uploadArchives`
