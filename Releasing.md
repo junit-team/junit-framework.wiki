@@ -1,5 +1,4 @@
-- [ ] Release [ota4j](https://github.com/ota4j-team/opentest4j/wiki/Releasing)
-- [ ] Change `ota4jVersion` in `gradle.properties` accordingly
+- [ ] Release [ota4j](https://github.com/ota4j-team/opentest4j/wiki/Releasing) and change `ota4jVersion` in `gradle.properties` accordingly (optional)
 - [ ] Change `version` in `gradle.properties` to the version about to be released
 - [ ] Execute `gradle clean uploadArchives`
 - [ ] Close staging repo on [Nexus](https://oss.sonatype.org/)
