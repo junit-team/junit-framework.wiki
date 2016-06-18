@@ -1,10 +1,13 @@
-- [ ] Release [ota4j](https://github.com/ota4j-team/opentest4j/wiki/Releasing) and change `ota4jVersion` in `gradle.properties` accordingly (optional)
+- [ ] Release [ota4j](https://github.com/ota4j-team/opentest4j/wiki/Releasing) and change `ota4jVersion` in `gradle.properties` accordingly, if necessary
 - [ ] Change `version` in `gradle.properties` to the version about to be released
 - [ ] Commit changed `gradle.properties`
 - [ ] Execute `gradle clean uploadArchives`
 - [ ] Close staging repo on [Nexus](https://oss.sonatype.org/)
 - [ ] Release staging repo on [Nexus](https://oss.sonatype.org/)
-- [ ] Tag current commit
-- [ ] Change version in `gradle.properties` to new development version
-- [ ] Push to GitHub
+- [ ] Tag current commit (e.g. `r5.0.0-M1`).
+- [ ] Publish Javadoc and User Guide to GitHub pages (`./gradlew clean publishGhPages`)
+- [ ] Change `current_version` in `_config.yml` on `gh-pages` branch to released version
+- [ ] Change version in `gradle.properties` in `master` to new development version
+- [ ] Push `master`, `gh-pages`, and all tags to GitHub
+- [ ] Edit release description on [GitHub](https://github.com/junit-team/junit5/releases): Link to User Guide and Javadoc for current version
 - [ ] Celebrate
