@@ -12,4 +12,5 @@
 - [ ] Push `master`, `gh-pages`, and all tags to GitHub
 - [ ] Edit release description on [GitHub](https://github.com/junit-team/junit5/releases): Link to User Guide and Javadoc for current version
 - [ ] Create tag in [junit5-samples](https://github.com/junit-team/junit5-samples) repo (e.g. `r5.0.0-M1`)
+  - The tag must be the same as for the `junit5` repo; otherwise, links in the User Guide will be broken.
 - [ ] Celebrate
