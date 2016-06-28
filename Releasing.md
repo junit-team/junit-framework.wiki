@@ -6,7 +6,9 @@
 - [ ] Release staging repo on [Nexus](https://oss.sonatype.org/)
 - [ ] Tag current commit (e.g. `r5.0.0-M1`)
 - [ ] Publish Javadoc and User Guide to GitHub pages
-  - `./gradlew -PdocsVersion=5.0.0-M1 -PreleaseBranch=5.0.0-M1 clean publishGhPages`
+  - `./gradlew -PdocsVersion=5.0.0-M1 -PreleaseBranch=r5.0.0-M1 clean publishGhPages`
+  - The `releaseBranch` must match the previously created tag.
+  - The `docsVersion` currently defaults to the `version` property for a non-snapshot version and can therefore likely be omitted.
 - [ ] Change `current_version` in `_config.yml` on `gh-pages` branch to released version
 - [ ] Change `version`, `platformVersion`, and `vintageVersion` properties in `gradle.properties` in `master` to new development versions
 - [ ] Push `master`, `gh-pages`, and all tags to GitHub
