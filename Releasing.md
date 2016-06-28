@@ -11,4 +11,5 @@
 - [ ] Change `version`, `platformVersion`, and `vintageVersion` properties in `gradle.properties` in `master` to new development versions
 - [ ] Push `master`, `gh-pages`, and all tags to GitHub
 - [ ] Edit release description on [GitHub](https://github.com/junit-team/junit5/releases): Link to User Guide and Javadoc for current version
+- [ ] Create tag in [junit5-samples](https://github.com/junit-team/junit5-samples) repo (e.g. `r5.0.0-M1`)
 - [ ] Celebrate
