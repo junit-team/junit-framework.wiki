@@ -5,7 +5,8 @@
 - [ ] Close staging repo on [Nexus](https://oss.sonatype.org/)
 - [ ] Release staging repo on [Nexus](https://oss.sonatype.org/)
 - [ ] Tag current commit (e.g. `r5.0.0-M1`).
-- [ ] Publish Javadoc and User Guide to GitHub pages (`./gradlew clean publishGhPages`)
+- [ ] Publish Javadoc and User Guide to GitHub pages
+  - `./gradlew -PdocsVersion=5.0.0-M1 -PreleaseBranch=5.0.0-M1 clean publishGhPages`
 - [ ] Change `current_version` in `_config.yml` on `gh-pages` branch to released version
 - [ ] Change version in `gradle.properties` in `master` to new development version
 - [ ] Push `master`, `gh-pages`, and all tags to GitHub
