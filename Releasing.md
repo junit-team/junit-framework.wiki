@@ -1,3 +1,4 @@
+- [ ] Only for 5.0.0-M1: Remove `-PreplaceCurrentDocs` from Jenkins build
 - [ ] Release [ota4j](https://github.com/ota4j-team/opentest4j/wiki/Releasing) and change `ota4jVersion` in `gradle.properties` accordingly, if necessary
 - [ ] Change `version`, `platformVersion`, and `vintageVersion` in `gradle.properties` to the versions about to be released
 - [ ] Commit changed `gradle.properties`
@@ -10,7 +11,6 @@
   - The `releaseBranch` must match the previously created tag.
 - [ ] Change `current_version` in `_config.yml` on `gh-pages` branch to released version
 - [ ] Change `version`, `platformVersion`, and `vintageVersion` properties in `gradle.properties` in `master` to new development versions
-- [ ] Only for 5.0.0-M1: Remove `-PreplaceCurrentDocs` from Jenkins build
 - [ ] Push `master`, `gh-pages`, and all tags to GitHub
 - [ ] Edit release description on [GitHub](https://github.com/junit-team/junit5/releases): Link to User Guide and Javadoc for current version
 - [ ] Create tag in [junit5-samples](https://github.com/junit-team/junit5-samples) repo (e.g. `r5.0.0-M1`)
