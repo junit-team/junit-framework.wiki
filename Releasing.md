@@ -8,7 +8,6 @@
 - [ ] Publish Javadoc and User Guide to GitHub pages
   - `./gradlew -PreleaseBranch=r5.0.0-M1 -PreplaceCurrentDocs clean publishGhPages`
   - The `releaseBranch` must match the previously created tag.
-  - The `docsVersion` currently defaults to the `version` property for a non-snapshot version and can therefore likely be omitted.
 - [ ] Change `current_version` in `_config.yml` on `gh-pages` branch to released version
 - [ ] Change `version`, `platformVersion`, and `vintageVersion` properties in `gradle.properties` in `master` to new development versions
 - [ ] Only for 5.0.0-M1: Remove `-PreplaceCurrentDocs` from Jenkins build
