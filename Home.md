@@ -1,6 +1,6 @@
 # JUnit 5 Wiki
 
-This wiki documents the ongoing development effort of _JUnit 5_.
+This wiki documents the ongoing development efforts for _JUnit 5_.
 
 ----
 
@@ -24,15 +24,15 @@ was released on February 1st, 2016.
 
 ### Phase 0: Crowdfunding Campaign
 
-From July until October 2015, we collected money to fund the initial development phases of JUnit 5 in a [crowdfunding campaign](Crowdfunding-Campaign).
+From July until October 2015, the JUnit team collected money to fund the initial development phases of JUnit 5 in a [crowdfunding campaign](Crowdfunding-Campaign).
 
 ### Phase 1: Kickoff Meeting
 
-From October 20th to 22nd, 2015 we held a [kick-off meeting](Kickoff-Meeting) in Karlsruhe, Germany.
+From October 20th to 22nd, 2015 the JUnit team held a [kickoff meeting](Kickoff-Meeting) in Karlsruhe, Germany.
 
 ### Phase 2: The Prototype
 
-From October 23rd until the end of November 2015 we worked on a [prototype](Prototype) for JUnit Lambda which you can see in this repository's [`prototype-1`](https://github.com/junit-team/junit5/tree/prototype-1) tag.
+From October 23rd until the end of November 2015 the JUnit team worked on a [prototype](Prototype) for JUnit Lambda which you can see in this repository's [`prototype-1`](https://github.com/junit-team/junit5/tree/prototype-1) tag.
 
 ### Phase 3: Heading for an Alpha
 
@@ -40,11 +40,11 @@ The JUnit team released the [`Alpha`](https://github.com/junit-team/junit5/relea
 
 ### Phase 4: Working Toward a First Milestone
 
-The JUnit team is currently working on the first official [`5.0 M1`](https://github.com/junit-team/junit5/milestones/5.0%20M1) milestone which is tentatively scheduled for release by the end of June 2016.
+The JUnit team released the [first major milestone for JUnit 5](https://github.com/junit-team/junit5/release/tag/r5.0.0-M1) on July 7th, 2016.
 
 ### Phase 5: Additional Milestones
 
-After M1 has been released, the JUnit team plans to release additional milestones during Spring and Summer 2016.
+The JUnit team plans to release additional [milestones](https://github.com/junit-team/junit5/milestones/) during Spring and Summer 2016.
 
 ### Phase 6: Release Candidates
 
