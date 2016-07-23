@@ -2,7 +2,7 @@
 - [ ] Change `version`, `platformVersion`, and `vintageVersion` in `gradle.properties` to the versions about to be released
 - [ ] Change release date in User Guide
 - [ ] Change artifact versions in README.MD
-- [ ] Commit with message "Releasing ${VERSION}"
+- [ ] Commit with message "Release ${VERSION}"
 - [ ] Execute `./gradlew clean uploadArchives`
 - [ ] Close staging repo on [Nexus](https://oss.sonatype.org/)
 - [ ] Release staging repo on [Nexus](https://oss.sonatype.org/)
