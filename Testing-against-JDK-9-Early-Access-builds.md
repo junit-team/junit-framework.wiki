@@ -7,6 +7,7 @@ This wiki page therefore serves to publicly track our ongoing progress.
 ## Resources
 
 - [JUnit 5 Issue #296](https://github.com/junit-team/junit5/issues/296)
+- [JUnit 5 Issue #425](https://github.com/junit-team/junit5/issues/425)
 - [JDK 9 early access builds](https://jdk9.java.net/download/)
 - [Gradle 3.0 nightly builds](http://gradle.org/gradle-nightly-build/)
   - [nightly release notes](https://docs.gradle.org/nightly/release-notes)
