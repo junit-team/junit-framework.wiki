@@ -40,7 +40,7 @@ The JUnit team released the [`Alpha`](https://github.com/junit-team/junit5/relea
 
 ### Phase 4: Working Toward a First Milestone
 
-The JUnit team released the [first major milestone for JUnit 5](https://github.com/junit-team/junit5/release/tag/r5.0.0-M1) on July 7th, 2016.
+The JUnit team released the [first major milestone for JUnit 5](https://github.com/junit-team/junit5/releases/tag/r5.0.0-M1) on July 7th, 2016.
 
 ### Phase 5: Additional Milestones
 
