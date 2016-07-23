@@ -9,6 +9,7 @@ This wiki page therefore serves to publicly track our ongoing progress.
 - [JUnit 5 Issue #296](https://github.com/junit-team/junit5/issues/296)
 - [JUnit 5 Issue #425](https://github.com/junit-team/junit5/issues/425)
 - [JDK 9 early access builds](https://jdk9.java.net/download/)
+- [Project Jigsaw: Module System Quick-Start Guide](http://openjdk.java.net/projects/jigsaw/quick-start)
 - [Gradle 3.0 nightly builds](http://gradle.org/gradle-nightly-build/)
   - [nightly release notes](https://docs.gradle.org/nightly/release-notes)
 - [Gradle JDK 9 Support](https://github.com/gradle/gradle/blob/master/design-docs/jdk9-support.md) wiki page
