@@ -19,6 +19,11 @@ The following are the results of manual JUnit 5 builds against Gradle 3.0 nightl
 
 Note: `gct` is an alias for `gradlew clean test`.
 
+### July 23, 2016
+
+- ✅ `gct` with **Gradle 3.0-milestone-2** and **JDK 1.8.0_92-b14**
+- ✅ `gct` with **3.0-milestone-2** and **JDK 9-ea+127-jigsaw-nightly-h5308-20160721**
+
 ### July 2, 2016
 
 - ✅ `gct` with **Gradle 3.0-20160702000020+0000** and **JDK 1.8.0_92-b14**
