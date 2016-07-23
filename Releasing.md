@@ -1,7 +1,8 @@
-- [ ] Only for 5.0.0-M1: Remove `-PreplaceCurrentDocs` from Jenkins build
 - [ ] Release [ota4j](https://github.com/ota4j-team/opentest4j/wiki/Releasing) and change `ota4jVersion` in `gradle.properties` accordingly, if necessary
-- [ ] Change `version`, `platformVersion`, and `vintageVersion` in `gradle.properties` to the versions about to be released and commit
-- [ ] Change release date in User Guide and commit
+- [ ] Change `version`, `platformVersion`, and `vintageVersion` in `gradle.properties` to the versions about to be released
+- [ ] Change release date in User Guide
+- [ ] Change artifact versions in README.MD
+- [ ] Commit with message "Releasing ${VERSION}"
 - [ ] Execute `./gradlew clean uploadArchives`
 - [ ] Close staging repo on [Nexus](https://oss.sonatype.org/)
 - [ ] Release staging repo on [Nexus](https://oss.sonatype.org/)
