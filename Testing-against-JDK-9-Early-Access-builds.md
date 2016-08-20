@@ -17,7 +17,7 @@ This wiki page therefore serves to publicly track our ongoing progress.
 
 ## Manual Test Results
 
-The following are the results of manual JUnit 5 builds against Gradle 3.0 nightly builds and milestones with JDK 8 and JDK 9.
+The following are the results of manual JUnit 5 builds using Gradle 3.0 with JDK 8 and JDK 9.
 
 Note: `gct` is an alias for `gradlew clean test`.
 
