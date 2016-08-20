@@ -23,13 +23,13 @@ Note: `gct` is an alias for `gradlew clean test`.
 
 ### August 20, 2016
 
-- ✅ `gct` with **Gradle 3.0** and **1.8.0 ???**
+- ✅ `gct` with **Gradle 3.0** and **JDK 1.8.0_112-ea-b04**
 - ✅ `gct` with **Gradle 3.0** and **JDK 9-ea+131**
 - ✅ `gct` with **Gradle 3.0** and **JDK 9-ea+131-jigsaw-nightly-h5400-20160818**
 
 ### July 23, 2016
 
-- ✅ `gct` with **Gradle 3.0-milestone-2** and **1.8.0_112-ea**
+- ✅ `gct` with **Gradle 3.0-milestone-2** and **JDK 1.8.0_112-ea-b03**
 - ✅ `gct` with **Gradle 3.0-milestone-2** and **JDK 9-ea+128**
 - ✅ `gct` with **Gradle 3.0-milestone-2** and **JDK 9-ea+127-jigsaw-nightly-h5308-20160721** (_1st tests against Jigsaw_)
 
