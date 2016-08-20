@@ -24,7 +24,7 @@ Note: `gct` is an alias for `gradlew clean test`.
 ### August 20, 2016
 
 - ✅ `gct` with **Gradle 3.0** and **1.8.0 ???**
-- ✅ `gct` with **Gradle 3.0** and **JDK 9-ea ???**
+- ✅ `gct` with **Gradle 3.0** and **JDK 9-ea+131**
 - ✅ `gct` with **Gradle 3.0** and **JDK 9-ea+131-jigsaw-nightly-h5400-20160818**
 
 ### July 23, 2016
