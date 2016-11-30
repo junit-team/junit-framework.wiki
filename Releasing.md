@@ -7,7 +7,7 @@
 - [ ] Close staging repo on [Nexus](https://oss.sonatype.org/)
 - [ ] Release staging repo on [Nexus](https://oss.sonatype.org/)
 - [ ] Tag current commit (e.g. `r5.0.0-M1`)
-- [ ] Update [junit5-samples](https://github.com/junit-team/junit5-samples) to use released version and create tag (e.g. `r5.0.0-M1`)
+- [ ] Update [junit5-samples](https://github.com/junit-team/junit5-samples) to use released version and create a branch for the released version (e.g. `r5.0.0-M1`)
   - The tag must be the same as for the `junit5` repo; otherwise, links in the User Guide will be broken.
 - [ ] Publish Javadoc and User Guide to GitHub pages
   - `./gradlew -PreleaseBranch=r5.0.0-M1 -PreplaceCurrentDocs clean publishGhPages`
