@@ -55,7 +55,7 @@ Once the JUnit team and community are satisfied with the stability and core feat
 
 ### Phase 7: GA Release
 
-Depending on time constraints, resources, and community feedback, the JUnit team hopes to be able to release JUnit 5.0 GA during Q3 2017.
+Depending on time constraints, resources, and community feedback, the JUnit team plans to release JUnit 5.0 GA during Q3 2017.
 
 ----
 
