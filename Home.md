@@ -9,6 +9,9 @@ This wiki documents the ongoing development efforts for _JUnit 5_.
 The project is currently in _Phase 5_, working toward additional
 [_milestone_](https://github.com/junit-team/junit5/milestones/) releases.
 
+[JUnit 5.0.0-M3](https://github.com/junit-team/junit5/releases/tag/r5.0.0-M3)
+was released on November 30, 2016.
+
 [JUnit 5.0.0-M2](https://github.com/junit-team/junit5/releases/tag/r5.0.0-M2)
 was released on July 23, 2016.
 
@@ -44,7 +47,7 @@ The JUnit team released the [first major milestone for JUnit 5](https://github.c
 
 ### Phase 5: Additional Milestones
 
-The JUnit team plans to release additional [milestones](https://github.com/junit-team/junit5/milestones/) during Spring and Summer 2016.
+The JUnit team plans to release additional [milestones](https://github.com/junit-team/junit5/milestones/) in 2016 and early 2017.
 
 ### Phase 6: Release Candidates
 
@@ -52,7 +55,7 @@ Once the JUnit team and community are satisfied with the stability and core feat
 
 ### Phase 7: GA Release
 
-Depending on time constraints, resources, and community feedback, the JUnit team hopes to be able to release JUnit 5.0 GA during Q1 2017.
+Depending on time constraints, resources, and community feedback, the JUnit team hopes to be able to release JUnit 5.0 GA during Q3 2017.
 
 ----
 
