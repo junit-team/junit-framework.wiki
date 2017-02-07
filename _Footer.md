@@ -1,1 +1,1 @@
-[Home](Home) | [Prototype](Prototype)
+[Wiki](Wiki) | [User Guide](User Guide) | [Issues](https://github.com/junit-team/junit5/issues)
