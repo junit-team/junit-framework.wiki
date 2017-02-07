@@ -9,6 +9,7 @@ This wiki documents the ongoing development efforts for _JUnit 5_.
 * [Roadmap](Roadmap)
 * [Third-party Extensions](Third-party-Extensions)
 * [How-tos](How-tos)
+* [Definition of Done](Definition-of-Done)
 * [Core Principles](Core-Principles)
 * [Crowdfunding Campaign](Crowdfunding Campaign)
 * [Glossary](Glossary)
