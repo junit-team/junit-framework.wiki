@@ -49,33 +49,33 @@ and `pom.xml` in the projects below:
 
 # Writing JUnit 5 Test Cases
 
-[How to write test cases in JUnit 5?](Prototype-Writing-Test-Cases)
+[How to write test cases in JUnit 5?](OLD-Prototype-Writing-Test-Cases)
 
 ----
 
 # Running JUnit 5 Tests
 
-[How to run tests in JUnit 5?](Prototype-Running-Tests)
+[How to run tests in JUnit 5?](OLD-Prototype-Running-Tests)
 
 ----
 
 # Extending JUnit 5
 
-[How to extend JUnit 5?](Prototype-Test-Extensions)
+[How to extend JUnit 5?](OLD-Prototype-Test-Extensions)
 
 ----
 
 # From JUnit 4 to 5: Integration and Migration
 
-[How to run existing JUnit 4 tests with JUnit5 and migrate from JUnit 4 to JUnit 5?](Prototype-JUnit4-Run-And-Migrate)
+[How to run existing JUnit 4 tests with JUnit5 and migrate from JUnit 4 to JUnit 5?](OLD-Prototype-JUnit4-Run-And-Migrate)
 
 ----
 
 # Programmatically Discover and Launch JUnit 5 Tests
 
-The [JUnit 5 Launcher API](Prototype-Launcher-API) page is primarily targeted at IDE and build tool providers.
+The [JUnit 5 Launcher API](OLD-Prototype-Launcher-API) page is primarily targeted at IDE and build tool providers.
 
-There is also a short paragraph on [how to plug other test engines into the launcher](Prototype-Launcher-API#plugging-in-your-own-test-engine).
+There is also a short paragraph on [how to plug other test engines into the launcher](OLD-Prototype-Launcher-API#plugging-in-your-own-test-engine).
 
 ----
 
