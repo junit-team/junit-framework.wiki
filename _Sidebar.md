@@ -1,0 +1,6 @@
+* [Home/Roadmap](Home)
+* [Third-party Extensions](Third-party-Extensions)
+* [How-tos](How-tos)
+* [Core Principles](Core-Principles)
+* [Crowdfunding Campaign](Crowdfunding Campaign)
+* [Glossary](Glossary)
