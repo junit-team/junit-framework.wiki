@@ -4,25 +4,6 @@ This wiki documents the ongoing development efforts for _JUnit 5_.
 
 ----
 
-## NEWS
-
-The project is currently in _Phase 5_, working toward additional
-[_milestone_](https://github.com/junit-team/junit5/milestones/) releases.
-
-[JUnit 5.0.0-M3](https://github.com/junit-team/junit5/releases/tag/r5.0.0-M3)
-was released on November 30, 2016.
-
-[JUnit 5.0.0-M2](https://github.com/junit-team/junit5/releases/tag/r5.0.0-M2)
-was released on July 23, 2016.
-
-[JUnit 5.0.0-M1](https://github.com/junit-team/junit5/releases/tag/r5.0.0-M1)
-was released on July 7th, 2016.
-
-[JUnit 5.0.0-ALPHA](https://github.com/junit-team/junit5/releases/tag/r5.0.0-ALPHA)
-was released on February 1st, 2016.
-
-----
-
 ## Roadmap
 
 ### Phase 0: Crowdfunding Campaign
