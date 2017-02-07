@@ -47,7 +47,7 @@ The JUnit team released the [first major milestone for JUnit 5](https://github.c
 
 ### Phase 5: Additional Milestones
 
-The JUnit team plans to release additional [milestones](https://github.com/junit-team/junit5/milestones/) in 2016 and early 2017.
+The JUnit team plans to release additional [milestones](https://github.com/junit-team/junit5/milestones/) in 2016 and 2017.
 
 ### Phase 6: Release Candidates
 
