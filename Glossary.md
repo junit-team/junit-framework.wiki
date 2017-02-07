@@ -1,4 +1,4 @@
-# Terms used in JUnit 5
+One goal of the JUnit Lambda Team is to build JUnit using a ubiquitous language. We therefore collect the terms we use in code and documentation in this common glossary.
 
 ### Launcher
 
