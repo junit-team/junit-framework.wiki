@@ -1,4 +1,4 @@
-* [Home/Roadmap](Home)
+* [Roadmap](Roadmap)
 * [Third-party Extensions](Third-party-Extensions)
 * [How-tos](How-tos)
 * [Core Principles](Core-Principles)
