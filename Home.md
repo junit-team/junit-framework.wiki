@@ -37,9 +37,3 @@ Once the JUnit team and community are satisfied with the stability and core feat
 ### Phase 7: GA Release
 
 Depending on time constraints, resources, and community feedback, the JUnit team plans to release JUnit 5.0 GA during Q3 2017.
-
-----
-
-## Glossary
-
-One goal of the JUnit Lambda Team is to build JUnit using a ubiquitous language. We therefore collect the terms we use in code and documentation in a [common glossary](Glossary).
