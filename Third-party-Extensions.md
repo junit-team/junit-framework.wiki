@@ -5,6 +5,7 @@ On this page, we collect third-party test engines and extensions. Feel free to a
 - [Specsy](http://specsy.org/)
 - [Spek](https://github.com/JetBrains/spek)
 - [Cucumber](https://github.com/signed/junit-cucumber-engine)
+- [Drools Scenario](https://github.com/tisoft/junit-drools-testscenario-engine)
 
 ## Extensions
 
