@@ -12,4 +12,4 @@ On this page, we collect third-party test engines and extensions. Feel free to a
 - [SpringExtension](https://github.com/sbrannen/spring-test-junit5)
 - [upREST](https://github.com/selesy/uprest)
 - [JUnit 5 Docker](https://faustxvi.github.io/junit5-docker/)
-- [JGiven](https://github.com/TNG/JGiven/tree/junit5/jgiven-junit5)
+- [JGiven](https://github.com/TNG/JGiven/tree/master/jgiven-junit5)
