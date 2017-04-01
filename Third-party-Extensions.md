@@ -14,3 +14,4 @@ On this page, we collect third-party test engines and extensions. Feel free to a
 - [JUnit 5 Docker](https://faustxvi.github.io/junit5-docker/)
 - [JGiven](https://github.com/TNG/JGiven/tree/master/jgiven-junit5)
 - [Paramaterized](https://github.com/kncept/junit-dataprovider)
+- [Reporter](https://github.com/kncept/junit-reporter) HTML report plugin for Gradle
