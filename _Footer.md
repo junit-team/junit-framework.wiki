@@ -1,1 +1,1 @@
-[Wiki](Wiki) | [User Guide](User Guide) | [Javadoc](http://junit.org/junit5/docs/current/api/) | [Issues](https://github.com/junit-team/junit5/issues)
+[Wiki](Wiki) | [User Guide](http://junit.org/junit5/docs/current/user-guide/) | [Javadoc](http://junit.org/junit5/docs/current/api/) | [Issues](https://github.com/junit-team/junit5/issues)
