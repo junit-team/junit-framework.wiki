@@ -1,7 +1,8 @@
-## Branch jdk-9-fix and Travis build log
+## Links
 
-https://github.com/junit-team/junit5/compare/jdk-9-fix
-https://travis-ci.org/junit-team/junit5/builds/219633361
+Originating issue:  https://github.com/junit-team/junit5/issues/775
+Git branch "jdk-9-fix": https://github.com/junit-team/junit5/compare/jdk-9-fix
+Travis build log: https://travis-ci.org/junit-team/junit5/builds/219975618
 
 ## Deliverables
 
