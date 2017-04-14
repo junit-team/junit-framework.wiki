@@ -15,7 +15,10 @@ application/
             api/
               ApplicationVersion.java
               ApplicationInterface.java
-        module-info.java = module application.api { requires ...; exports foo.bar.application.api; }
+        module-info.java = module application.api {
+          requires ...; 
+          exports foo.bar.application.api;
+        }
       application.core/
       application.gui/
       application.main/
@@ -27,18 +30,28 @@ application/
             api/
               ApplicationVersionTests.java
               ApplicationInterfaceTests.java
-        module-info.java = module application.api { requires ...; requires junit.api; }
+        module-info.java = module application.api {
+          requires ...;
+          exports foo.bar.application.api;
+          requires junit.api;
+        }
       application.core/
       application.gui/
       application.main/
       integration.api/
           tests/
             ApplicationApiTests.java
-        module-info.java = module integration.api { requires application.api; requires junit.api; }
+        module-info.java = module integration.api { 
+          requires application.api;
+          requires junit.api;
+        }
       integration.main/
           tests/
             ApplicationMainTests.java
-        module-info.java = module integration.main { requires application.main; requires junit.api; }
+        module-info.java = module integration.main {
+          requires application.main;
+          requires junit.api;
+        }
 ```
 
 Using [pro](https://github.com/forax/pro) **main** compiles to `application/target`:
@@ -71,7 +84,11 @@ target/test/merged/
               ApplicationVersionTests.java
               ApplicationInterface.java
               ApplicationInterfaceTests.java
-        module-info.java = module application.api { requires ...; requires junit.api; exports foo.bar.application.api; }
+        module-info.java = module application.api { 
+          requires ...;
+          requires junit.api; 
+          exports foo.bar.application.api;
+        }
 ```
 
 The merged sources are then compiled to `application/target/test/exploded`:
@@ -111,4 +128,12 @@ application/target/test/exploded/
       integration.main/
 ```
 
-Here, the JUnit platform can iterate over the modules, discover _*Tests_, execute them and generate reports.
+Here, a shell can iterate over the module folders and invoke the JUnit platform, which discovers _*Tests_, executes them and generate reports:
+
+```
+java 
+    -classpath junit-platform-console-standalone-1.0.0-M4.jar
+    -classpath target/test/exploded/[name of module]
+  org.junit.platform.console.ConsoleLauncher 
+    --scan-classpath
+```
