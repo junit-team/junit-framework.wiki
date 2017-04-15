@@ -1,6 +1,8 @@
-# Testing Jigsaws
+# Testing with Jigsaw
 
-This page is a collection of thoughts and opinions regarding testing (with JUnit) in a modular world.
+This page is a collection of thoughts and opinions regarding testing
+(with JUnit Jupiter and the JUnit Platform) in a modular world with
+[Project Jigsaw](http://openjdk.java.net/projects/jigsaw/).
 
 ## Example project layout
 
