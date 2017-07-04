@@ -13,9 +13,9 @@
 - [ ] Update [junit5-samples](https://github.com/junit-team/junit5-samples) to use released version and create a branch for the released version (e.g. `r5.0.0-M1`)
   - The branch must be the same as for the `junit5` repo; otherwise, links in the User Guide will be broken.
 - [ ] Publish Javadoc and User Guide to GitHub pages
-  - `./gradlew -PreleaseBranch=r5.0.0-M1 -PreplaceCurrentDocs clean publishGhPages`
+  - `./gradlew -PreleaseBranch=r5.0.0-M1 -PreplaceCurrentDocs clean gitPublishPush`
   - The `releaseBranch` must match the previously created tag.
-- [ ] Change `version`, `platformVersion`, and `vintageVersion` properties in `gradle.properties` in `master` to new development versions
+- [ ] Change `version`, `platformVersion`, and `vintageVersion` properties in `gradle.properties` in `master` to new development versions and commit with message "Back to snapshots for further development" or similar
 - [ ] Push `master` and all tags to GitHub
 - [ ] Edit release description on [GitHub](https://github.com/junit-team/junit5/releases): Link to User Guide and Javadoc for current version
 - [ ] Close milestone in [GitHub issues](https://github.com/junit-team/junit5/milestones)
