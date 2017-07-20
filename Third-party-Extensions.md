@@ -15,3 +15,4 @@ On this page, we collect third-party test engines and extensions. Feel free to a
 - [JGiven](https://github.com/TNG/JGiven/tree/master/jgiven-junit5)
 - [Paramaterized](https://github.com/kncept/junit-dataprovider)
 - [Reporter](https://github.com/kncept/junit-reporter) HTML report plugin for Gradle
+- [Android JUnit 5](https://github.com/aurae/android-junit5) Unit Testing with JUnit 5 for Android
