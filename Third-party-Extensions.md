@@ -17,3 +17,4 @@ On this page, we collect third-party test engines and extensions. Feel free to a
 - [Reporter](https://github.com/kncept/junit-reporter) HTML report plugin for Gradle
 - [Android JUnit 5](https://github.com/aurae/android-junit5) Unit Testing with JUnit 5 for Android
 - [SBT Jupiter Interface](https://github.com/maichler/sbt-jupiter-interface) Implementation of SBT's test interface for JUnit Jupiter
+- [JPA Unit](https://github.com/dadrus/jpa-unit) Enables easy testing of JPA entities with an arbitrary JPA provider
