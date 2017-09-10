@@ -4,7 +4,7 @@
   - Manual inspection: although `ExtensionComposabilityTests` should catch any violations of the above requirements, it is recommended to update the `KitchenSinkExtension` in order to perform a manual inspection with the aid of a pair of human eyes.
 - [ ] Update _Experimental APIs_ section and corresponding `WARNING` sections of the User Guide.
   - The `ApiReportGenerator` can be used to generate the Asciidoc table for the _Experimental APIs_ section.
-- [ ] Release `@API Guardian` and change `apiGuardianVersion` in `gradle.properties` accordingly, if necessary.
+- [ ] Release [@API Guardian](https://github.com/apiguardian-team/apiguardian/wiki/Releasing) and change `apiGuardianVersion` in `gradle.properties` accordingly, if necessary.
 - [ ] Release [ota4j](https://github.com/ota4j-team/opentest4j/wiki/Releasing) and change `ota4jVersion` in `gradle.properties` accordingly, if necessary.
 - [ ] Change `version`, `platformVersion`, and `vintageVersion` in `gradle.properties` to the versions about to be released
 - [ ] Change release date in User Guide
