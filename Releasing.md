@@ -1,4 +1,5 @@
 - [ ] Ensure the current snapshot artifacts can be consumed using Gradle and Maven 
+- [ ] Sanity check the actual contents of the generated Maven POMs with regard to `test` dependencies (not existing), `optional` dependencies (existing), etc.
 - [ ] Ensure the composability of all extension APIs in JUnit Jupiter.
   - Requirements: A concrete extension must be able to implement all extension APIs supported by JUnit Jupiter without any naming conflicts or ambiguities with regard to method names or method signatures.
   - Manual inspection: although `ExtensionComposabilityTests` should catch any violations of the above requirements, it is recommended to update the `KitchenSinkExtension` in order to perform a manual inspection with the aid of a pair of human eyes.
