@@ -1,4 +1,3 @@
-[[release-notes-5.0.0-m4]]
 === 5.0.0-M4
 
 *Date of Release:* April 1, 2017
