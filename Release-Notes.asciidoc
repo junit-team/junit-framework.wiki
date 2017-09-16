@@ -6,24 +6,24 @@ The http://junit.org/junit5/docs/current/user-guide/#release-notes[current relea
 and http://junit.org/junit5/docs/snapshot/user-guide/#release-notes[snapshot release notes]
 are available online.
 
-link:release-notes-5.0.0.asciidoc[5.0.0]
+link:release-notes-5.0.0[5.0.0]
 
-link:release-notes-5.0.0-RC3.asciidoc[5.0.0-RC3]
+link:release-notes-5.0.0-RC3[5.0.0-RC3]
 
-link:release-notes-5.0.0-RC2.asciidoc[5.0.0-RC2]
+link:release-notes-5.0.0-RC2[5.0.0-RC2]
 
-link:release-notes-5.0.0-RC1.asciidoc[5.0.0-RC1]
+link:release-notes-5.0.0-RC1[5.0.0-RC1]
 
-link:release-notes-5.0.0-M6.asciidoc[5.0.0-M6]
+link:release-notes-5.0.0-M6[5.0.0-M6]
 
-link:release-notes-5.0.0-M5.asciidoc[5.0.0-M5]
+link:release-notes-5.0.0-M5[5.0.0-M5]
 
-link:release-notes-5.0.0-M4.asciidoc[5.0.0-M4]
+link:release-notes-5.0.0-M4[5.0.0-M4]
 
-link:release-notes-5.0.0-M3.asciidoc[5.0.0-M3]
+link:release-notes-5.0.0-M3[5.0.0-M3]
 
-link:release-notes-5.0.0-M2.asciidoc[5.0.0-M2]
+link:release-notes-5.0.0-M2[5.0.0-M2]
 
-link:release-notes-5.0.0-M1.asciidoc[5.0.0-M1]
+link:release-notes-5.0.0-M1[5.0.0-M1]
 
-link:release-notes-5.0.0-ALPHA.asciidoc[5.0.0-ALPHA]
+link:release-notes-5.0.0-ALPHA[5.0.0-ALPHA]
