@@ -1,4 +1,3 @@
-[[release-notes-5.0.0-m2]]
 === 5.0.0-M2
 
 *Date of Release:* July 23, 2016
