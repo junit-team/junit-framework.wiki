@@ -8,22 +8,22 @@ are available online.
 
 link:Release-Notes---5.0.0[5.0.0]
 
-link:release-notes-5.0.0-RC3[5.0.0-RC3]
+link:Release-Notes---5.0.0-RC3[5.0.0-RC3]
 
-link:release-notes-5.0.0-RC2[5.0.0-RC2]
+link:Release-Notes---5.0.0-RC2[5.0.0-RC2]
 
-link:release-notes-5.0.0-RC1[5.0.0-RC1]
+link:Release-Notes---5.0.0-RC1[5.0.0-RC1]
 
-link:release-notes-5.0.0-M6[5.0.0-M6]
+link:Release-Notes---5.0.0-M6[5.0.0-M6]
 
-link:release-notes-5.0.0-M5[5.0.0-M5]
+link:Release-Notes---5.0.0-M5[5.0.0-M5]
 
-link:release-notes-5.0.0-M4[5.0.0-M4]
+link:Release-Notes---5.0.0-M4[5.0.0-M4]
 
-link:release-notes-5.0.0-M3[5.0.0-M3]
+link:Release-Notes---5.0.0-M3[5.0.0-M3]
 
-link:release-notes-5.0.0-M2[5.0.0-M2]
+link:Release-Notes---5.0.0-M2[5.0.0-M2]
 
-link:release-notes-5.0.0-M1[5.0.0-M1]
+link:Release-Notes---5.0.0-M1[5.0.0-M1]
 
-link:release-notes-5.0.0-ALPHA[5.0.0-ALPHA]
+link:Release-Notes---5.0.0-ALPHA[5.0.0-ALPHA]
