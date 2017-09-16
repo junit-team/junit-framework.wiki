@@ -1,4 +1,3 @@
-[[release-notes-5.0.0-rc1]]
 === 5.0.0-RC1
 
 *Date of Release:* July 30, 2017
