@@ -19,3 +19,4 @@ On this page, we collect third-party test engines and extensions. Feel free to a
 - [SBT Jupiter Interface](https://github.com/maichler/sbt-jupiter-interface) Implementation of SBT's test interface for JUnit Jupiter
 - [JPA Unit](https://github.com/dadrus/jpa-unit) Enables easy testing of JPA entities with an arbitrary JPA provider
 - [selenium-jupiter](https://bonigarcia.github.io/selenium-jupiter/) Extension for Selenium WebDriver (also compatible with Appium)
+- [jFairy](https://github.com/rweisleder/jfairy-junit-extension)
