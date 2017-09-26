@@ -20,4 +20,4 @@ On this page, we collect third-party test engines and extensions. Feel free to a
 - [JPA Unit](https://github.com/dadrus/jpa-unit) Enables easy testing of JPA entities with an arbitrary JPA provider
 - [selenium-jupiter](https://bonigarcia.github.io/selenium-jupiter/) Extension for Selenium WebDriver (also compatible with Appium)
 - [jFairy](https://github.com/rweisleder/jfairy-junit-extension)
-- [DatabaSe Rider](https://github.com/database-rider/database-rider#junit-5) [DBUnit](dbunit.sourceforge.net/) integration for JUnit 5 tests 
+- [DatabaSe Rider](https://github.com/database-rider/database-rider#junit-5) Adds support for [DBUnit](dbunit.sourceforge.net/) in JUnit 5 tests 
