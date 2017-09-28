@@ -12,7 +12,7 @@ Feel free to add your own!
 
 ## JUnit Jupiter Extensions
 
-- `SpringExtension` for JUnit Jupiter support in the _Spring TestContext Framework_ from the Spring Framework
+- `SpringExtension` for JUnit Jupiter support in the _Spring TestContext Framework_
   - Official [SpringExtension](https://docs.spring.io/spring/docs/current/spring-framework-reference/testing.html#testcontext-junit-jupiter-extension) in Spring Framework 5.0
   - Unofficial [SpringExtension](https://github.com/sbrannen/spring-test-junit5) for use with Spring Framework 4.3.x
 - [upREST](https://github.com/selesy/uprest)
