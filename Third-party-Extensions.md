@@ -8,6 +8,7 @@ Feel free to add your own!
 - [Spek](https://github.com/JetBrains/spek)
 - [Cucumber](https://github.com/signed/junit-cucumber-engine)
 - [Drools Scenario](https://github.com/tisoft/junit-drools-testscenario-engine)
+- [jqwik](http://jqwik.net/)
 
 ## JUnit Jupiter Extensions
 
