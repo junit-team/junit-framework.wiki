@@ -2,13 +2,19 @@ On this page, the JUnit community collects a list of third-party test engines an
 
 Feel free to add your own!
 
-## Test Engines
+## JUnit Platform Test Engines
 
 - [Specsy](http://specsy.org/)
 - [Spek](https://github.com/JetBrains/spek)
 - [Cucumber](https://github.com/signed/junit-cucumber-engine)
 - [Drools Scenario](https://github.com/tisoft/junit-drools-testscenario-engine)
 - [jqwik](http://jqwik.net/)
+
+## JUnit Platform Build Support
+
+- [JUnit 5 Docker](https://faustxvi.github.io/junit5-docker/)
+- [Reporter](https://github.com/kncept/junit-reporter): HTML report plugin for Gradle
+- [Android JUnit 5](https://github.com/aurae/android-junit5): Unit Testing with JUnit 5 for Android
 
 ## JUnit Jupiter Extensions
 
@@ -23,9 +29,3 @@ Feel free to add your own!
 - [selenium-jupiter](https://bonigarcia.github.io/selenium-jupiter/): Extension for Selenium `WebDriver` (also compatible with Appium)
 - [jFairy](https://github.com/rweisleder/jfairy-junit-extension)
 - [Database Rider](https://github.com/database-rider/database-rider#junit-5): Adds support for [DBUnit](dbunit.sourceforge.net/) in JUnit Jupiter tests 
-
-## JUnit Platform Build Support
-
-- [JUnit 5 Docker](https://faustxvi.github.io/junit5-docker/)
-- [Reporter](https://github.com/kncept/junit-reporter): HTML report plugin for Gradle
-- [Android JUnit 5](https://github.com/aurae/android-junit5): Unit Testing with JUnit 5 for Android
