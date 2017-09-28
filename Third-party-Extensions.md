@@ -18,10 +18,10 @@ Feel free to add your own!
 - [JUnit 5 Docker](https://faustxvi.github.io/junit5-docker/)
 - [JGiven](https://github.com/TNG/JGiven/tree/master/jgiven-junit5)
 - [Paramaterized](https://github.com/kncept/junit-dataprovider)
-- [Reporter](https://github.com/kncept/junit-reporter) HTML report plugin for Gradle
-- [Android JUnit 5](https://github.com/aurae/android-junit5) Unit Testing with JUnit 5 for Android
-- [SBT Jupiter Interface](https://github.com/maichler/sbt-jupiter-interface) Implementation of SBT's test interface for JUnit Jupiter
-- [JPA Unit](https://github.com/dadrus/jpa-unit) Enables easy testing of JPA entities with an arbitrary JPA provider
-- [selenium-jupiter](https://bonigarcia.github.io/selenium-jupiter/) Extension for Selenium WebDriver (also compatible with Appium)
+- [Reporter](https://github.com/kncept/junit-reporter): HTML report plugin for Gradle
+- [Android JUnit 5](https://github.com/aurae/android-junit5): Unit Testing with JUnit 5 for Android
+- [SBT Jupiter Interface](https://github.com/maichler/sbt-jupiter-interface): Implementation of SBT's test interface for JUnit Jupiter
+- [JPA Unit](https://github.com/dadrus/jpa-unit): Enables easy testing of JPA entities with an arbitrary JPA provider
+- [selenium-jupiter](https://bonigarcia.github.io/selenium-jupiter/): Extension for Selenium `WebDriver` (also compatible with Appium)
 - [jFairy](https://github.com/rweisleder/jfairy-junit-extension)
-- [Database Rider](https://github.com/database-rider/database-rider#junit-5) Adds support for [DBUnit](dbunit.sourceforge.net/) in JUnit 5 tests 
+- [Database Rider](https://github.com/database-rider/database-rider#junit-5): Adds support for [DBUnit](dbunit.sourceforge.net/) in JUnit Jupiter tests 
