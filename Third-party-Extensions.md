@@ -29,5 +29,5 @@ Feel free to add your own!
 - [selenium-jupiter](https://bonigarcia.github.io/selenium-jupiter/): Extension for Selenium `WebDriver` (also compatible with Appium)
 - [jFairy](https://github.com/rweisleder/jfairy-junit-extension)
 - [Database Rider](https://github.com/database-rider/database-rider#junit-5): Adds support for [DBUnit](dbunit.sourceforge.net/) in JUnit Jupiter tests 
-- [rerunner-jupiter](https://github.com/artsok/rerunner-jupiter/): Re-run failed JUnit-Jupiter tests immediately. 
+- [Rerunner-Jupiter](https://github.com/artsok/rerunner-jupiter/): Re-run failed JUnit-Jupiter tests immediately 
 
