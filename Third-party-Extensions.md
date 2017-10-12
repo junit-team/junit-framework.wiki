@@ -30,4 +30,4 @@ Feel free to add your own!
 - [jFairy](https://github.com/rweisleder/jfairy-junit-extension)
 - [Database Rider](https://github.com/database-rider/database-rider#junit-5): Adds support for [DBUnit](dbunit.sourceforge.net/) in JUnit Jupiter tests 
 - [Rerunner-Jupiter](https://github.com/artsok/rerunner-jupiter/): Re-run failed JUnit-Jupiter tests immediately 
-
+- [Wiremock](https://github.com/lanwen/wiremock-junit5): Inject ready-to-use wiremock server in test methods
