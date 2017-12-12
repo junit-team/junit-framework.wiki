@@ -1,6 +1,7 @@
 * [Roadmap](Roadmap)
 * [Third-party Extensions](Third-party-Extensions)
 * [How-tos](How-tos)
+* [Videos](Videos) 
 * [Definition of Done](Definition-of-Done)
 * [Core Principles](Core-Principles)
 * [Crowdfunding Campaign](Crowdfunding-Campaign)
