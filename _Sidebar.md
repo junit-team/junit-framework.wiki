@@ -1,4 +1,3 @@
-* [Roadmap](Roadmap)
 * [Third-party Extensions](Third-party-Extensions)
 * [How-tos](How-tos)
 * [Videos](Videos) 
