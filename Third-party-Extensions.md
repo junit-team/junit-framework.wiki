@@ -23,7 +23,7 @@ Feel free to add your own!
   - Unofficial [SpringExtension](https://github.com/sbrannen/spring-test-junit5) for use with Spring Framework 4.3.x
 - [upREST](https://github.com/selesy/uprest)
 - [JGiven](https://github.com/TNG/JGiven/tree/master/jgiven-junit5)
-- [Paramaterized](https://github.com/kncept/junit-dataprovider)
+- [Parameterized](https://github.com/kncept/junit-dataprovider)
 - [SBT Jupiter Interface](https://github.com/maichler/sbt-jupiter-interface): Implementation of SBT's test interface for JUnit Jupiter
 - [JPA Unit](https://github.com/dadrus/jpa-unit): Enables easy testing of JPA entities with an arbitrary JPA provider
 - [selenium-jupiter](https://bonigarcia.github.io/selenium-jupiter/): Extension for Selenium `WebDriver` (also compatible with Appium)
@@ -32,3 +32,7 @@ Feel free to add your own!
 - [Rerunner-Jupiter](https://github.com/artsok/rerunner-jupiter/): Re-run failed JUnit-Jupiter tests immediately 
 - [Wiremock](https://github.com/lanwen/wiremock-junit5): Inject ready-to-use wiremock server in test methods
 - [Kafka JUnit](https://github.com/charithe/kafka-junit): For testing with a Kafka broker
+- [JUnit Extensions](https://glytching.github.io/junit-extensions/): JUnit Jupiter equivalents of some of the common JUnit 4 rules: `ExpectedException`, `TemporaryFolder`, etc.
+- [JUnit Pioneer](http://junit-pioneer.org/): JUnit 5 extension pack, pushing the frontiers on Jupiter.
+
+
