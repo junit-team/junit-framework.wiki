@@ -14,7 +14,7 @@ Feel free to add your own!
 
 - [JUnit 5 Docker](https://faustxvi.github.io/junit5-docker/)
 - [Junit-Reporter](https://github.com/kncept/junit-reporter): HTML report plugin for Gradle or CLI. Now includes filtering!
-- [Android JUnit 5](https://github.com/aurae/android-junit5): Unit Testing with JUnit 5 for Android
+- [Android JUnit 5](https://github.com/mannodermaus/android-junit5): Unit Testing with JUnit 5 for Android
 
 ## JUnit Jupiter Extensions
 
