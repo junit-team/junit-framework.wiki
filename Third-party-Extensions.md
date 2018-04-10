@@ -35,5 +35,5 @@ Feel free to add your own!
 - [JUnit Pioneer](http://junit-pioneer.org/): JUnit 5 extension pack, pushing the frontiers on Jupiter.
 - [Jersey JUnit](https://github.com/hanleyt/jersey-junit) for testing JAX-RS and Jersey-based applications using the Jersey test framework
 - [Unroll Extension for Kotlin](https://github.com/blindpirate/junit5-unroll-extension): provide Spock-like `where` and `@Unroll` support for Kotlin
-- [GreenMail](https://github.com/rosolko/greenmail-junit5): Add support for [GreenMail](http://docs.seleniumhq.org/projects/webdriver)
+- [GreenMail](https://github.com/rosolko/greenmail-junit5): JUnit Jupiter support for [GreenMail](http://www.icegreen.com/greenmail/)
 
