@@ -37,3 +37,4 @@ Feel free to add your own!
 - [Unroll Extension for Kotlin](https://github.com/blindpirate/junit5-unroll-extension): provide Spock-like `where` and `@Unroll` support for Kotlin
 - [GreenMail](https://github.com/rosolko/greenmail-junit5): JUnit Jupiter support for [GreenMail](http://www.icegreen.com/greenmail/)
 - [S3Mock](https://github.com/adobe/S3Mock): JUnit Jupiter Extension for running Adobes S3Mock from Unit Tests.
+- [Citrus Framework](http://www.citrusframework.org/reference/html/index.html#run-with-junit5): Enable Citrus related dependency injection and parameter resolving
