@@ -12,7 +12,6 @@ Feel free to add your own!
 
 ## JUnit Platform Build Support
 
-- [JUnit 5 Docker](https://faustxvi.github.io/junit5-docker/)
 - [Junit-Reporter](https://github.com/kncept/junit-reporter): HTML report plugin for Gradle or CLI. Now includes filtering!
 - [Android JUnit 5](https://github.com/mannodermaus/android-junit5): Unit Testing with JUnit 5 for Android
 
@@ -21,6 +20,7 @@ Feel free to add your own!
 - `SpringExtension` for JUnit Jupiter support in the _Spring TestContext Framework_
   - Official [SpringExtension](https://docs.spring.io/spring/docs/current/spring-framework-reference/testing.html#testcontext-junit-jupiter-extension) in Spring Framework 5.0
   - Unofficial [SpringExtension](https://github.com/sbrannen/spring-test-junit5) for use with Spring Framework 4.3.x
+- [Docker](https://faustxvi.github.io/junit5-docker/)
 - [upREST](https://github.com/selesy/uprest)
 - [JGiven](https://github.com/TNG/JGiven/tree/master/jgiven-junit5)
 - [SBT Jupiter Interface](https://github.com/maichler/sbt-jupiter-interface): Implementation of SBT's test interface for JUnit Jupiter
