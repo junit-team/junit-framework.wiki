@@ -1,5 +1,3 @@
-- [ ] Ensure the current snapshot artifacts can be consumed using Gradle and Maven 
-- [ ] Sanity check the actual contents of the generated Maven POMs with regard to `test` dependencies (not existing), `optional` dependencies (existing), etc.
 - [ ] Ensure the composability of all extension APIs in JUnit Jupiter.
   - Requirements: A concrete extension must be able to implement all extension APIs supported by JUnit Jupiter without any naming conflicts or ambiguities with regard to method names or method signatures.
   - Manual inspection: although `ExtensionComposabilityTests` should catch any violations of the above requirements, it is recommended to update the `KitchenSinkExtension` in order to perform a manual inspection with the aid of a pair of human eyes.
@@ -10,6 +8,8 @@
 - [ ] Change artifact versions in README.MD
 - [ ] Commit with message "Release ${VERSION}"
 - [ ] Execute `./gradlew clean uploadArchives`
+- [ ] Ensure the artifacts in the staging repo can be consumed using Gradle and Maven 
+- [ ] Sanity check the actual contents of the generated Maven POMs
 - [ ] Close staging repo on [Nexus](https://oss.sonatype.org/)
 - [ ] Release staging repo on [Nexus](https://oss.sonatype.org/)
 - [ ] Tag current commit (e.g. `r5.0.0-M1`)
@@ -23,5 +23,4 @@
 - [ ] Push `master` and all tags to GitHub
 - [ ] Edit release description on [GitHub](https://github.com/junit-team/junit5/releases): Link to User Guide and Javadoc for current version
 - [ ] Close milestone in [GitHub issues](https://github.com/junit-team/junit5/milestones)
-- [ ] Update website
-- [ ] Celebrate
+- [ ] Tweet about the new release from junitteam
