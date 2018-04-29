@@ -5,7 +5,7 @@
 - [ ] Release [ota4j](https://github.com/ota4j-team/opentest4j/wiki/Releasing) and change `ota4jVersion` in `gradle.properties` accordingly, if necessary.
 - [ ] Change `version`, `platformVersion`, and `vintageVersion` in `gradle.properties` to the versions about to be released
 - [ ] Change release date in User Guide
-- [ ] Change artifact versions in README.MD
+- [ ] Change release date and artifact versions in README.MD
 - [ ] Commit with message "Release ${VERSION}"
 - [ ] Execute `./gradlew clean uploadArchives`
 - [ ] Ensure the artifacts in the staging repo can be consumed using Gradle and Maven 
