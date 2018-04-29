@@ -22,7 +22,8 @@
 - [ ] Release staging repo on [Nexus](https://oss.sonatype.org/)
 - [ ] Tag current commit (e.g. `r5.0.0-M1`)
 - [ ] Publish Javadoc and User Guide to GitHub pages
-  - `./gradlew -PreleaseBranch=r5.0.0-M1 -PreplaceCurrentDocs clean gitPublishPush`
+  - For GA releases: `./gradlew -PreleaseBranch=r5.0.0 -PreplaceCurrentDocs clean gitPublishPush`
+  - For milestones/RCs: `./gradlew -PreleaseBranch=r5.0.0-M1 clean gitPublishPush`
   - The `releaseBranch` must match the previously created tag.
 - [ ] Change `version`, `platformVersion`, and `vintageVersion` properties in `gradle.properties` in `master` to new development versions and commit with message "Back to snapshots for further development" or similar
 - [ ] Push `master` and all tags to GitHub
