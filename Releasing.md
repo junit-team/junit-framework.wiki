@@ -29,4 +29,6 @@
 - [ ] Push `master` and all tags to GitHub
 - [ ] Edit release description on [GitHub](https://github.com/junit-team/junit5/releases): Link to User Guide and Javadoc for current version
 - [ ] Close milestone in [GitHub issues](https://github.com/junit-team/junit5/milestones)
+- [ ] Drink some beer until release is on Maven central 🍻
+- [ ] Push samples release branch and master, if applicable, to GitHub
 - [ ] Tweet about the new release from junitteam
