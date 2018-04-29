@@ -1,21 +1,26 @@
+## Preparations
+
 - [ ] Ensure the composability of all extension APIs in JUnit Jupiter.
   - Requirements: A concrete extension must be able to implement all extension APIs supported by JUnit Jupiter without any naming conflicts or ambiguities with regard to method names or method signatures.
   - Manual inspection: although `ExtensionComposabilityTests` should catch any violations of the above requirements, it is recommended to update the `KitchenSinkExtension` in order to perform a manual inspection with the aid of a pair of human eyes.
 - [ ] Release [@API Guardian](https://github.com/apiguardian-team/apiguardian/wiki/Releasing) and change `apiGuardianVersion` in `gradle.properties` accordingly, if necessary.
 - [ ] Release [ota4j](https://github.com/ota4j-team/opentest4j/wiki/Releasing) and change `ota4jVersion` in `gradle.properties` accordingly, if necessary.
+
+## Release
+
 - [ ] Change `version`, `platformVersion`, and `vintageVersion` in `gradle.properties` to the versions about to be released
 - [ ] Change release date in User Guide
 - [ ] Change release date and artifact versions in README.MD
 - [ ] Commit with message "Release ${VERSION}"
 - [ ] Execute `./gradlew clean uploadArchives`
+- [ ] Update [junit5-samples](https://github.com/junit-team/junit5-samples) to use released version and create a branch for the released version (e.g. `r5.0.0-M1`)
+  - The branch must be the same as for the `junit5` repo; otherwise, links in the User Guide will be broken.
+  - Run `build-all-samples.jsh` to ensure there's no error reported -- works best with JDK 10+.
 - [ ] Ensure the artifacts in the staging repo can be consumed using Gradle and Maven 
 - [ ] Sanity check the actual contents of the generated Maven POMs
 - [ ] Close staging repo on [Nexus](https://oss.sonatype.org/)
 - [ ] Release staging repo on [Nexus](https://oss.sonatype.org/)
 - [ ] Tag current commit (e.g. `r5.0.0-M1`)
-- [ ] Update [junit5-samples](https://github.com/junit-team/junit5-samples) to use released version and create a branch for the released version (e.g. `r5.0.0-M1`)
-  - The branch must be the same as for the `junit5` repo; otherwise, links in the User Guide will be broken.
-  - Run `build-all-samples.jsh` to ensure there's no error reported -- works best with JDK 10+.
 - [ ] Publish Javadoc and User Guide to GitHub pages
   - `./gradlew -PreleaseBranch=r5.0.0-M1 -PreplaceCurrentDocs clean gitPublishPush`
   - The `releaseBranch` must match the previously created tag.
