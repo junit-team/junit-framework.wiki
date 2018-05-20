@@ -12,7 +12,7 @@
 - [ ] Change release date in Release Notes
 - [ ] Change release date and artifact versions in README.MD
 - [ ] Commit with message "Release ${VERSION}"
-- [ ] Execute `./gradlew clean uploadArchives`
+- [ ] Execute `./gradlew clean publish`
 - [ ] Sanity check the actual contents of the generated Maven POMs
 - [ ] Update [junit5-samples](https://github.com/junit-team/junit5-samples) to use released version and create a branch for the released version (e.g. `r5.0.0-M1`)
   - The branch must be the same as for the `junit5` repo; otherwise, links in the User Guide will be broken.
