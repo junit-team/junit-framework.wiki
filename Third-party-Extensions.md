@@ -21,6 +21,8 @@ Feel free to add your own!
 - `SpringExtension` for JUnit Jupiter support in the _Spring TestContext Framework_
   - Official [SpringExtension](https://docs.spring.io/spring/docs/current/spring-framework-reference/testing.html#testcontext-junit-jupiter-extension) in Spring Framework 5.0
   - Unofficial [SpringExtension](https://github.com/sbrannen/spring-test-junit5) for use with Spring Framework 4.3.x
+- [MockitoExtension](https://github.com/mockito/mockito/blob/release/2.x/subprojects/junit-jupiter/src/main/java/org/mockito/junit/jupiter/MockitoExtension.java): Extension that initializes mocks and handles strict stubbings. This extension is the JUnit Jupiter equivalent of Mockito's `MockitoJUnitRunner` for JUnit 4.
+  - Available in the `mockito-junit-jupiter` artifact.
 - [Docker](https://faustxvi.github.io/junit5-docker/)
 - [upREST](https://github.com/selesy/uprest)
 - [JGiven](https://github.com/TNG/JGiven/tree/master/jgiven-junit5)
