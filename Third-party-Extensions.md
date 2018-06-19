@@ -13,7 +13,7 @@ Feel free to add your own!
 
 ## JUnit Platform Build Support
 
-- [Junit-Reporter](https://github.com/kncept/junit-reporter): HTML report plugin for Gradle or CLI. Now includes filtering!
+- [Junit-Reporter](https://github.com/kncept/junit-reporter): HTML report plugin for Gradle or CLI.
 - [Android JUnit 5](https://github.com/mannodermaus/android-junit5): Unit Testing with JUnit 5 for Android
 
 ## JUnit Jupiter Extensions
