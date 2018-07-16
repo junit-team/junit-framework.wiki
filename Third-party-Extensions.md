@@ -30,6 +30,7 @@ Feel free to add your own!
 - [JPA Unit](https://github.com/dadrus/jpa-unit): Enables easy testing of JPA entities with an arbitrary JPA provider
 - [selenium-jupiter](https://bonigarcia.github.io/selenium-jupiter/): Extension for Selenium `WebDriver` (also compatible with Appium)
 - [jFairy](https://github.com/rweisleder/jfairy-junit-extension)
+- [Togglz](https://github.com/togglz/togglz)
 - [Database Rider](https://github.com/database-rider/database-rider#junit-5): Adds support for [DbUnit](http://dbunit.sourceforge.net/) in JUnit Jupiter tests 
 - [Rerunner-Jupiter](https://github.com/artsok/rerunner-jupiter/): Re-run failed JUnit-Jupiter tests immediately 
 - [Wiremock](https://github.com/lanwen/wiremock-junit5): Inject ready-to-use wiremock server in test methods
