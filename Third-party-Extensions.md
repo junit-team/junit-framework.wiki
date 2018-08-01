@@ -47,4 +47,4 @@ Feel free to add your own!
 - [Citrus Framework](http://www.citrusframework.org/reference/html/index.html#run-with-junit5): Enable Citrus related dependency injection and parameter resolving
 - [XWiki Component Mocking](http://dev.xwiki.org/xwiki/bin/view/Community/Testing#HJavaUnitTesting): JUnit Jupiter extension to automatically inject mock components for @Inject fields, and more. See also the [source code](https://github.com/xwiki/xwiki-commons/blob/master/xwiki-commons-tools/xwiki-commons-tool-test/xwiki-commons-tool-test-component/src/main/java/org/xwiki/test/junit5/mockito/MockitoComponentManagerExtension.java).
 - [Pact extension](https://github.com/DiUS/pact-jvm/tree/master/pact-jvm-provider-junit5): JUnit Jupiter extension for consumer driven contract testing using [Pact](https://docs.pact.io/)
-- [Samebug](https://github.com/igorstojanovski/SamebugExtension): [Samebug](https://samebug.io/) extension for JUnit Jupiter
+- [Samebug](https://github.com/igorstojanovski/SamebugExtension):  JUnit Jupiter extension for [Samebug](https://samebug.io/)
