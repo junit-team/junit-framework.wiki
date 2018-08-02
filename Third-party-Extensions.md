@@ -23,6 +23,7 @@ Feel free to add your own!
   - Unofficial [SpringExtension](https://github.com/sbrannen/spring-test-junit5) for use with Spring Framework 4.3.x
 - [MockitoExtension](https://github.com/mockito/mockito/blob/release/2.x/subprojects/junit-jupiter/src/main/java/org/mockito/junit/jupiter/MockitoExtension.java): Extension that initializes mocks and handles strict stubbings. This extension is the JUnit Jupiter equivalent of Mockito's `MockitoJUnitRunner` for JUnit 4.
   - Available in the `mockito-junit-jupiter` artifact.
+- [MockKExtension](https://github.com/mockk/mockk#junit5): JUnit Jupiter extension for the _Mock K_ mocking library for Kotlin
 - [Docker](https://faustxvi.github.io/junit5-docker/)
 - [upREST](https://github.com/selesy/uprest)
 - [JGiven](https://github.com/TNG/JGiven/tree/master/jgiven-junit5)
