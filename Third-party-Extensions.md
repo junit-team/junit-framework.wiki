@@ -11,6 +11,8 @@ Feel free to add your own!
 - [Drools Scenario](https://github.com/tisoft/junit-drools-testscenario-engine)
 - [jqwik](http://jqwik.net/)
 
+Engine authors may also add a minimal working example to the [junit5-multiple-engines](https://github.com/junit-team/junit5-samples/tree/master/junit5-multiple-engines) project.
+
 ## JUnit Platform Build Support
 
 - [Junit-Reporter](https://github.com/kncept/junit-reporter): HTML report plugin for Gradle or CLI.
