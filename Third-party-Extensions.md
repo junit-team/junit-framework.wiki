@@ -30,6 +30,7 @@ Engine authors may also add a minimal working example to the [junit5-multiple-en
 - [upREST](https://github.com/selesy/uprest)
 - [JGiven](https://github.com/TNG/JGiven/tree/master/jgiven-junit5)
 - [SBT Jupiter Interface](https://github.com/maichler/sbt-jupiter-interface): Implementation of SBT's test interface for JUnit Jupiter
+- [CDI Test](https://github.com/guhilling/cdi-test): Testing CDI Beans with JUnit 5.
 - [JPA Unit](https://github.com/dadrus/jpa-unit): Enables easy testing of JPA entities with an arbitrary JPA provider
 - [selenium-jupiter](https://bonigarcia.github.io/selenium-jupiter/): Extension for Selenium `WebDriver` (also compatible with Appium)
 - [jFairy](https://github.com/rweisleder/jfairy-junit-extension)
