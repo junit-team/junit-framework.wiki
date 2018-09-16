@@ -8,7 +8,7 @@ Modify JUnit5Plugin and JUnit5Extension as necessary.
 
 ### Step 1:
 
-$> gradle clean install
+    $> gradle clean install
 
 This builds and installs the junit-gradle snapshot JAR in your local Maven repository.
 
@@ -24,7 +24,7 @@ This will execute the `junit5Test` tasks against the `junit-gradle` snapshot JAR
 
 ### Step 3:
 
-Make sure `mavenLocal()` in the buildscript section of build.gradle in the root project is commented out.
+Make sure `mavenLocal()` in the `buildscript` section of `build.gradle` in the root project is commented out.
 
     $> gradle clean test --refresh-dependencies
 
