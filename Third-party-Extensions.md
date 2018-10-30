@@ -10,6 +10,8 @@ Feel free to add your own!
 - [Cucumber](https://github.com/signed/junit-cucumber-engine)
 - [Drools Scenario](https://github.com/tisoft/junit-drools-testscenario-engine)
 - [jqwik](http://jqwik.net/)
+- [Brahms Maingine](https://github.com/sormuras/brahms#-brahms-maingine)
+- [Brahms Sifisoco](https://github.com/sormuras/brahms#-brahms-single-file-source-code-testengine)
 
 Engine authors may also add a minimal working example to the [junit5-multiple-engines](https://github.com/junit-team/junit5-samples/tree/master/junit5-multiple-engines) project.
 
