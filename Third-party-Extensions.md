@@ -56,3 +56,4 @@ Engine authors may also add a minimal working example to the [junit5-multiple-en
 - [Samebug](https://github.com/igorstojanovski/SamebugExtension):  JUnit Jupiter extension for [Samebug](https://samebug.io/)
 - [DbSetup annotations](https://github.com/isengrim613/junit5-dbsetup-annotations): JUnit Jupiter extension for [DbSetup](http://dbsetup.ninja-squad.com/)
 - [minutest](https://github.com/dmcg/minutest): A Spek-like Kotlin library that separates tests from fixtures and allows both to be defined and manipulated as data.
+- [InlineGherkin](https://github.com/mibutec/InlineGherkinExtension): JUnit Jupiter extension to write gherkin like specification tests in JUnit test methods.
