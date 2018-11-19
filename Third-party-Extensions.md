@@ -26,12 +26,12 @@ Engine authors may also add a minimal working example to the [junit5-multiple-en
 - [Citrus Framework](http://www.citrusframework.org/reference/html/index.html#run-with-junit5): Enable Citrus related dependency injection and parameter resolving
 - [Database Rider](https://github.com/database-rider/database-rider#junit-5): Adds support for [DbUnit](http://dbunit.sourceforge.net/) in JUnit Jupiter tests 
 - [DbSetup annotations](https://github.com/isengrim613/junit5-dbsetup-annotations): JUnit Jupiter extension for [DbSetup](http://dbsetup.ninja-squad.com/)
-- [Docker](https://faustxvi.github.io/junit5-docker/)
+- [Docker](https://faustxvi.github.io/junit5-docker/): start docker containers before running tests and stop them afterwards
 - [GreenMail](https://github.com/rosolko/greenmail-junit5): JUnit Jupiter support for [GreenMail](http://www.icegreen.com/greenmail/)
 - [InlineGherkin](https://github.com/mibutec/InlineGherkinExtension): JUnit Jupiter extension to write gherkin like specification tests in JUnit test methods.
 - [Jersey JUnit](https://github.com/hanleyt/jersey-junit) for testing JAX-RS and Jersey-based applications using the Jersey test framework
-- [jFairy](https://github.com/rweisleder/jfairy-junit-extension)
-- [JGiven](https://github.com/TNG/JGiven/tree/master/jgiven-junit5)
+- [jFairy](https://github.com/rweisleder/jfairy-junit-extension): Extension for JUnit which provides injection of random data
+- [JGiven](https://github.com/TNG/JGiven/tree/master/jgiven-junit5): Behavior-Driven Development in plain Java
 - [JPA Unit](https://github.com/dadrus/jpa-unit): Enables easy testing of JPA entities with an arbitrary JPA provider
 - [JUnit Extensions](https://glytching.github.io/junit-extensions/): JUnit Jupiter equivalents of some of the common JUnit 4 rules: `ExpectedException`, `TemporaryFolder`, etc.
 - [junit-json-params](http://www.joshka.net/junit-json-params/): Use JSON as a source in parameterized tests
@@ -52,9 +52,9 @@ Engine authors may also add a minimal working example to the [junit5-multiple-en
 - `SpringExtension` for JUnit Jupiter support in the _Spring TestContext Framework_
   - Official [SpringExtension](https://docs.spring.io/spring/docs/current/spring-framework-reference/testing.html#testcontext-junit-jupiter-extension) in Spring Framework 5.0
   - Unofficial [SpringExtension](https://github.com/sbrannen/spring-test-junit5) for use with Spring Framework 4.3.x
-- [Togglz](https://github.com/togglz/togglz)
+- [Togglz](https://github.com/togglz/togglz): Feature Flags for the Java platform
 - [Unroll Extension for Kotlin](https://github.com/blindpirate/junit5-unroll-extension): provide Spock-like `where` and `@Unroll` support for Kotlin
-- [upREST](https://github.com/selesy/uprest)
+- [upREST](https://github.com/selesy/uprest): Verify your REST services
 - [Wiremock](https://github.com/lanwen/wiremock-junit5): Inject ready-to-use wiremock server in test methods
 - [wiremock-extension](https://github.com/JensPiegsa/wiremock-extension): use WireMock in JUnit 5 by annotating test classes and fields (also supports mocking multiple servers and custom configuration)
 - [XWiki Component Mocking](http://dev.xwiki.org/xwiki/bin/view/Community/Testing#HJavaUnitTesting): JUnit Jupiter extension to automatically inject mock components for @Inject fields, and more. See also the [source code](https://github.com/xwiki/xwiki-commons/blob/master/xwiki-commons-tools/xwiki-commons-tool-test/xwiki-commons-tool-test-component/src/main/java/org/xwiki/test/junit5/mockito/MockitoComponentManagerExtension.java).
