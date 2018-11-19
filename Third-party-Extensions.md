@@ -34,6 +34,7 @@ Engine authors may also add a minimal working example to the [junit5-multiple-en
 - [JGiven](https://github.com/TNG/JGiven/tree/master/jgiven-junit5)
 - [JPA Unit](https://github.com/dadrus/jpa-unit): Enables easy testing of JPA entities with an arbitrary JPA provider
 - [JUnit Extensions](https://glytching.github.io/junit-extensions/): JUnit Jupiter equivalents of some of the common JUnit 4 rules: `ExpectedException`, `TemporaryFolder`, etc.
+- [junit-json-params](http://www.joshka.net/junit-json-params/): Use JSON as a source in parameterized tests
 - [JUnit Pioneer](http://junit-pioneer.org/): JUnit 5 extension pack, pushing the frontiers on Jupiter.
 - [Kafka JUnit](https://github.com/charithe/kafka-junit): For testing with a Kafka broker
 - [Kafka JUnit](https://github.com/salesforce/kafka-junit): Another library for testing with a Kafka broker
