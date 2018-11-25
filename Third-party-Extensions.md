@@ -21,7 +21,7 @@ Engine authors may also add a minimal working example to the [junit5-multiple-en
 - [Junit-Reporter](https://github.com/kncept/junit-reporter): HTML report plugin for Gradle or CLI.
 
 ## JUnit Jupiter Extensions
-
+- [AWS JUnit 5](https://gitlab.com/madhead/aws-junit5): JUnit 5 extensions for AWS SDK classes.
 - [CDI Test](https://github.com/guhilling/cdi-test): Testing CDI Beans with JUnit 5.
 - [Citrus Framework](http://www.citrusframework.org/reference/html/index.html#run-with-junit5): Enable Citrus related dependency injection and parameter resolving
 - [Database Rider](https://github.com/database-rider/database-rider#junit-5): Adds support for [DbUnit](http://dbunit.sourceforge.net/) in JUnit Jupiter tests 
