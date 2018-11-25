@@ -52,6 +52,7 @@ Engine authors may also add a minimal working example to the [junit5-multiple-en
 - `SpringExtension` for JUnit Jupiter support in the _Spring TestContext Framework_
   - Official [SpringExtension](https://docs.spring.io/spring/docs/current/spring-framework-reference/testing.html#testcontext-junit-jupiter-extension) in Spring Framework 5.0
   - Unofficial [SpringExtension](https://github.com/sbrannen/spring-test-junit5) for use with Spring Framework 4.3.x
+- [System.exit()](https://github.com/tginsberg/junit5-system-exit): Test code that calls `System.exit()`
 - [Togglz](https://github.com/togglz/togglz): Feature Flags for the Java platform
 - [Unroll Extension for Kotlin](https://github.com/blindpirate/junit5-unroll-extension): provide Spock-like `where` and `@Unroll` support for Kotlin
 - [upREST](https://github.com/selesy/uprest): Verify your REST services
