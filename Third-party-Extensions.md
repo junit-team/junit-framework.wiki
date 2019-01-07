@@ -22,6 +22,7 @@ Engine authors may also add a minimal working example to the [junit5-multiple-en
 
 ## JUnit Jupiter Extensions
 - [AWS JUnit 5](https://gitlab.com/madhead/aws-junit5): JUnit 5 extensions for AWS SDK classes.
+- [BDD JUnit 5](https://github.com/udaychandra/bdd): JUnit 5 extension to create and run stories and behaviors a.k.a BDD specification tests.
 - [CDI Test](https://github.com/guhilling/cdi-test): Testing CDI Beans with JUnit 5.
 - [Citrus Framework](http://www.citrusframework.org/reference/html/index.html#run-with-junit5): Enable Citrus related dependency injection and parameter resolving
 - [Database Rider](https://github.com/database-rider/database-rider#junit-5): Adds support for [DbUnit](http://dbunit.sourceforge.net/) in JUnit Jupiter tests 
