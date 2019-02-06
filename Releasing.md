@@ -14,6 +14,7 @@
 - [ ] Commit with message "Release ${VERSION}"
 - [ ] Execute `./gradlew clean build publish`
 - [ ] Sanity check the actual contents of the generated Maven POMs
+- [ ] Sanity check that the generated PDF for the User Guide is not corrupt
 - [ ] Update [junit5-samples](https://github.com/junit-team/junit5-samples) to use released version and create a branch for the released version (e.g. `r5.0.0-M1`)
   - The branch must be the same as for the `junit5` repo; otherwise, links in the User Guide will be broken.
   - Run `build-all-samples.jsh` to ensure there's no error reported -- works best with JDK 10+.
