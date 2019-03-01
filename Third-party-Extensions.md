@@ -46,6 +46,7 @@ Engine authors may also add a minimal working example to the [junit5-multiple-en
 - [MockKExtension](https://github.com/mockk/mockk#junit5): JUnit Jupiter extension for the _Mock K_ mocking library for Kotlin
 - [Pact extension](https://github.com/DiUS/pact-jvm/tree/master/pact-jvm-provider-junit5): JUnit Jupiter extension for consumer driven contract testing using [Pact](https://docs.pact.io/)
 - [Rerunner-Jupiter](https://github.com/artsok/rerunner-jupiter/): Re-run failed JUnit-Jupiter tests immediately 
+- [rest-assured-extension](https://github.com/JensPiegsa/rest-assured-extension): use REST-assured in JUnit 5 test cases with simple configuration to test your server APIs
 - [S3Mock](https://github.com/adobe/S3Mock): JUnit Jupiter Extension for running Adobes S3Mock from Unit Tests.
 - [Samebug](https://github.com/igorstojanovski/SamebugExtension):  JUnit Jupiter extension for [Samebug](https://samebug.io/)
 - [SBT Jupiter Interface](https://github.com/maichler/sbt-jupiter-interface): Implementation of SBT's test interface for JUnit Jupiter
