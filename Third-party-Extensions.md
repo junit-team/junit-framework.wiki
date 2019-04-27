@@ -20,7 +20,7 @@ Engine authors may also add a minimal working example to the [junit5-multiple-en
 - [Junit-Reporter](https://github.com/kncept/junit-reporter): HTML report plugin for Gradle or CLI.
 
 ## JUnit Jupiter Extensions
-- [AEM JUnit 5] (http://wcm.io/testing/aem-mock/junit5/apidocs/): JUnit 5 extension that allows to inject AemContext parameters in test methods, and ensures that the context is set up and teared down properly.
+- [AEM JUnit 5](http://wcm.io/testing/aem-mock/junit5/apidocs/): JUnit 5 extension that allows to inject AemContext parameters in test methods, and ensures that the context is set up and teared down properly.
 - [AWS JUnit 5](https://gitlab.com/madhead/aws-junit5): JUnit 5 extensions for AWS SDK classes.
 - [BDD JUnit 5](https://github.com/udaychandra/bdd): JUnit 5 extension to create and run stories and behaviors a.k.a BDD specification tests.
 - [CDI Test](https://github.com/guhilling/cdi-test): Testing CDI Beans with JUnit 5.
