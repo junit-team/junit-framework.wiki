@@ -53,8 +53,8 @@ Engine authors may also add a minimal working example to the [junit5-multiple-en
 - [Samebug](https://github.com/igorstojanovski/SamebugExtension):  JUnit Jupiter extension for [Samebug](https://samebug.io/)
 - [SBT Jupiter Interface](https://github.com/maichler/sbt-jupiter-interface): Implementation of SBT's test interface for JUnit Jupiter
 - [selenium-jupiter](https://bonigarcia.github.io/selenium-jupiter/): Extension for Selenium `WebDriver` (also compatible with Appium)
-- `SpringExtension` for JUnit Jupiter support in the _Spring TestContext Framework_
-  - Official [SpringExtension](https://docs.spring.io/spring/docs/current/spring-framework-reference/testing.html#testcontext-junit-jupiter-extension) in Spring Framework 5.0
+- `SpringExtension` for JUnit Jupiter support in the [Spring Framework](https://spring.io/projects/spring-framework)
+  - Official [SpringExtension](https://docs.spring.io/spring/docs/current/spring-framework-reference/testing.html#testcontext-junit-jupiter-extension) in Spring Framework 5.x
   - Unofficial [SpringExtension](https://github.com/sbrannen/spring-test-junit5) for use with Spring Framework 4.3.x
 - [System.exit()](https://github.com/tginsberg/junit5-system-exit): Test code that calls `System.exit()`
 - [Togglz](https://github.com/togglz/togglz): Feature Flags for the Java platform
