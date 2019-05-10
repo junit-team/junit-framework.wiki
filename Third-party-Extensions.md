@@ -20,10 +20,10 @@ Engine authors may also add a minimal working example to the [junit5-multiple-en
 - [Junit-Reporter](https://github.com/kncept/junit-reporter): HTML report plugin for Gradle or CLI.
 
 ## JUnit Jupiter Extensions
-- [AEM JUnit 5](http://wcm.io/testing/aem-mock/junit5/apidocs/): JUnit 5 extension that allows to inject AemContext parameters in test methods, and ensures that the context is set up and teared down properly.
-- [AWS JUnit 5](https://gitlab.com/madhead/aws-junit5): JUnit 5 extensions for AWS SDK classes.
-- [BDD JUnit 5](https://github.com/udaychandra/bdd): JUnit 5 extension to create and run stories and behaviors a.k.a BDD specification tests.
-- [CDI Test](https://github.com/guhilling/cdi-test): Testing CDI Beans with JUnit 5.
+- [AEM JUnit Jupiter](http://wcm.io/testing/aem-mock/junit5/apidocs/): JUnit Jupiter extension for [Adobe Experience Manager](https://helpx.adobe.com/experience-manager/using/creating-cq-web-application-uses.html) that allows one to inject `AemContext` parameters in test methods and ensures that the context is set up and torn down properly.
+- [AWS JUnit Jupiter](https://gitlab.com/madhead/aws-junit5): JUnit Jupiter extensions for AWS SDK classes.
+- [BDD JUnit Jupiter](https://github.com/udaychandra/bdd): JUnit Jupiter extension to create and run stories and behaviors a.k.a BDD specification tests.
+- [CDI Test](https://github.com/guhilling/cdi-test): Testing CDI Beans with JUnit Jupiter.
 - [Citrus Framework](http://www.citrusframework.org/reference/html/index.html#run-with-junit5): Enable Citrus related dependency injection and parameter resolving
 - [Database Rider](https://github.com/database-rider/database-rider#junit-5): Adds support for [DbUnit](http://dbunit.sourceforge.net/) in JUnit Jupiter tests 
 - [DbSetup annotations](https://github.com/isengrim613/junit5-dbsetup-annotations): JUnit Jupiter extension for [DbSetup](http://dbsetup.ninja-squad.com/)
@@ -37,7 +37,7 @@ Engine authors may also add a minimal working example to the [junit5-multiple-en
 - [JPA Unit](https://github.com/dadrus/jpa-unit): Enables easy testing of JPA entities with an arbitrary JPA provider
 - [JUnit Extensions](https://glytching.github.io/junit-extensions/): JUnit Jupiter equivalents of some of the common JUnit 4 rules: `ExpectedException`, `TemporaryFolder`, etc.
 - [junit-json-params](http://www.joshka.net/junit-json-params/): Use JSON as a source in parameterized tests
-- [JUnit Pioneer](http://junit-pioneer.org/): JUnit 5 extension pack, pushing the frontiers on Jupiter.
+- [JUnit Pioneer](http://junit-pioneer.org/): JUnit Jupiter extension pack, pushing the frontiers on Jupiter.
 - [Kafka JUnit](https://github.com/charithe/kafka-junit): For testing with a Kafka broker
 - [Kafka JUnit](https://github.com/salesforce/kafka-junit): Another library for testing with a Kafka broker
 - [LogUnit](https://github.com/netmikey/logunit): A Java library for unit-testing logging.
