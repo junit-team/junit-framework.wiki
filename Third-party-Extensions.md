@@ -4,11 +4,11 @@ Feel free to add your own!
 
 ## JUnit Platform Test Engines
 
-- [Mainrunner](https://github.com/sormuras/mainrunner)
-- [Drools Scenario](https://github.com/tisoft/junit-drools-testscenario-engine)
 - [Cucumber](https://github.com/signed/junit-cucumber-engine)
+- [Drools Scenario](https://github.com/tisoft/junit-drools-testscenario-engine)
 - [jqwik](http://jqwik.net/)
 - [KotlinTest](https://github.com/kotlintest/kotlintest)
+- [Mainrunner](https://github.com/sormuras/mainrunner)
 - [Specsy](http://specsy.org/)
 - [Spek](https://github.com/JetBrains/spek)
 
@@ -37,8 +37,9 @@ Engine authors may also add a minimal working example to the [junit5-multiple-en
 - [JPA Unit](https://github.com/dadrus/jpa-unit): Enables easy testing of JPA entities with an arbitrary JPA provider
 - [JUnit Extensions](https://glytching.github.io/junit-extensions/): JUnit Jupiter equivalents of some of the common JUnit 4 rules: `ExpectedException`, `TemporaryFolder`, etc.
 - [junit-json-params](http://www.joshka.net/junit-json-params/): Use JSON as a source in parameterized tests
+system for performance-testing.
 - [JUnit Pioneer](http://junit-pioneer.org/): JUnit Jupiter extension pack, pushing the frontiers on Jupiter.
-- [Kafka JUnit](https://github.com/charithe/kafka-junit): For testing with a Kafka broker
+- [Jupiter Parallel Load Extension](https://github.com/authorjapps/zerocode/wiki/JUnit5-Jupiter-Parallel-Load-Extension) - Declarative way to run the Jupiter tests in parallel. This is particularly useful to generate load/stress on the target - [Kafka JUnit](https://github.com/charithe/kafka-junit): For testing with a Kafka broker
 - [Kafka JUnit](https://github.com/salesforce/kafka-junit): Another library for testing with a Kafka broker
 - [LogUnit](https://github.com/netmikey/logunit): A Java library for unit-testing logging.
 - [minutest](https://github.com/dmcg/minutest): A Spek-like Kotlin library that separates tests from fixtures and allows both to be defined and manipulated as data.
@@ -63,4 +64,3 @@ Engine authors may also add a minimal working example to the [junit5-multiple-en
 - [Wiremock](https://github.com/lanwen/wiremock-junit5): Inject ready-to-use wiremock server in test methods
 - [wiremock-extension](https://github.com/JensPiegsa/wiremock-extension): use WireMock in JUnit 5 by annotating test classes and fields (also supports mocking multiple servers and custom configuration)
 - [XWiki Component Mocking](http://dev.xwiki.org/xwiki/bin/view/Community/Testing#HJavaUnitTesting): JUnit Jupiter extension to automatically inject mock components for @Inject fields, and more. See also the [source code](https://github.com/xwiki/xwiki-commons/blob/master/xwiki-commons-tools/xwiki-commons-tool-test/xwiki-commons-tool-test-component/src/main/java/org/xwiki/test/junit5/mockito/MockitoComponentManagerExtension.java).
-- [Jupiter Parallel Load Extension](https://github.com/authorjapps/zerocode/wiki/JUnit5-Jupiter-Parallel-Load-Extension) - Declarative way to run the Jupiter tests in parallel. This is particularly useful to generate load/stress on the target system for performance-testing.
