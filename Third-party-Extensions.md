@@ -64,3 +64,4 @@ system for performance-testing.
 - [Wiremock](https://github.com/lanwen/wiremock-junit5): Inject ready-to-use wiremock server in test methods
 - [wiremock-extension](https://github.com/JensPiegsa/wiremock-extension): use WireMock in JUnit 5 by annotating test classes and fields (also supports mocking multiple servers and custom configuration)
 - [XWiki Component Mocking](http://dev.xwiki.org/xwiki/bin/view/Community/Testing#HJavaUnitTesting): JUnit Jupiter extension to automatically inject mock components for @Inject fields, and more. See also the [source code](https://github.com/xwiki/xwiki-commons/blob/master/xwiki-commons-tools/xwiki-commons-tool-test/xwiki-commons-tool-test-component/src/main/java/org/xwiki/test/junit5/mockito/MockitoComponentManagerExtension.java).
+- [Capture System.out and System.err](https://github.com/blindpirate/junit5-capture-system-output-extension)
