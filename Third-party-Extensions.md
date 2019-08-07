@@ -21,7 +21,7 @@ Engine authors may also add a minimal working example to the [junit5-multiple-en
 
 ## JUnit Jupiter Extensions
 - [AEM JUnit Jupiter](http://wcm.io/testing/aem-mock/junit5/apidocs/): JUnit Jupiter extension for [Adobe Experience Manager](https://helpx.adobe.com/experience-manager/using/creating-cq-web-application-uses.html) that allows one to inject `AemContext` parameters in test methods and ensures that the context is set up and torn down properly.
-- [AWS JUnit Jupiter](https://gitlab.com/madhead/aws-junit5): JUnit Jupiter extensions for AWS SDK classes.
+- [AWS JUnit Jupiter](https://gitlab.com/madhead/aws-junit5): JUnit Jupiter extensions that allows to inject AWS SDK clients in test classes.
 - [BDD JUnit Jupiter](https://github.com/udaychandra/bdd): JUnit Jupiter extension to create and run stories and behaviors a.k.a BDD specification tests.
 - [CDI Test](https://github.com/guhilling/cdi-test): Testing CDI Beans with JUnit Jupiter.
 - [Citrus Framework](http://www.citrusframework.org/reference/html/index.html#run-with-junit5): Enable Citrus related dependency injection and parameter resolving
