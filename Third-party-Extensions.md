@@ -23,6 +23,8 @@ Engine authors may also add a minimal working example to the [junit5-multiple-en
 - [AEM JUnit Jupiter](http://wcm.io/testing/aem-mock/junit5/apidocs/): JUnit Jupiter extension for [Adobe Experience Manager](https://helpx.adobe.com/experience-manager/using/creating-cq-web-application-uses.html) that allows one to inject `AemContext` parameters in test methods and ensures that the context is set up and torn down properly.
 - [AWS JUnit Jupiter](https://gitlab.com/madhead/aws-junit5): JUnit Jupiter extensions that allow to inject AWS SDK clients in test classes.
 - [BDD JUnit Jupiter](https://github.com/udaychandra/bdd): JUnit Jupiter extension to create and run stories and behaviors a.k.a BDD specification tests.
+- [Apache OpenWebBeans CDI 2 Test Support](http://openwebbeans.apache.org/openwebbeans-junit5.html): use CDI SE API with JUnit 5.
+- [Apache Meecrowave Test Support](http://openwebbeans.apache.org/meecrowave/testing/index.html): test your CDI/JAX-RS/JSON-P/JSON-B/Microprofile application very easily.
 - [CDI Test](https://github.com/guhilling/cdi-test): Testing CDI Beans with JUnit Jupiter.
 - [Citrus Framework](http://www.citrusframework.org/reference/html/index.html#run-with-junit5): Enable Citrus related dependency injection and parameter resolving
 - [Database Rider](https://github.com/database-rider/database-rider#junit-5): Adds support for [DbUnit](http://dbunit.sourceforge.net/) in JUnit Jupiter tests 
@@ -66,3 +68,4 @@ system for performance-testing.
 - [wiremock-extension](https://github.com/JensPiegsa/wiremock-extension): use WireMock in JUnit 5 by annotating test classes and fields (also supports mocking multiple servers and custom configuration)
 - [XWiki Component Mocking](http://dev.xwiki.org/xwiki/bin/view/Community/Testing#HJavaUnitTesting): JUnit Jupiter extension to automatically inject mock components for @Inject fields, and more. See also the [source code](https://github.com/xwiki/xwiki-commons/blob/master/xwiki-commons-tools/xwiki-commons-tool-test/xwiki-commons-tool-test-component/src/main/java/org/xwiki/test/junit5/mockito/MockitoComponentManagerExtension.java).
 - [Capture System.out and System.err](https://github.com/blindpirate/junit5-capture-system-output-extension): Capture System.out and System.err outputs in tests.
+- [Talend Component Kit](https://talend.github.io/component-runtime/main/1.1.13/index-testing-components.html): test your Studio or Pipeline Designer components/connectors with JUnit 5!
