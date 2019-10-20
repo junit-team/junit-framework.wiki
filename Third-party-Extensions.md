@@ -46,6 +46,7 @@ system for performance-testing.
 - [Kafka JUnit](https://github.com/charithe/kafka-junit): For testing with a Kafka broker
 - [Kafka JUnit](https://github.com/salesforce/kafka-junit): Another library for testing with a Kafka broker
 - [LogUnit](https://github.com/netmikey/logunit): A Java library for unit-testing logging.
+- [MicroShed Testing](https://microshed.org/microshed-testing/): For writing true-to-production integration tests for JavaEE and MicroProfile applications
 - [minutest](https://github.com/dmcg/minutest): A Spek-like Kotlin library that separates tests from fixtures and allows both to be defined and manipulated as data.
 - [MockitoExtension](https://github.com/mockito/mockito/blob/release/2.x/subprojects/junit-jupiter/src/main/java/org/mockito/junit/jupiter/MockitoExtension.java): Extension that initializes mocks and handles strict stubbings. This extension is the JUnit Jupiter equivalent of Mockito's `MockitoJUnitRunner` for JUnit 4.
   - Available in the `mockito-junit-jupiter` artifact.
