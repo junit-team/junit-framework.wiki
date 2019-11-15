@@ -11,6 +11,7 @@ Feel free to add your own!
 - [Mainrunner](https://github.com/sormuras/mainrunner)
 - [Specsy](http://specsy.org/)
 - [Spek](https://github.com/JetBrains/spek)
+- [Bnd JUnit Platform Tester/Bundle Engine](https://bnd.bndtools.org/chapters/310-testing.html): running JUnit Platform tests in an OSGi environment (beta)
 
 Engine authors may also add a minimal working example to the [junit5-multiple-engines](https://github.com/junit-team/junit5-samples/tree/master/junit5-multiple-engines) project.
 
