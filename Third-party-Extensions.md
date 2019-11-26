@@ -57,6 +57,7 @@ system for performance-testing.
 - [Rerunner-Jupiter](https://github.com/artsok/rerunner-jupiter/): Re-run failed JUnit-Jupiter tests immediately 
 - [rest-assured-extension](https://github.com/JensPiegsa/rest-assured-extension): use REST-assured in JUnit 5 test cases with simple configuration to test your server APIs
 - [S3Mock](https://github.com/adobe/S3Mock): JUnit Jupiter Extension for running Adobes S3Mock from Unit Tests.
+- [Scoped System Properties](https://github.com/bmuskalla/scoped-system-properties): Easy to use and lock-free way to scope system properties and avoid changing global state
 - [Samebug](https://github.com/igorstojanovski/SamebugExtension):  JUnit Jupiter extension for [Samebug](https://samebug.io/)
 - [SBT Jupiter Interface](https://github.com/maichler/sbt-jupiter-interface): Implementation of SBT's test interface for JUnit Jupiter
 - [selenium-jupiter](https://bonigarcia.github.io/selenium-jupiter/): Extension for Selenium `WebDriver` (also compatible with Appium)
