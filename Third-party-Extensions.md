@@ -28,6 +28,7 @@ Engine authors may also add a minimal working example to the [junit5-multiple-en
 - [Apache Meecrowave Test Support](http://openwebbeans.apache.org/meecrowave/testing/index.html): test your CDI/JAX-RS/JSON-P/JSON-B/Microprofile application very easily.
 - [CDI Test](https://github.com/guhilling/cdi-test): Testing CDI Beans with JUnit Jupiter.
 - [Citrus Framework](http://www.citrusframework.org/reference/html/index.html#run-with-junit5): Enable Citrus related dependency injection and parameter resolving
+- [classpath-junit-extension](https://github.com/fridujo/classpath-junit-extension): Run tests with a modified classpath
 - [Database Rider](https://github.com/database-rider/database-rider#junit-5): Adds support for [DbUnit](http://dbunit.sourceforge.net/) in JUnit Jupiter tests 
 - [DbSetup annotations](https://github.com/isengrim613/junit5-dbsetup-annotations): JUnit Jupiter extension for [DbSetup](http://dbsetup.ninja-squad.com/)
 - [Docker](https://faustxvi.github.io/junit5-docker/): start docker containers before running tests and stop them afterwards
