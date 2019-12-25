@@ -44,7 +44,7 @@ Engine authors may also add a minimal working example to the [junit5-multiple-en
 - [junit-json-params](http://www.joshka.net/junit-json-params/): Use JSON as a source in parameterized tests
 system for performance-testing.
 - [JUnit Pioneer](http://junit-pioneer.org/): JUnit Jupiter extension pack, pushing the frontiers on Jupiter.
-- [Jupiter Parallel Load Extension](https://github.com/authorjapps/zerocode/wiki/JUnit5-Jupiter-Parallel-Load-Extension) - Declarative way to run the Jupiter tests in parallel. This is particularly useful to generate load/stress on the target 
+- [Jupiter Parallel Load Extension](https://github.com/authorjapps/zerocode/wiki/JUnit5-Jupiter-Parallel-Load-Extension) - Run JUnit5/Jupiter tests in parallel. This is particularly useful for automated load/stress testing 
 - [Kafka JUnit](https://github.com/charithe/kafka-junit): For testing with a Kafka broker
 - [Kafka JUnit](https://github.com/salesforce/kafka-junit): Another library for testing with a Kafka broker
 - [LogUnit](https://github.com/netmikey/logunit): A Java library for unit-testing logging.
