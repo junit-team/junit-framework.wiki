@@ -76,3 +76,4 @@ system for performance-testing.
 - [XWiki Component Mocking](http://dev.xwiki.org/xwiki/bin/view/Community/Testing#HJavaUnitTesting): JUnit Jupiter extension to automatically inject mock components for @Inject fields, and more. See also the [source code](https://github.com/xwiki/xwiki-commons/blob/master/xwiki-commons-tools/xwiki-commons-tool-test/xwiki-commons-tool-test-component/src/main/java/org/xwiki/test/junit5/mockito/MockitoComponentManagerExtension.java).
 - [Capture System.out and System.err](https://github.com/blindpirate/junit5-capture-system-output-extension): Capture System.out and System.err outputs in tests.
 - [Talend Component Kit](https://talend.github.io/component-runtime/main/1.1.13/index-testing-components.html): test your Studio or Pipeline Designer components/connectors with JUnit 5!
+- [DbRaccoon🦝](https://github.com/yuizho/db-raccoon): A JUnit5 extension to make the test data setup easier.
