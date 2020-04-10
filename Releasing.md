@@ -24,9 +24,8 @@
 - [ ] Publish Javadoc and User Guide to GitHub pages
   - [ ] Prepare Git: `git config --global commit.gpgsign false && git config --global user.email $YOUR_EMAIL`
   - [ ] Generate and upload docs
-    - For GA releases: `./gradlew --no-build-cache -PreleaseBranch=r5.0.0 -PreplaceCurrentDocs clean gitPublishPush`
-    - For milestones/RCs: `./gradlew --no-build-cache -PreleaseBranch=r5.0.0-M1 clean gitPublishPush`
-    - The `releaseBranch` must match the previously created tag.
+    - For GA releases: `./gradlew --no-build-cache -PreplaceCurrentDocs clean gitPublishPush`
+    - For milestones/RCs: `./gradlew --no-build-cache clean gitPublishPush`
   - [ ] Restore old Git settings: `git config --global commit.gpgsign true && git config --global --unset user.email`
 - [ ] Sanity check that the generated PDF for the User Guide is not corrupt
 - [ ] Change `version`, `platformVersion`, and `vintageVersion` properties in `gradle.properties` in `master` to new development versions and commit with message "Back to snapshots for further development" or similar
