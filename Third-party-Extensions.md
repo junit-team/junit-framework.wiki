@@ -13,6 +13,7 @@ Feel free to add your own!
 - [Spek](https://github.com/JetBrains/spek)
 - [Bnd JUnit Platform Tester/Bundle Engine](https://bnd.bndtools.org/chapters/310-testing.html): running JUnit Platform tests in an OSGi environment (beta)
 - [Testngine](https://github.com/testng-team/testng-junit5): running TestNG tests
+- [Junit Vintage Timeout](https://github.com/snazy/junitvintagetimeout): run JUnit Vintage (JUnit 4) with per-test-class timeouts
 
 Engine authors may also add a minimal working example to the [junit5-multiple-engines](https://github.com/junit-team/junit5-samples/tree/master/junit5-multiple-engines) project.
 
