@@ -17,6 +17,7 @@
 - [ ] Update [junit5-samples](https://github.com/junit-team/junit5-samples) to use released version and create a branch for the released version (e.g. `r5.0.0-M1`)
   - The branch must be the same as for the `junit5` repo; otherwise, links in the User Guide will be broken.
   - Run `build-all-samples.jsh` to ensure there's no error reported.
+  - Update the snapshot version in the snapshot-specific build files to match the release that's currently being worked on.
 - [ ] Ensure the artifacts in the staging repo can be consumed using Gradle and Maven 
 - [ ] Close staging repo on [Nexus](https://oss.sonatype.org/)
 - [ ] Release staging repo on [Nexus](https://oss.sonatype.org/)
