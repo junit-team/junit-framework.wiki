@@ -15,7 +15,7 @@ Feel free to add your own!
 - [Testngine](https://github.com/testng-team/testng-junit5): running TestNG tests
 - [Junit Vintage Timeout](https://github.com/snazy/junitvintagetimeout): run JUnit Vintage (JUnit 4) with per-test-class timeouts
 
-Engine authors may also add a minimal working example to the [junit5-multiple-engines](https://github.com/junit-team/junit5-samples/tree/master/junit5-multiple-engines) project.
+Engine authors may also add a minimal working example to the [junit5-multiple-engines](https://github.com/junit-team/junit5-samples/tree/main/junit5-multiple-engines) project.
 
 ## JUnit Platform Build Support
 
