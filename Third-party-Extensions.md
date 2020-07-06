@@ -11,7 +11,7 @@ Feel free to add your own!
 - [Mainrunner](https://github.com/sormuras/mainrunner)
 - [Specsy](http://specsy.org/)
 - [Spek](https://github.com/JetBrains/spek)
-- [Bnd JUnit Platform Tester/Bundle Engine](https://bnd.bndtools.org/chapters/310-testing.html): running JUnit Platform tests in an OSGi environment (beta)
+- [Bnd JUnit Platform Tester/Bundle Engine](https://bnd.bndtools.org/chapters/310-testing.html): running JUnit Platform tests in an OSGi environment
 - [Testngine](https://github.com/testng-team/testng-junit5): running TestNG tests
 - [Junit Vintage Timeout](https://github.com/snazy/junitvintagetimeout): run JUnit Vintage (JUnit 4) with per-test-class timeouts
 
