@@ -74,6 +74,7 @@ system for performance-testing.
 - [upREST](https://github.com/selesy/uprest): Verify your REST services
 - [Wiremock](https://github.com/lanwen/wiremock-junit5): Inject ready-to-use wiremock server in test methods
 - [wiremock-extension](https://github.com/JensPiegsa/wiremock-extension): use WireMock in JUnit 5 by annotating test classes and fields (also supports mocking multiple servers and custom configuration)
+- [wiremock-junit-jupiter](https://github.com/sparkmuse/wiremock-junit-jupiter): Junit Jupiter minimalistic extension to automatically start and inject Wiremock servers with a single annotation @Wiremock 😎 
 - [XWiki Component Mocking](http://dev.xwiki.org/xwiki/bin/view/Community/Testing#HJavaUnitTesting): JUnit Jupiter extension to automatically inject mock components for @Inject fields, and more. See also the [source code](https://github.com/xwiki/xwiki-commons/blob/master/xwiki-commons-tools/xwiki-commons-tool-test/xwiki-commons-tool-test-component/src/main/java/org/xwiki/test/junit5/mockito/MockitoComponentManagerExtension.java).
 - [Capture System.out and System.err](https://github.com/blindpirate/junit5-capture-system-output-extension): Capture System.out and System.err outputs in tests.
 - [Talend Component Kit](https://talend.github.io/component-runtime/main/1.1.13/index-testing-components.html): test your Studio or Pipeline Designer components/connectors with JUnit 5!
