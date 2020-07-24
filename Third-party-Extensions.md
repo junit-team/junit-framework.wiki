@@ -7,7 +7,7 @@ Feel free to add your own!
 - [Cucumber](https://github.com/signed/junit-cucumber-engine)
 - [Drools Scenario](https://github.com/tisoft/junit-drools-testscenario-engine)
 - [jqwik](http://jqwik.net/)
-- [KotlinTest](https://github.com/kotlintest/kotlintest)
+- [Kotest](https://github.com/kotest/kotest)
 - [Mainrunner](https://github.com/sormuras/mainrunner)
 - [Specsy](http://specsy.org/)
 - [Spek](https://github.com/JetBrains/spek)
