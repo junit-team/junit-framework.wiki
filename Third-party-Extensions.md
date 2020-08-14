@@ -80,3 +80,4 @@ system for performance-testing.
 - [Talend Component Kit](https://talend.github.io/component-runtime/main/1.1.13/index-testing-components.html): test your Studio or Pipeline Designer components/connectors with JUnit 5!
 - [DbRaccoon🦝](https://github.com/yuizho/db-raccoon): A JUnit5 extension to make the test data setup easier.
 - [grpc-test](https://github.com/asarkar/grpc-test): Includes a JUnit 5 Extension that can automatically release gRPC resources at the end of the test.
+- [coroutines-test](https://github.com/asarkar/coroutines-test): Includes a JUnit 5 Extension that can dump coroutines on timeout.
