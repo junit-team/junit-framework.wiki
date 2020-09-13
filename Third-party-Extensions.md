@@ -4,7 +4,7 @@ Feel free to add your own!
 
 ## JUnit Platform Test Engines
 
-- [Cucumber](https://github.com/signed/junit-cucumber-engine)
+- [Cucumber](https://github.com/cucumber/cucumber-jvm/tree/main/junit-platform-engine)
 - [Drools Scenario](https://github.com/tisoft/junit-drools-testscenario-engine)
 - [jqwik](http://jqwik.net/)
 - [Kotest](https://github.com/kotest/kotest)
