@@ -10,7 +10,7 @@
 
 - [ ] Change `version`, `platformVersion`, and `vintageVersion` in `gradle.properties` to the versions about to be released
 - [ ] Change release date in Release Notes
-- [ ] Change release date and artifact versions in README.MD
+- [ ] Change release date in `README.MD`
 - [ ] Commit with message "Release ${VERSION}"
 - [ ] Execute `./gradlew --no-build-cache clean build publish`
 - [ ] Sanity check the actual contents of the generated Maven POMs
