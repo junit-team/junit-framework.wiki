@@ -81,3 +81,4 @@ system for performance-testing.
 - [DbRaccoon🦝](https://github.com/yuizho/db-raccoon): A JUnit5 extension to make the test data setup easier.
 - [grpc-test](https://github.com/asarkar/grpc-test): Includes a JUnit 5 Extension that can automatically release gRPC resources at the end of the test.
 - [coroutines-test](https://github.com/asarkar/coroutines-test): Includes a JUnit 5 Extension that can dump coroutines on timeout.
+- [json-snapshot](https://json-snapshot.github.io/): A way to implement snapshot testing for POJOs in a similar way to Jest, but compatible with JUnit.
