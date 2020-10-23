@@ -56,6 +56,10 @@ system for performance-testing.
   - Available in the `mockito-junit-jupiter` artifact.
 - [mockito-rest-spring](https://github.com/skjolber/mockito-rest-spring) Mocking external services defined using Swagger/OpenAPI
 - [MockKExtension](https://github.com/mockk/mockk#junit5): JUnit Jupiter extension for the _Mock K_ mocking library for Kotlin
+- [osgi-test](https://github.com/osgi/osgi-test): A suite of test utilities for testing code inside an OSGi framework, including a number of [Jupiter extensions](https://github.com/osgi/osgi-test/tree/main/org.osgi.test.junit5):
+   - BundleContextExtension - for automatically rolling back changes to the `BundleContext` made within the test scope;
+   - ServiceExtension - for automatically injecting references to services and releasing them at the end of the test scope.
+   - ConfigurationExtension - for automatically setting up configurations for a test and for obtaining references to configurations from within a test.
 - [Pact extension](https://github.com/DiUS/pact-jvm/tree/master/pact-jvm-provider-junit5): JUnit Jupiter extension for consumer driven contract testing using [Pact](https://docs.pact.io/)
 - [QuickPerf](https://github.com/quick-perf/quickperf/): quickly evaluate some performance properties
 - [Rerunner-Jupiter](https://github.com/artsok/rerunner-jupiter/): Re-run failed JUnit-Jupiter tests immediately 
