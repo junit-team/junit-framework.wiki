@@ -35,6 +35,7 @@ Engine authors may also add a minimal working example to the [junit5-multiple-en
 - [DbSetup annotations](https://github.com/isengrim613/junit5-dbsetup-annotations): JUnit Jupiter extension for [DbSetup](http://dbsetup.ninja-squad.com/)
 - [Docker](https://faustxvi.github.io/junit5-docker/): start docker containers before running tests and stop them afterwards
 - [docker-junit-extension](https://gitlab.com/ongresinc/docker-junit-extension): allow start / stop docker containers before / after a test or reusing them between test executions; support mount resources inside docker containers; allow to run commands inside containers and / or to run containers from inside tests (requires JDK 8+).
+- [Elementary](https://github.com/Pante/elementary): A suite of JUnit 5 extensions that provides a real annotation processing environment during testing.
 - [Fakegen](https://github.com/DennisRippinger/fakegen): A test library to fill an object graph with random data
 - [GreenMail](https://github.com/rosolko/greenmail-junit5): JUnit Jupiter support for [GreenMail](http://www.icegreen.com/greenmail/)
 - [InlineGherkin](https://github.com/mibutec/InlineGherkinExtension): JUnit Jupiter extension to write gherkin like specification tests in JUnit test methods.
