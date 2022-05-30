@@ -13,3 +13,4 @@ This wiki documents the ongoing development efforts for _JUnit 5_.
 * [Core Principles](Core-Principles)
 * [Crowdfunding Campaign](Crowdfunding-Campaign)
 * [Glossary](Glossary)
+* [Courses](https://skillcombo.com/topic/junit/)
