@@ -27,7 +27,7 @@ Engine authors may also add a minimal working example to the [junit5-multiple-en
 - [AEM JUnit Jupiter](http://wcm.io/testing/aem-mock/junit5/apidocs/): JUnit Jupiter extension for [Adobe Experience Manager](https://helpx.adobe.com/experience-manager/using/creating-cq-web-application-uses.html) that allows one to inject `AemContext` parameters in test methods and ensures that the context is set up and torn down properly.
 - [Apache OpenWebBeans CDI 2 Test Support](http://openwebbeans.apache.org/openwebbeans-junit5.html): use CDI SE API with JUnit 5.
 - [Apache Meecrowave Test Support](http://openwebbeans.apache.org/meecrowave/testing/index.html): test your CDI/JAX-RS/JSON-P/JSON-B/Microprofile application very easily.
-- [AWS JUnit Jupiter](https://gitlab.com/madhead/aws-junit5): JUnit Jupiter extensions that allow to inject AWS SDK clients in test classes.
+- [AWS JUnit Jupiter](https://github.com/madhead/aws-junit5): JUnit Jupiter extensions that allow to inject AWS SDK clients in test classes.
 - [Azure CosmosDB](https://github.com/okohub/azure-cosmosdb-junit-extension) : A modifiable extension that prepares Azure Java client and enables Spring's Sql annotation style testing. It also has [Testcontainers](https://github.com/testcontainers/testcontainers-java) support that mocks Azure CosmosDB with an emulator. 
 - [BDD JUnit Jupiter](https://github.com/udaychandra/bdd): JUnit Jupiter extension to create and run stories and behaviors a.k.a BDD specification tests.
 - [CDI Test](https://github.com/guhilling/cdi-test): Testing CDI Beans with JUnit Jupiter.
