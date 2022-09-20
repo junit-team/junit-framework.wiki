@@ -10,6 +10,7 @@ Feel free to add your own!
 - [jqwik](http://jqwik.net/)
 - [Kotest](https://github.com/kotest/kotest)
 - [Mainrunner](https://github.com/sormuras/mainrunner)
+- [ScalaTest](https://github.com/helmethair-co/scalatest-junit-runner)
 - [Specsy](http://specsy.org/)
 - [Spek](https://github.com/JetBrains/spek)
 - [Spock](https://spockframework.org/)
