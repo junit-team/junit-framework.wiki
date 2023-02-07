@@ -1,4 +1,4 @@
-# Migrating from TestNG to Jupiter
+# Migrating from TestNG to JUnit Jupiter
 
 - Test classes should be annotated with `@TestInstance(Lifecycle.PER_CLASS)` to align with TestNG semantics.
 - `@BeforeClass`/`@AfterClass` methods should be annotated with `@BeforeAll`/`@AfterAll`.
