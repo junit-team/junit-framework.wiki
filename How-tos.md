@@ -3,5 +3,5 @@
 * [Lessons learned "JUnit 5 compile and test on Java 9 b162"](Lessons-learned-"JUnit-5---compile-and-test-on-Java-9-b162")
 * [Releasing](Releasing)
 * [Adding your talk to the JUnit website](Adding-your-talk-to-the-JUnit-website)
-* [Migrating from JUnit 4 to Jupiter](Migrating-from-JUnit-4-to-Jupiter)
-* [Migrating from TestNG to Jupiter](Migrating-from-TestNG-to-Jupiter)
+* [Migrating from JUnit 4 to Jupiter](Migrating-from-JUnit-4-to-JUnit-Jupiter)
+* [Migrating from TestNG to Jupiter](Migrating-from-TestNG-to-JUnit-Jupiter)
