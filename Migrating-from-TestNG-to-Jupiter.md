@@ -1,10 +1,11 @@
 # Migrating from TestNG to Jupiter
 
-- BeforeClass/AfterClass changed to static BeforeAll/AfterAll methods
-- Tests using data providers are changed to parameterized tests
-- The order of the parameters to assertEquals are swapped so that the expected result is the first parameter
-- Usages of expectThrows are changed to assertThrows
-- Tests that threw SkipException are changed to the Assumptions API
+- Test classes should be annotated with `@TestInstance(Lifecycle.PER_CLASS)` to align with TestNG semantics.
+- `@BeforeClass`/`@AfterClass` methods should be annotated with `@BeforeAll`/`@AfterAll`.
+- Tests using data providers should be converted to parameterized tests (`@ParameterizedTest`).
+- The order of the `expected` and `actual` arguments to assertion methods such as `assertEquals(...)` need to be swapped so that the `expected` result precedes the `actual` result.
+- Usage of `expectThrows(...)` should be changed to `assertThrows(...)`.
+- Tests that threw `SkipException` should make use of the the `Assumptions` API
 
 ## Sample Migrations
 
