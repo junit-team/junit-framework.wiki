@@ -5,8 +5,8 @@
 - Tests using data providers should be converted to parameterized tests (`@ParameterizedTest`).
 - The order of the `expected` and `actual` arguments to assertion methods such as `assertEquals(...)` need to be swapped so that the `expected` result precedes the `actual` result.
 - Usage of `expectThrows(...)` should be changed to `assertThrows(...)`.
-- Tests that threw `SkipException` should make use of the the `Assumptions` API
+- Tests that threw `SkipException` should make use of the the `Assumptions` API,
 
-## Sample Migrations
+## Example Migrations
 
-- https://github.com/openjdk/jdk/pull/12426 - 8301767: Convert virtual thread tests to JUnit
+- OpenJDK: [Convert virtual thread tests to JUnit](https://github.com/openjdk/jdk/pull/12426)
