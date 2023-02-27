@@ -25,12 +25,12 @@
   - For GA releases: `./gradlew --no-build-cache -PreplaceCurrentDocs clean gitPublishPush`
   - For milestones/RCs: `./gradlew --no-build-cache clean gitPublishPush`
 - [ ] Sanity check that the generated PDF for the User Guide is not corrupt
-- [ ] Change `version`, `platformVersion`, and `vintageVersion` properties in `gradle.properties` in `master` to new development versions and commit with message "Back to snapshots for further development" or similar
-- [ ] Push `master` and all tags to GitHub
+- [ ] Change `version`, `platformVersion`, and `vintageVersion` properties in `gradle.properties` in `main` to new development versions and commit with message "Back to snapshots for further development" or similar
+- [ ] Push `main` and all tags to GitHub
 - [ ] Edit release description on [GitHub](https://github.com/junit-team/junit5/releases): Link to User Guide and Javadoc for current version
 - [ ] Close milestone in [GitHub issues](https://github.com/junit-team/junit5/milestones)
 - [ ] Drink some beer until release is on Maven central 🍻
 - [ ] Update _"Current Versions"_ section in `index.html` with new versions on branch `gh-pages`
 - [ ] Update [JBang catalog](https://github.com/junit-team/jbang-catalog/blob/main/jbang-catalog.json)
-- [ ] Push samples release branch and master, if applicable, to GitHub
+- [ ] Push samples release branch and main, if applicable, to GitHub
 - [ ] Tweet about the new release from junitteam
