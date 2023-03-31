@@ -5,7 +5,7 @@ Feel free to add your own!
 ## JUnit Platform Test Engines
 
 - [Bnd JUnit Platform Tester/Bundle Engine](https://bnd.bndtools.org/chapters/310-testing.html): running JUnit Platform tests in an OSGi environment
-- [Cucumber](https://github.com/cucumber/cucumber-jvm/tree/main/junit-platform-engine)
+- [Cucumber](https://github.com/cucumber/cucumber-jvm/tree/main/cucumber-junit-platform-engine)
 - [Drools Scenario](https://github.com/tisoft/junit-drools-testscenario-engine)
 - [jqwik](http://jqwik.net/)
 - [Kotest](https://github.com/kotest/kotest)
