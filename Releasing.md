@@ -30,7 +30,6 @@
 - [ ] Edit release description on [GitHub](https://github.com/junit-team/junit5/releases): Link to User Guide and Javadoc for current version
 - [ ] Close milestone in [GitHub issues](https://github.com/junit-team/junit5/milestones)
 - [ ] Drink some beer until release is on Maven central 🍻
-- [ ] Update _"Current Versions"_ section in `index.html` with new versions on branch `gh-pages`
 - [ ] Update [JBang catalog](https://github.com/junit-team/jbang-catalog/blob/main/jbang-catalog.json)
 - [ ] Push samples release branch and main, if applicable, to GitHub
 - [ ] Tweet about the new release from junitteam
