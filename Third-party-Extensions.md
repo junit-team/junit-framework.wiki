@@ -9,6 +9,7 @@ Feel free to add your own!
 - [Cucumber](https://github.com/cucumber/cucumber-jvm/tree/main/cucumber-junit-platform-engine)
 - [Drools Scenario](https://github.com/tisoft/junit-drools-testscenario-engine)
 - [jqwik](http://jqwik.net/)
+- [jovial - clojure junit TestEngine](https://github.com/clojurephant/jovial)
 - [Kotest](https://github.com/kotest/kotest)
 - [Mainrunner](https://github.com/sormuras/mainrunner)
 - [ScalaTest](https://github.com/helmethair-co/scalatest-junit-runner)
