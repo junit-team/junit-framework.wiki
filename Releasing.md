@@ -22,7 +22,7 @@
 - [ ] Release staging repo on [Nexus](https://oss.sonatype.org/)
 - [ ] Tag current commit (e.g. `r5.0.0-M1`)
 - [ ] Publish Javadoc and User Guide to GitHub pages
-  - For GA releases: `./gradlew --no-build-cache -PreplaceCurrentDocs clean gitPublishPush`
+  - For GA releases: `./gradlew --no-build-cache -Pdocumentation.replaceCurrentDocs clean gitPublishPush`
   - For milestones/RCs: `./gradlew --no-build-cache clean gitPublishPush`
 - [ ] Sanity check that the generated PDF for the User Guide is not corrupt
 - [ ] Change `version`, `platformVersion`, and `vintageVersion` properties in `gradle.properties` in `main` to new development versions and commit with message "Back to snapshots for further development" or similar
