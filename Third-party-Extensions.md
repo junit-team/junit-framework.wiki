@@ -30,7 +30,7 @@ Engine authors may also add a minimal working example to the [junit5-multiple-en
 
 - [ActiveMQ Artemis](https://activemq.apache.org/components/artemis/documentation/latest/unit-testing.html) extensions for JUnit Jupiter which create an embedded ActiveMQ Artemis server, etc.
 - [AEM JUnit Jupiter](http://wcm.io/testing/aem-mock/junit5/apidocs/): JUnit Jupiter extension for [Adobe Experience Manager](https://helpx.adobe.com/experience-manager/using/creating-cq-web-application-uses.html) that allows one to inject `AemContext` parameters in test methods and ensures that the context is set up and torn down properly.
-- [Apache OpenWebBeans CDI 2 Test Support](http://openwebbeans.apache.org/openwebbeans-junit5.html): use CDI SE API with JUnit 5.
+- [Apache OpenWebBeans CDI 2 Test Support](http://openwebbeans.apache.org/openwebbeans-junit5.html): use CDI SE API with JUnit Jupiter.
 - [Apache Meecrowave Test Support](http://openwebbeans.apache.org/meecrowave/testing/index.html): test your CDI/JAX-RS/JSON-P/JSON-B/Microprofile application very easily.
 - [AWS JUnit Jupiter](https://github.com/madhead/aws-junit5): JUnit Jupiter extensions that allow to inject AWS SDK clients in test classes.
 - [Azure CosmosDB](https://github.com/okohub/azure-cosmosdb-junit-extension) : A modifiable extension that prepares Azure Java client and enables Spring's Sql annotation style testing. It also has [Testcontainers](https://github.com/testcontainers/testcontainers-java) support that mocks Azure CosmosDB with an emulator. 
@@ -39,16 +39,16 @@ Engine authors may also add a minimal working example to the [junit5-multiple-en
 - [Capture System.out and System.err](https://github.com/blindpirate/junit5-capture-system-output-extension): Capture System.out and System.err outputs in tests.
 - [Citrus Framework](http://www.citrusframework.org/reference/html/index.html#run-with-junit5): Enable Citrus related dependency injection and parameter resolving
 - [classpath-junit-extension](https://github.com/fridujo/classpath-junit-extension): Run tests with a modified classpath
-- [coroutines-test](https://github.com/asarkar/coroutines-test): Includes a JUnit 5 Extension that can dump coroutines on timeout.
+- [coroutines-test](https://github.com/asarkar/coroutines-test): Includes a JUnit Jupiter extension that can dump coroutines on timeout.
 - [Database Rider](https://github.com/database-rider/database-rider#junit-5): Adds support for [DbUnit](http://dbunit.sourceforge.net/) in JUnit Jupiter tests 
-- [DbRaccoon](https://github.com/yuizho/db-raccoon): A JUnit5 extension to make the test data setup easier.
+- [DbRaccoon](https://github.com/yuizho/db-raccoon): A JUnit Jupiter extension to make the test data setup easier.
 - [DbSetup annotations](https://github.com/isengrim613/junit5-dbsetup-annotations): JUnit Jupiter extension for [DbSetup](http://dbsetup.ninja-squad.com/)
 - [Docker](https://faustxvi.github.io/junit5-docker/): start docker containers before running tests and stop them afterwards
 - [docker-junit-extension](https://gitlab.com/ongresinc/docker-junit-extension): allow start / stop docker containers before / after a test or reusing them between test executions; support mount resources inside docker containers; allow to run commands inside containers and / or to run containers from inside tests (requires JDK 8+).
-- [Elementary](https://github.com/Pante/elementary): A suite of JUnit 5 extensions that provides a real annotation processing environment during testing.
+- [Elementary](https://github.com/Pante/elementary): A suite of JUnit Jupiter extensions that provides a real annotation processing environment during testing.
 - [Fakegen](https://github.com/DennisRippinger/fakegen): A test library to fill an object graph with random data
 - [GreenMail](https://github.com/rosolko/greenmail-junit5): JUnit Jupiter support for [GreenMail](http://www.icegreen.com/greenmail/)
-- [grpc-test](https://github.com/asarkar/grpc-test): Includes a JUnit 5 Extension that can automatically release gRPC resources at the end of the test.
+- [grpc-test](https://github.com/asarkar/grpc-test): Includes a JUnit Jupiter extension that can automatically release gRPC resources at the end of the test.
 - [InlineGherkin](https://github.com/mibutec/InlineGherkinExtension): JUnit Jupiter extension to write gherkin like specification tests in JUnit test methods.
 - [Jersey JUnit](https://github.com/hanleyt/jersey-junit) for testing JAX-RS and Jersey-based applications using the Jersey test framework
 - [Jexter](https://github.com/thundra-io/jexter): A collection of reusable JUnit Jupiter extensions to improve the quality of your tests
@@ -78,7 +78,7 @@ system for performance-testing.
 - [Pact extension](https://github.com/DiUS/pact-jvm/tree/master/pact-jvm-provider-junit5): JUnit Jupiter extension for consumer driven contract testing using [Pact](https://docs.pact.io/)
 - [QuickPerf](https://github.com/quick-perf/quickperf/): quickly evaluate some performance properties
 - [Rerunner-Jupiter](https://github.com/artsok/rerunner-jupiter/): Re-run failed JUnit-Jupiter tests immediately 
-- [rest-assured-extension](https://github.com/JensPiegsa/rest-assured-extension): use REST-assured in JUnit 5 test cases with simple configuration to test your server APIs
+- [rest-assured-extension](https://github.com/JensPiegsa/rest-assured-extension): use REST-assured in JUnit Jupiter test cases with simple configuration to test your server APIs
 - [S3Mock](https://github.com/adobe/S3Mock): JUnit Jupiter Extension for running Adobes S3Mock from Unit Tests.
 - [Samebug](https://github.com/igorstojanovski/SamebugExtension):  JUnit Jupiter extension for [Samebug](https://samebug.io/)
 - [SBT Jupiter Interface](https://github.com/maichler/sbt-jupiter-interface): Implementation of SBT's test interface for JUnit Jupiter
@@ -93,6 +93,6 @@ system for performance-testing.
 - [Unroll Extension for Kotlin](https://github.com/blindpirate/junit5-unroll-extension): provide Spock-like `where` and `@Unroll` support for Kotlin
 - [upREST](https://github.com/selesy/uprest): Verify your REST services
 - [Wiremock](https://github.com/lanwen/wiremock-junit5): Inject ready-to-use WireMock server in test methods
-- [wiremock-extension](https://github.com/JensPiegsa/wiremock-extension): use WireMock in JUnit 5 by annotating test classes and fields (also supports mocking multiple servers and custom configuration)
+- [wiremock-extension](https://github.com/JensPiegsa/wiremock-extension): use WireMock in JUnit Jupiter by annotating test classes and fields (also supports mocking multiple servers and custom configuration)
 - [wiremock-junit-jupiter](https://github.com/sparkmuse/wiremock-junit-jupiter): JUnit Jupiter minimalistic extension to automatically start and inject WireMock servers with a single annotation `@Wiremock`
 - [XWiki Component Mocking](http://dev.xwiki.org/xwiki/bin/view/Community/Testing#HJavaUnitTesting): JUnit Jupiter extension to automatically inject mock components for @Inject fields, and more. See also the [source code](https://github.com/xwiki/xwiki-commons/blob/master/xwiki-commons-tools/xwiki-commons-tool-test/xwiki-commons-tool-test-component/src/main/java/org/xwiki/test/junit5/mockito/MockitoComponentManagerExtension.java).
