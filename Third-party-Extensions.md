@@ -27,6 +27,8 @@ Engine authors may also add a minimal working example to the [junit5-multiple-en
 - [Junit-Reporter](https://github.com/kncept/junit-reporter): HTML report plugin for Gradle or CLI.
 
 ## JUnit Jupiter Extensions
+
+- [ActiveMQ Artemis](https://activemq.apache.org/components/artemis/documentation/latest/unit-testing.html) extensions for JUnit Jupiter which create an embedded ActiveMQ Artemis server, etc.
 - [AEM JUnit Jupiter](http://wcm.io/testing/aem-mock/junit5/apidocs/): JUnit Jupiter extension for [Adobe Experience Manager](https://helpx.adobe.com/experience-manager/using/creating-cq-web-application-uses.html) that allows one to inject `AemContext` parameters in test methods and ensures that the context is set up and torn down properly.
 - [Apache OpenWebBeans CDI 2 Test Support](http://openwebbeans.apache.org/openwebbeans-junit5.html): use CDI SE API with JUnit 5.
 - [Apache Meecrowave Test Support](http://openwebbeans.apache.org/meecrowave/testing/index.html): test your CDI/JAX-RS/JSON-P/JSON-B/Microprofile application very easily.
