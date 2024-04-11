@@ -31,6 +31,15 @@
 - [ ] Edit release description on [GitHub](https://github.com/junit-team/junit5/releases): Link to User Guide and Javadoc for current version
 - [ ] Close milestone in [GitHub issues](https://github.com/junit-team/junit5/milestones)
 - [ ] Drink some beer until release is on Maven central 🍻
+```zsh
+VERSION=5.10.2
+URL=https://repo1.maven.org/maven2/org/junit/jupiter/junit-jupiter-api/$VERSION/junit-jupiter-api-$VERSION.pom
+until curl --output /dev/null --silent --head --fail $URL; do
+    printf '.'
+    sleep 5
+done
+notify-send -u critical -i software-update-available 'Release published'
+```
 - [ ] Update [JBang catalog](https://github.com/junit-team/jbang-catalog/blob/main/jbang-catalog.json)
 - [ ] Push samples release branch and main, if applicable, to GitHub
 - [ ] Tweet about the new release from junitteam
