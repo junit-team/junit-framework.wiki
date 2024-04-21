@@ -9,7 +9,7 @@ This addresses several bugs and results in the following changes in behavior.
 * Methods no longer hide methods from super types unless a given method literally _overrides_ the other method.
   * This applies to non-static as well as static methods (`@BeforeAll`, `@BeforeEach`, `@Test`, etc.).
 * Extensions and `TestEngine`s may have to revise their search algorithms for fields and methods.
-  * See case study in https://github.com/junit-team/junit5/issues/3774) for an example.
+  * See case study in issue [#3774](https://github.com/junit-team/junit5/issues/3774) for an example.
 
 Although the JUnit team recommends the use of the standard search semantics, developers may optionally revert to the legacy semantics via the `junit.platform.reflection.search.useLegacySemantics` JVM system property.
 
