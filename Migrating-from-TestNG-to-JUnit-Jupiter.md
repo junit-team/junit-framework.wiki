@@ -7,6 +7,10 @@
 - Usage of `expectThrows(...)` should be changed to `assertThrows(...)`.
 - Tests that threw `SkipException` should make use of the the `Assumptions` API,
 
+## Automated Migration Support
+
+- [MBoegers/migrate-testngtojupiter-rewrite](https://github.com/MBoegers/migrate-testngtojupiter-rewrite)
+
 ## Example Migrations
 
 - OpenJDK (https://github.com/openjdk/jdk)
