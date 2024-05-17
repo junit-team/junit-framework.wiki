@@ -27,6 +27,7 @@
 - [ ] Sanity check that the generated PDF for the User Guide is not corrupt
 - [ ] Change `version`, `platformVersion`, and `vintageVersion` properties in `gradle.properties` in `main` to new development versions and commit with message "Back to snapshots for further development" or similar
 - [ ] If this is a major release, update the [security policy](https://github.com/junit-team/junit5/blob/main/SECURITY.md) and commit with message "Update security policy to reflect 5.x release" or similar
+- [ ] Create release notes for the subsequent release from the template, if applicable
 - [ ] Push `main` and all tags to GitHub
 - [ ] Edit release description on [GitHub](https://github.com/junit-team/junit5/releases): Link to User Guide and Javadoc for current version
 - [ ] Close milestone in [GitHub issues](https://github.com/junit-team/junit5/milestones)
