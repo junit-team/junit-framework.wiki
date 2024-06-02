@@ -50,6 +50,7 @@ Engine authors may also add a minimal working example to the [junit5-multiple-en
 - [GreenMail](https://github.com/rosolko/greenmail-junit5): JUnit Jupiter support for [GreenMail](http://www.icegreen.com/greenmail/)
 - [grpc-test](https://github.com/asarkar/grpc-test): Includes a JUnit Jupiter extension that can automatically release gRPC resources at the end of the test.
 - [InlineGherkin](https://github.com/mibutec/InlineGherkinExtension): JUnit Jupiter extension to write gherkin like specification tests in JUnit test methods.
+- [instancio-junit](https://www.instancio.org/user-guide/#junit-jupiter-integration): an extension for working with the [Instancio](https://github.com/instancio/instancio) library
 - [Jersey JUnit](https://github.com/hanleyt/jersey-junit) for testing JAX-RS and Jersey-based applications using the Jersey test framework
 - [Jexter](https://github.com/thundra-io/jexter): A collection of reusable JUnit Jupiter extensions to improve the quality of your tests
 - [jFairy](https://github.com/rweisleder/jfairy-junit-extension): Extension for JUnit which provides injection of random data
