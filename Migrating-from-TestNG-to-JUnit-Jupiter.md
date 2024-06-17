@@ -10,6 +10,7 @@
 ## Automated Migration Support
 
 - [MBoegers/migrate-testngtojupiter-rewrite](https://github.com/MBoegers/migrate-testngtojupiter-rewrite)
+- [Philzen/rewrite-recipe-testng-to-junit-jupiter](https://github.com/Philzen/rewrite-recipe-testng-to-junit-jupiter)
 
 ## Example Migrations
 
