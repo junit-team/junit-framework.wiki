@@ -12,7 +12,7 @@
 - [ ] Change release date in Release Notes
 - [ ] Change release date in `README.MD`
 - [ ] Commit with message "Release ${VERSION}"
-- [ ] Execute `./gradlew --no-build-cache clean build publish closeSonatypeStagingRepository`
+- [ ] Execute `./gradlew --no-build-cache --no-configuration-cache clean build publish closeSonatypeStagingRepository`
 - [ ] Sanity check the actual contents of the generated Maven POMs
 - [ ] Update [junit5-samples](https://github.com/junit-team/junit5-samples) to use released version and create a branch for the released version (e.g. `r5.0.0-M1`) by running `java src/Updater.java ${VERSION}`
   - The branch must be the same as for the `junit5` repo; otherwise, links in the User Guide will be broken.
@@ -22,8 +22,8 @@
 - [ ] Release staging repo on [Nexus](https://oss.sonatype.org/)
 - [ ] Tag current commit (e.g. `r5.0.0-M1`)
 - [ ] Publish Javadoc and User Guide to GitHub pages
-  - For GA releases: `./gradlew --no-build-cache -Pdocumentation.replaceCurrentDocs clean gitPublishPush`
-  - For milestones/RCs: `./gradlew --no-build-cache clean gitPublishPush`
+  - For GA releases: `./gradlew --no-build-cache --no-configuration-cache -Pdocumentation.replaceCurrentDocs clean gitPublishPush`
+  - For milestones/RCs: `./gradlew --no-build-cache --no-configuration-cache clean gitPublishPush`
 - [ ] Sanity check that the generated PDF for the User Guide is not corrupt
 - [ ] Change `version`, `platformVersion`, and `vintageVersion` properties in `gradle.properties` in `main` to new development versions and commit with message "Back to snapshots for further development" or similar
 - [ ] If this is a major release, update the [security policy](https://github.com/junit-team/junit5/blob/main/SECURITY.md) and commit with message "Update security policy to reflect 5.x release" or similar
