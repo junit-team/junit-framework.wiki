@@ -17,6 +17,7 @@ Feel free to add your own!
 - [Spek](https://github.com/JetBrains/spek)
 - [Spock](https://spockframework.org/)
 - [TestNG](https://github.com/junit-team/testng-engine)
+- [Verifyica](https://github.com/antublue/verifyica)
 - [Vintage Timeout](https://github.com/snazy/junitvintagetimeout): run JUnit Vintage (JUnit 4) with per-test-class timeouts
 
 Engine authors may also add a minimal working example to the [junit5-multiple-engines](https://github.com/junit-team/junit5-samples/tree/main/junit5-multiple-engines) project.
