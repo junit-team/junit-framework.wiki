@@ -55,6 +55,7 @@ Engine authors may also add a minimal working example to the [junit5-multiple-en
 - [Jexter](https://github.com/thundra-io/jexter): A collection of reusable JUnit Jupiter extensions to improve the quality of your tests
 - [jFairy](https://github.com/rweisleder/jfairy-junit-extension): Extension for JUnit which provides injection of random data
 - [JGiven](https://github.com/TNG/JGiven/tree/master/jgiven-junit5): Behavior-Driven Development in plain Java
+- [Jimfs JUnit Jupiter](https://github.com/scordio/jimfs-junit-jupiter): A JUnit Jupiter `@TempDir` extension based on the in-memory file system [Jimfs](https://github.com/google/jimfs)
 - [JPA Unit](https://github.com/dadrus/jpa-unit): Enables easy testing of JPA entities with an arbitrary JPA provider
 - [json-snapshot](https://json-snapshot.github.io/): A way to implement snapshot testing for POJOs in a similar way to Jest, but compatible with JUnit.
 - [JUnit Extensions](https://glytching.github.io/junit-extensions/): JUnit Jupiter equivalents of some of the common JUnit 4 rules: `ExpectedException`, `TemporaryFolder`, etc.
