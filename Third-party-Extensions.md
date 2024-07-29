@@ -8,7 +8,7 @@ Feel free to add your own!
 - [Cucumber](https://github.com/cucumber/cucumber-jvm/tree/main/cucumber-junit-platform-engine)
 - [Drools Scenario](https://github.com/tisoft/junit-drools-testscenario-engine)
 - [jqwik](http://jqwik.net/)
-- [jovial - clojure junit TestEngine](https://github.com/clojurephant/jovial)
+- [jovial - Clojure JUnit TestEngine](https://github.com/clojurephant/jovial)
 - [Kotest](https://github.com/kotest/kotest)
 - [Mainrunner](https://github.com/sormuras/mainrunner)
 - [ScalaTest](https://github.com/helmethair-co/scalatest-junit-runner)
@@ -67,7 +67,7 @@ system for performance-testing.
 - [Kafka JUnit](https://github.com/salesforce/kafka-junit): Another library for testing with a Kafka broker
 - [Log Spy Kt](https://github.com/buchner/log-spy-kt-extension): A Kotlin-centric, Java-friendly library for unit testing logging in the JVM. 
 - [LogUnit](https://github.com/netmikey/logunit): A Java library for unit-testing logging.
-- [MicroShed Testing](https://microshed.org/microshed-testing/): For writing true-to-production integration tests for JavaEE and MicroProfile applications
+- [MicroShed Testing](https://microshed.org/microshed-testing/): For writing true-to-production integration tests for Java EE and MicroProfile applications
 - [minutest](https://github.com/dmcg/minutest): A Spek-like Kotlin library that separates tests from fixtures and allows both to be defined and manipulated as data.
 - [MockitoExtension](https://github.com/mockito/mockito/blob/release/2.x/subprojects/junit-jupiter/src/main/java/org/mockito/junit/jupiter/MockitoExtension.java): Extension that initializes mocks and handles strict stubbings. This extension is the JUnit Jupiter equivalent of Mockito's `MockitoJUnitRunner` for JUnit 4.
   - Available in the `mockito-junit-jupiter` artifact.
@@ -79,7 +79,7 @@ system for performance-testing.
    - ConfigurationExtension - for automatically setting up configurations for a test and for obtaining references to configurations from within a test.
 - [Pact extension](https://github.com/DiUS/pact-jvm/tree/master/pact-jvm-provider-junit5): JUnit Jupiter extension for consumer driven contract testing using [Pact](https://docs.pact.io/)
 - [QuickPerf](https://github.com/quick-perf/quickperf/): quickly evaluate some performance properties
-- [Rerunner-Jupiter](https://github.com/artsok/rerunner-jupiter/): Re-run failed JUnit-Jupiter tests immediately 
+- [Rerunner-Jupiter](https://github.com/artsok/rerunner-jupiter/): Re-run failed JUnit Jupiter tests immediately 
 - [rest-assured-extension](https://github.com/JensPiegsa/rest-assured-extension): use REST-assured in JUnit Jupiter test cases with simple configuration to test your server APIs
 - [S3Mock](https://github.com/adobe/S3Mock): JUnit Jupiter Extension for running Adobes S3Mock from Unit Tests.
 - [Samebug](https://github.com/igorstojanovski/SamebugExtension):  JUnit Jupiter extension for [Samebug](https://samebug.io/)
@@ -90,11 +90,11 @@ system for performance-testing.
   - Official [SpringExtension](https://docs.spring.io/spring/docs/current/spring-framework-reference/testing.html#testcontext-junit-jupiter-extension) in Spring Framework 5.x
   - Unofficial [SpringExtension](https://github.com/sbrannen/spring-test-junit5) for use with Spring Framework 4.3.x
 - [System.exit()](https://github.com/tginsberg/junit5-system-exit): Test code that calls `System.exit()`
-- [Talend Component Kit](https://talend.github.io/component-runtime/main/1.1.13/index-testing-components.html): test your Studio or Pipeline Designer components/connectors with JUnit 5!
+- [Talend Component Kit](https://talend.github.io/component-runtime/main/1.1.13/index-testing-components.html): test your Studio or Pipeline Designer components/connectors with JUnit Jupiter
 - [Togglz](https://github.com/togglz/togglz): Feature Flags for the Java platform
 - [Unroll Extension for Kotlin](https://github.com/blindpirate/junit5-unroll-extension): provide Spock-like `where` and `@Unroll` support for Kotlin
 - [upREST](https://github.com/selesy/uprest): Verify your REST services
 - [Wiremock](https://github.com/lanwen/wiremock-junit5): Inject ready-to-use WireMock server in test methods
 - [wiremock-extension](https://github.com/JensPiegsa/wiremock-extension): use WireMock in JUnit Jupiter by annotating test classes and fields (also supports mocking multiple servers and custom configuration)
 - [wiremock-junit-jupiter](https://github.com/sparkmuse/wiremock-junit-jupiter): JUnit Jupiter minimalistic extension to automatically start and inject WireMock servers with a single annotation `@Wiremock`
-- [XWiki Component Mocking](http://dev.xwiki.org/xwiki/bin/view/Community/Testing#HJavaUnitTesting): JUnit Jupiter extension to automatically inject mock components for @Inject fields, and more. See also the [source code](https://github.com/xwiki/xwiki-commons/blob/master/xwiki-commons-tools/xwiki-commons-tool-test/xwiki-commons-tool-test-component/src/main/java/org/xwiki/test/junit5/mockito/MockitoComponentManagerExtension.java).
+- [XWiki Component Mocking](http://dev.xwiki.org/xwiki/bin/view/Community/Testing#HJavaUnitTesting): JUnit Jupiter extension to automatically inject mock components for `@Inject` fields, and more. See also the [source code](https://github.com/xwiki/xwiki-commons/blob/master/xwiki-commons-tools/xwiki-commons-tool-test/xwiki-commons-tool-test-component/src/main/java/org/xwiki/test/junit5/mockito/MockitoComponentManagerExtension.java).
