@@ -81,6 +81,7 @@ system for performance-testing.
 - [QuickPerf](https://github.com/quick-perf/quickperf/): quickly evaluate some performance properties
 - [Rerunner-Jupiter](https://github.com/artsok/rerunner-jupiter/): Re-run failed JUnit Jupiter tests immediately 
 - [rest-assured-extension](https://github.com/JensPiegsa/rest-assured-extension): use REST-assured in JUnit Jupiter test cases with simple configuration to test your server APIs
+- [resteasy-junit-extension](https://github.com/resteasy/resteasy-junit-extension): An extension for using the Jakarta REST (JAX-RS) `SeBootstrap` for testing REST endpoints.
 - [S3Mock](https://github.com/adobe/S3Mock): JUnit Jupiter Extension for running Adobes S3Mock from Unit Tests.
 - [Samebug](https://github.com/igorstojanovski/SamebugExtension):  JUnit Jupiter extension for [Samebug](https://samebug.io/)
 - [SBT Jupiter Interface](https://github.com/maichler/sbt-jupiter-interface): Implementation of SBT's test interface for JUnit Jupiter
