@@ -1,7 +1,7 @@
 ## Preparations
 
-- [ ] Release [@API Guardian](https://github.com/apiguardian-team/apiguardian/wiki/Releasing) and change `apiGuardianVersion` in `gradle/libs.versions.toml` accordingly, if necessary.
-- [ ] Release [ota4j](https://github.com/ota4j-team/opentest4j/wiki/Releasing) and change `ota4jVersion` in `gradle/libs.versions.toml` accordingly, if necessary.
+- [ ] Release [@API Guardian](https://github.com/apiguardian-team/apiguardian/wiki/Releasing) and change `apiguardian` version in `gradle/libs.versions.toml` accordingly, if necessary.
+- [ ] Release [ota4j](https://github.com/ota4j-team/opentest4j/wiki/Releasing) and change `opentest4j` version in `gradle/libs.versions.toml` accordingly, if necessary.
 
 ## Release
 
