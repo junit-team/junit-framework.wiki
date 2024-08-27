@@ -90,6 +90,7 @@ system for performance-testing.
 - `SpringExtension` for JUnit Jupiter support in the [Spring Framework](https://spring.io/projects/spring-framework)
   - Official [SpringExtension](https://docs.spring.io/spring/docs/current/spring-framework-reference/testing.html#testcontext-junit-jupiter-extension) in Spring Framework 5.x
   - Unofficial [SpringExtension](https://github.com/sbrannen/spring-test-junit5) for use with Spring Framework 4.3.x
+- [Stdin/Stdout Helper](https://github.com/drop-project-edu/stdin-stdout-junit-helper): Helper for testing stdin/stdout interactions
 - [System.exit()](https://github.com/tginsberg/junit5-system-exit): Test code that calls `System.exit()`
 - [Talend Component Kit](https://talend.github.io/component-runtime/main/1.1.13/index-testing-components.html): test your Studio or Pipeline Designer components/connectors with JUnit Jupiter
 - [Togglz](https://github.com/togglz/togglz): Feature Flags for the Java platform
