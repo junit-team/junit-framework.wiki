@@ -26,6 +26,7 @@
 - [ ] If this is a major release, update the [security policy](https://github.com/junit-team/junit5/blob/main/SECURITY.md) and commit with message "Update security policy to reflect 5.x release" or similar
 - [ ] Create release notes for the subsequent release from the template, if applicable
 - [ ] Push `main` and all tags to GitHub
+  - For patch releases: Include the release notes of the patch release on `main`
 - [ ] Edit release description on [GitHub](https://github.com/junit-team/junit5/releases): Link to User Guide and Javadoc for current version
 - [ ] Close milestone in [GitHub issues](https://github.com/junit-team/junit5/milestones)
 - [ ] Drink some beer until release is on Maven central 🍻
