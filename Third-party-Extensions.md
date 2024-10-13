@@ -65,6 +65,7 @@ system for performance-testing.
 - [Jupiter Parallel Load Extension](https://github.com/authorjapps/zerocode/wiki/JUnit5-Jupiter-Parallel-Load-Extension) - Run JUnit5/Jupiter tests in parallel. This is particularly useful for automated load/stress testing 
 - [Kafka JUnit](https://github.com/charithe/kafka-junit): For testing with a Kafka broker
 - [Kafka JUnit](https://github.com/salesforce/kafka-junit): Another library for testing with a Kafka broker
+- [LazyParams](https://github.com/lazyparams/lazyparams): Parameterization solution that enables a regular JUnit test to make itself parameterized by introducing parameters in midair during the test execution
 - [Log Spy Kt](https://github.com/buchner/log-spy-kt-extension): A Kotlin-centric, Java-friendly library for unit testing logging in the JVM. 
 - [LogUnit](https://github.com/netmikey/logunit): A Java library for unit-testing logging.
 - [MicroShed Testing](https://microshed.org/microshed-testing/): For writing true-to-production integration tests for Java EE and MicroProfile applications
