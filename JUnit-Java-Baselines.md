@@ -25,6 +25,13 @@ There was no feature introduced in Java 9 to 23 that would have changed how user
 
 Will there be such a major feature in future?
 
+## No need to leave 8
+
+Some interesting Java features were either backported to Java 8 or 
+
+- JFR was backported
+- `record` behave as normal classes
+
 ## Multi-Release JAR
 
 JUnit 5 uses the multi-release JAR technique to support Java 9+ features:
@@ -32,6 +39,9 @@ JUnit 5 uses the multi-release JAR technique to support Java 9+ features:
 - Java Modules
 - Console API
 - Virtual Threads
+
+JUnit 5 is built with JDK 21 using `javac`'s `--release 8` option.
+Self-tests can be written using Java 21 API.
 
 ## JUnit as a Platform
 
