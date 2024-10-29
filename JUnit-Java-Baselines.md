@@ -1,6 +1,8 @@
 # JUnit Java Baselines
 
-All JUnit releases are usable on the latest-and-greatest (read: tip) Java release, which is [JDK 23.0.1](https://jdk.java.net/23/) as of today.
+JUnit 5 is developed using a trunk-based model: new features and bug fixes are happing at https://github.com/junit-team/junit5/commits/main/ (the tip) with only critical fixes are backported to older 5.x branches (tails).
+
+All major JUnit releases are usable on the latest-and-greatest (read: tip) Java release, which is [JDK 23.0.1](https://jdk.java.net/23/) as of today.
 This is due to JUnit's authors strived to use only supported API of Java when implementing features.
 Combined with Java's excellent backward and forward compatibility users of JUnit seldom care about JUnit's Java base line version.
 For example, test code compiled with Java 5 and using JUnit 3 API can still be run on Java 24 Early Access without changing a thing.
