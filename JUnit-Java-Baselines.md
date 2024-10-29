@@ -1,6 +1,6 @@
 # JUnit Java Baselines
 
-JUnit 5 is developed using a trunk-based model: new features and bug fixes are happing at https://github.com/junit-team/junit5/commits/main/ (the tip) with only critical fixes are backported to older 5.x branches (tails).
+JUnit 5 is developed using a trunk-based model: new features and bug fixes are happening at https://github.com/junit-team/junit5/commits/main/ (the tip) with only critical fixes are backported to older 5.x branches (tails).
 
 All major JUnit releases are usable on the latest-and-greatest (read: tip) Java release, which is [JDK 23.0.1](https://jdk.java.net/23/) as of today.
 This is due to JUnit's authors strived to use only supported API of Java when implementing features.
