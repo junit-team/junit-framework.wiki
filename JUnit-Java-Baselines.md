@@ -21,24 +21,24 @@ A Java feature that impacts how users write tests:
 - [Annotations](https://docs.oracle.com/javase/specs/jls/se6/html/interfaces.html#9.7)
 - [Lambda Expressions](https://docs.oracle.com/javase/specs/jls/se8/html/jls-15.html#jls-15.27)
 
-There was no feature introduced in Java 9 to 23 that would have changed how users write tests.
+There was no standalone/major feature introduced in Java 9 to 23 that would have changed how users write tests.
 
 Will there be such a major feature in future?
 
+Will there be an amount of accumulated "minor" features that would users want to use?
+
 ## No need to leave 8
 
-Some interesting Java features were either backported to Java 8 or 
+Some interesting Java features were either backported to Java 8 by OpenJDK or they blend-in naturally.
 
 - JFR was backported
 - `record` behave as normal classes
 
-## Multi-Release JAR
+For a small subset of features JUnit 5 uses the multi-release JAR technique to support Java 9+ features:
 
-JUnit 5 uses the multi-release JAR technique to support Java 9+ features:
-
-- Java Modules
-- Console API
-- Virtual Threads
+- Java Modules - Java 9 - 1st class `module-info` support, `--select-module`, and `--scan-modules`
+- Console API - Java 17 - default charset retrieval
+- Virtual Threads - Java 21 - _WIP_
 
 JUnit 5 is built with JDK 21 using `javac`'s `--release 8` option.
 Self-tests can be written using Java 21 API.
