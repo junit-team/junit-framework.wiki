@@ -2,6 +2,9 @@
 
 If you're using [GraalVM's Native Build Tools](https://graalvm.github.io/native-build-tools/) in a version prior to 0.11.0, you will need to adjust your build to include the following classes with `--initialize-at-build-time`:
 
+> [!IMPORTANT]  
+> The steps below are _not_ necessary if you're using version 0.11.0 of Native Build Tools or later.
+
 * `org.junit.jupiter.api.DisplayNameGenerator$IndicativeSentences`
 * `org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor$ClassInfo`
 * `org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor$LifecycleMethods`
@@ -22,6 +25,10 @@ If you're using [GraalVM's Native Build Tools](https://graalvm.github.io/native-
 ### Gradle
 
 ```kotlin
+plugins {
+	id("org.graalvm.buildtools.native") version "0.10.6"
+}
+
 val initializeAtBuildTime = listOf(
 	"org.junit.jupiter.api.DisplayNameGenerator\$IndicativeSentences",
 	"org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor\$ClassInfo",
@@ -56,7 +63,7 @@ graalvmNative {
 <plugin>
   <groupId>org.graalvm.buildtools</groupId>
   <artifactId>native-maven-plugin</artifactId>
-  <version>${native.maven.plugin.version}</version>
+  <version>0.10.6</version>
   <extensions>true</extensions>
   <executions>
     <execution>
