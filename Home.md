@@ -6,7 +6,7 @@ This wiki documents the ongoing development efforts for _JUnit 5_.
 
 ----
 
-* [Upgrading to JUnit 5.11](Upgrading-to-JUnit-5.11)
+* [Upgrade Instructions](Upgrade-instructions)
 * [Third-party Extensions](Third-party-Extensions)
 * [How-tos](How-tos)
 * [Videos](Videos)
