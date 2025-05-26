@@ -14,12 +14,10 @@ If you're using [GraalVM's Native Build Tools](https://graalvm.github.io/native-
 * `org.junit.jupiter.engine.descriptor.ExclusiveResourceCollector$1`
 * `org.junit.jupiter.engine.descriptor.MethodBasedTestDescriptor$MethodInfo`
 * `org.junit.jupiter.engine.discovery.ClassSelectorResolver$DummyClassTemplateInvocationContext`
-* `org.junit.platform.commons.util.KotlinReflectionUtils`
 * `org.junit.platform.engine.support.store.NamespacedHierarchicalStore$EvaluatedValue`
 * `org.junit.platform.launcher.core.DiscoveryIssueNotifier`
 * `org.junit.platform.launcher.core.HierarchicalOutputDirectoryProvider`
 * `org.junit.platform.launcher.core.LauncherDiscoveryResult$EngineResultInfo`
-* `org.junit.platform.launcher.core.LauncherPhase`
 * `org.junit.platform.suite.engine.SuiteTestDescriptor$LifecycleMethods`
 
 ### Gradle
@@ -39,12 +37,10 @@ val initializeAtBuildTime = listOf(
 	"org.junit.jupiter.engine.descriptor.ExclusiveResourceCollector\$1",
 	"org.junit.jupiter.engine.descriptor.MethodBasedTestDescriptor\$MethodInfo",
 	"org.junit.jupiter.engine.discovery.ClassSelectorResolver\$DummyClassTemplateInvocationContext",
-	"org.junit.platform.commons.util.KotlinReflectionUtils",
 	"org.junit.platform.engine.support.store.NamespacedHierarchicalStore\$EvaluatedValue",
 	"org.junit.platform.launcher.core.DiscoveryIssueNotifier",
 	"org.junit.platform.launcher.core.HierarchicalOutputDirectoryProvider",
 	"org.junit.platform.launcher.core.LauncherDiscoveryResult\$EngineResultInfo",
-	"org.junit.platform.launcher.core.LauncherPhase",
 	"org.junit.platform.suite.engine.SuiteTestDescriptor\$LifecycleMethods",
 )
 
@@ -83,12 +79,10 @@ graalvmNative {
           <buildArg>--initialize-at-build-time=org.junit.jupiter.engine.descriptor.ExclusiveResourceCollector$1</buildArg>
           <buildArg>--initialize-at-build-time=org.junit.jupiter.engine.descriptor.MethodBasedTestDescriptor$MethodInfo</buildArg>
           <buildArg>--initialize-at-build-time=org.junit.jupiter.engine.discovery.ClassSelectorResolver$DummyClassTemplateInvocationContext</buildArg>
-          <buildArg>--initialize-at-build-time=org.junit.platform.commons.util.KotlinReflectionUtils</buildArg>
           <buildArg>--initialize-at-build-time=org.junit.platform.engine.support.store.NamespacedHierarchicalStore$EvaluatedValue</buildArg>
           <buildArg>--initialize-at-build-time=org.junit.platform.launcher.core.DiscoveryIssueNotifier</buildArg>
           <buildArg>--initialize-at-build-time=org.junit.platform.launcher.core.HierarchicalOutputDirectoryProvider</buildArg>
           <buildArg>--initialize-at-build-time=org.junit.platform.launcher.core.LauncherDiscoveryResult$EngineResultInfo</buildArg>
-          <buildArg>--initialize-at-build-time=org.junit.platform.launcher.core.LauncherPhase</buildArg>
           <buildArg>--initialize-at-build-time=org.junit.platform.suite.engine.SuiteTestDescriptor$LifecycleMethods</buildArg>
         </buildArgs>
       </configuration>
