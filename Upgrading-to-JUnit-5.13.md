@@ -1,6 +1,6 @@
 ## GraalVM Native Build Tools
 
-If you're using GraalVM's Native Build Tools in a version prior to 0.11.0, you will need to adjust your build to include the following classes with `--initialize-at-build-time`:
+If you're using [GraalVM's Native Build Tools](https://graalvm.github.io/native-build-tools/) in a version prior to 0.11.0, you will need to adjust your build to include the following classes with `--initialize-at-build-time`:
 
 * `org.junit.jupiter.api.DisplayNameGenerator$IndicativeSentences`
 * `org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor$ClassInfo`
