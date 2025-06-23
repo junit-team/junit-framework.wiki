@@ -2,7 +2,7 @@
 
 This wiki documents the ongoing development efforts for _JUnit_.
 
-**Please refer to the [User Guide](https://docs.junit.org/current/user-guide/) and [Javadoc](https://docs.junit.org/current/api/) for details on how to use JUnit.**
+**Please refer to the [User Guide](https://docs.junit.org) and [Javadoc](https://api.junit.org) for details on how to use JUnit.**
 
 ----
 
