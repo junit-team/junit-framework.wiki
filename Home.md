@@ -1,8 +1,8 @@
-# JUnit 5 Wiki
+# JUnit Wiki
 
-This wiki documents the ongoing development efforts for _JUnit 5_.
+This wiki documents the ongoing development efforts for _JUnit_.
 
-**Please refer to the [User Guide](http://junit.org/junit5/docs/current/user-guide/) and [Javadoc](http://junit.org/junit5/docs/current/api/) for details on how to use JUnit 5.**
+**Please refer to the [User Guide](https://docs.junit.org/current/user-guide/) and [Javadoc](http://docs.junit.org/current/api/) for details on how to use JUnit.**
 
 ----
 
