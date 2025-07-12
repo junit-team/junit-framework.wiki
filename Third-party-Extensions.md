@@ -19,7 +19,7 @@ Feel free to add your own!
 - [Verifyica](https://github.com/verifyica-team/verifyica): parameterized class / scenario / integration testing test engine
 - [Vintage Timeout](https://github.com/snazy/junitvintagetimeout): run JUnit Vintage (JUnit 4) with per-test-class timeouts
 
-Engine authors may also add a minimal working example to the [junit5-multiple-engines](https://github.com/junit-team/junit5-samples/tree/main/junit5-multiple-engines) project.
+Engine authors may also add a minimal working example to the [junit-multiple-engines](https://github.com/junit-team/junit5-samples/tree/main/junit-multiple-engines) project.
 
 ## JUnit Platform Build Support
 
