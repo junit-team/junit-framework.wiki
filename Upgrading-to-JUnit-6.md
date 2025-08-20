@@ -29,6 +29,23 @@ To check nullability during your build, we recommend using [Error Prone](https:/
 Due to the adoption of JSpecify, the `ExtensionContext.Store` API was revised.
 Jupiter extension implementations should be changed to call the new `computeIfAbsent` family of methods rather than the now deprecated `computeIfAbsent` ones.
 
+
+#### 5.x.y
+
+```java
+store.getOrComputeIfAbsent(MyType.class);                             // <1> returns MyType
+store.getOrComputeIfAbsent("key", key -> new MyType());               // <2> returns @Nullable Object
+store.getOrComputeIfAbsent("key", key -> new MyType(), MyType.class); // <3> returns @Nullable MyType
+```
+
+#### 6.0.0
+
+```java
+store.computeIfAbsent(MyType.class);                             // <1> returns MyType
+store.computeIfAbsent("key", key -> new MyType());               // <2> returns Object
+store.computeIfAbsent("key", key -> new MyType(), MyType.class); // <3> returns MyType
+```
+
 ## JUnit Platform
 
 In order to support [cancellation of a running test execution](https://docs.junit.org/6.0.0-RC1/user-guide/#launcher-api-launcher-cancellation), the existing `execute` methods of the `Launcher` API have been deprecated in favor of the new `execute(LauncherExecutionRequest)` method.
