@@ -72,21 +72,34 @@ launcher.execute(LauncherExecutionRequestBuilder.request(testPlan)
 #### 5.x.y
 
 ```java
-LauncherDiscoveryRequest request = LauncherDiscoveryRequestBuilder.request()
+LauncherDiscoveryRequest discoveryRequest = LauncherDiscoveryRequestBuilder.request()
     .selectors(...)
     .filters(...)
     .build();
-launcher.execute(request, testExecutionListener1, ..., testExecutionListenerN);
+launcher.execute(discoveryRequest, testExecutionListener1, ..., testExecutionListenerN);
 ```
 
 #### 6.0.0
 
 ```java
-LauncherExecutionRequest request = LauncherDiscoveryRequestBuilder.request()
+LauncherDiscoveryRequest discoveryRequest = LauncherDiscoveryRequestBuilder.request()
+    .selectors(...)
+    .filters(...)
+    .build();
+LauncherExecutionRequest executionRequest = LauncherExecutionRequestBuilder.request(discoveryRequest)
+    .listeners(testExecutionListener1, ..., testExecutionListenerN)
+    .build()
+launcher.execute(executionRequest);
+```
+
+or
+
+```java
+LauncherExecutionRequest executionRequest = LauncherDiscoveryRequestBuilder.request()
     .selectors(...)
     .filters(...)
     .forExecution()
     .listeners(testExecutionListener1, ..., testExecutionListenerN)
     .build();
-launcher.execute(request);
+launcher.execute(executionRequest);
 ```
