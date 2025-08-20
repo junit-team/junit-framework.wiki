@@ -8,6 +8,15 @@ Migrating from JUnit 5.x.y to 6.0.0 should be much easier than migrating from 4.
 Only APIs that have been deprecated for more than X have been deleted.
 All other APIs continue to be supported, making version 6.0.0 a drop-in replacement in most cases.
 
+## New Baselines
+
+JUnit 6.0.0 increases the following baselines:
+
+- Java 17 (was 8)
+- Kotlin 2.2 (was 1.6)
+
+Therefore, if your project uses earlier versions of Java and/or Kotlin, you should first switch to Java 17 or later and/or Kotlin 2.2 or later.
+
 ## New Versioning Scheme
 
 To simplify dependency management, all modules of JUnit Platform, Jupiter, and Vintage now use the same version number: `6.0.0`.
@@ -18,15 +27,6 @@ See the [User Guide](https://docs.junit.org/6.0.0-RC1/user-guide/#dependency-met
 - `junit-platform-jfr` (now included in `junit-platform-launcher`, see [User Guide](https://docs.junit.org/6.0.0-RC1/user-guide/#running-tests-listeners-flight-recorder))
 - `junit-platform-runner` (without replacement)
 - `junit-platform-suite-commons` (now integrated into `junit-platform-suite`)
-
-## New Baselines
-
-JUnit 6.0.0 increases the following baselines:
-
-- Java 17 (was 8)
-- Kotlin 2.2 (was 1.6)
-
-Therefore, if your project uses earlier versions of Java and/or Kotlin, you should first switch to Java 17 or later and/or Kotlin 2.2 or later.
 
 ## Null Safety
 
