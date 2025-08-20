@@ -28,6 +28,10 @@ See the [User Guide](https://docs.junit.org/6.0.0-RC1/user-guide/#dependency-met
 - `junit-platform-runner` (without replacement)
 - `junit-platform-suite-commons` (now integrated into `junit-platform-suite`)
 
+## Removed APIs
+
+Please refer to the [release notes](https://docs.junit.org/6.0.0-RC1/release-notes) for a list of all removed APIs.
+
 ## Null Safety
 
 Starting with version 6.0.0, JUnit has adopted [JSpecify](https://jspecify.dev/).
