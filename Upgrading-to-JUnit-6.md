@@ -27,7 +27,7 @@ To check nullability during your build, we recommend using [Error Prone](https:/
 ## JUnit Jupiter
 
 Due to the adoption of JSpecify, the `ExtensionContext.Store` API was revised.
-Jupiter extension implementations should be changed to call the new `computeIfAbsent` family of methods rather than the now deprecated `computeIfAbsent` ones.
+Jupiter extension implementations should be changed to call the new `computeIfAbsent` family of methods rather than the now deprecated `getOrComputeIfAbsent` ones.
 
 
 #### 5.x.y
