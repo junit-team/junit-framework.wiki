@@ -13,6 +13,12 @@ All other APIs continue to be supported, making version 6.0.0 a drop-in replacem
 To simplify dependency management, all modules of JUnit Platform, Jupiter, and Vintage now use the same version number: `6.0.0`.
 See the [User Guide](https://docs.junit.org/6.0.0-RC1/user-guide/#dependency-metadata) for a list of all artifacts.
 
+## Removed Modules
+
+- `junit-platform-jfr` (now included in `junit-platform-launcher`, see [User Guide](https://docs.junit.org/6.0.0-RC1/user-guide/#running-tests-listeners-flight-recorder))
+- `junit-platform-runner` (without replacement)
+- `junit-platform-suite-commons` (now integrated into `junit-platform-suite`)
+
 ## New Baselines
 
 JUnit 6.0.0 increases the following baselines:
