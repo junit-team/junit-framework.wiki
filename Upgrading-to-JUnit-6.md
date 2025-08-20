@@ -31,7 +31,8 @@ Jupiter extension implementations should be changed to call the new `computeIfAb
 
 ## JUnit Platform
 
-In order to support [cancellation of a running test execution](https://docs.junit.org/6.0.0-RC1/user-guide/#launcher-api-launcher-cancellation), the existing `execute` methods of the `Launcher` API have been deprecated.
+In order to support [cancellation of a running test execution](https://docs.junit.org/6.0.0-RC1/user-guide/#launcher-api-launcher-cancellation), the existing `execute` methods of the `Launcher` API have been deprecated in favor of the new `execute(LauncherExecutionRequest)` method.
+Please refer to the [User Guide](https://docs.junit.org/6.0.0-RC1/user-guide/#launcher-api-execution) for additional examples.
 
 ### `Launcher.execute(TestPlan, TestExecutionListener...)`
 
