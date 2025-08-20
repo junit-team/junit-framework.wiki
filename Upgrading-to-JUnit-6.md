@@ -8,7 +8,7 @@ Migrating from JUnit 5.x.y to 6.0.0 should be much easier than migrating from 4.
 Only APIs that have been deprecated for more than X have been deleted.
 All other APIs continue to be supported, making version 6.0.0 a drop-in replacement in most cases.
 
-## Baseline Changes
+## New Baselines
 
 JUnit 6.0.0 increases the following baselines:
 
