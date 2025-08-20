@@ -29,13 +29,15 @@ Its annotations are used to mark which of the types used in the API are nullable
 JSpecify is supported in IDEs such as IntelliJ IDEA so you may notice new warnings when programming against JUnit's APIs.
 To check nullability during your build, we recommend using [Error Prone](https://errorprone.info/) and [NullAway](https://github.com/uber/NullAway).
 
-## JUnit Jupiter
+## Replacements for Deprecated APIs
+
+### JUnit Jupiter
 
 Due to the adoption of JSpecify, the `ExtensionContext.Store` API was revised.
 Jupiter extension implementations should be changed to call the new `computeIfAbsent` family of methods rather than the now deprecated `getOrComputeIfAbsent` ones.
 
 
-#### 5.x.y
+##### 5.x.y
 
 ```java
 store.getOrComputeIfAbsent(MyType.class);                             // <1> returns MyType
@@ -43,7 +45,7 @@ store.getOrComputeIfAbsent("key", key -> new MyType());               // <2> ret
 store.getOrComputeIfAbsent("key", key -> new MyType(), MyType.class); // <3> returns @Nullable MyType
 ```
 
-#### 6.0.0
+##### 6.0.0
 
 ```java
 store.computeIfAbsent(MyType.class);                                  // <1> returns MyType
@@ -51,20 +53,20 @@ store.computeIfAbsent("key", key -> new MyType());                    // <2> ret
 store.computeIfAbsent("key", key -> new MyType(), MyType.class);      // <3> returns MyType
 ```
 
-## JUnit Platform
+### JUnit Platform
 
 In order to support [cancellation of a running test execution](https://docs.junit.org/6.0.0-RC1/user-guide/#launcher-api-launcher-cancellation), the existing `execute` methods of the `Launcher` API have been deprecated in favor of the new `execute(LauncherExecutionRequest)` method.
 Please refer to the [User Guide](https://docs.junit.org/6.0.0-RC1/user-guide/#launcher-api-execution) for additional examples.
 
-### `Launcher.execute(TestPlan, TestExecutionListener...)`
+#### `Launcher.execute(TestPlan, TestExecutionListener...)`
 
-#### 5.x.y
+##### 5.x.y
 
 ```java
 launcher.execute(testPlan, testExecutionListener1, ..., testExecutionListenerN);
 ```
 
-#### 6.0.0
+##### 6.0.0
 
 ```java
 launcher.execute(LauncherExecutionRequestBuilder.request(testPlan)
@@ -72,9 +74,9 @@ launcher.execute(LauncherExecutionRequestBuilder.request(testPlan)
     .build());
 ```
 
-### `Launcher.execute(LauncherDiscoveryRequest, TestExecutionListener...)`
+#### `Launcher.execute(LauncherDiscoveryRequest, TestExecutionListener...)`
 
-#### 5.x.y
+##### 5.x.y
 
 ```java
 LauncherDiscoveryRequest discoveryRequest = LauncherDiscoveryRequestBuilder.request()
@@ -84,7 +86,7 @@ LauncherDiscoveryRequest discoveryRequest = LauncherDiscoveryRequestBuilder.requ
 launcher.execute(discoveryRequest, testExecutionListener1, ..., testExecutionListenerN);
 ```
 
-#### 6.0.0
+##### 6.0.0
 
 ```java
 LauncherDiscoveryRequest discoveryRequest = LauncherDiscoveryRequestBuilder.request()
