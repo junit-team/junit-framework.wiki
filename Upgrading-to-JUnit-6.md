@@ -35,13 +35,13 @@ In order to support [cancellation of a running test execution](https://docs.juni
 
 ### `Launcher.execute(TestPlan, TestExecutionListener...)`
 
-#### Before
+#### 5.x.y
 
 ```java
 launcher.execute(testPlan, testExecutionListener1, ..., testExecutionListenerN);
 ```
 
-#### After
+#### 6.0.0
 
 ```java
 launcher.execute(LauncherExecutionRequestBuilder.request(testPlan)
@@ -51,7 +51,7 @@ launcher.execute(LauncherExecutionRequestBuilder.request(testPlan)
 
 ### `Launcher.execute(LauncherDiscoveryRequest, TestExecutionListener...)`
 
-#### Before
+#### 5.x.y
 
 ```java
 LauncherDiscoveryRequest request = LauncherDiscoveryRequestBuilder.request()
@@ -61,7 +61,7 @@ LauncherDiscoveryRequest request = LauncherDiscoveryRequestBuilder.request()
 launcher.execute(request, testExecutionListener1, ..., testExecutionListenerN);
 ```
 
-#### After
+#### 6.0.0
 
 ```java
 LauncherExecutionRequest request = LauncherDiscoveryRequestBuilder.request()
