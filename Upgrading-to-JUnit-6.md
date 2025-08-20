@@ -16,3 +16,59 @@ JUnit 6.0.0 increases the following baselines:
 - Kotlin 2.2 (was 1.6)
 
 Therefore, if your project uses earlier versions of Java and/or Kotlin, you should first switch to Java 17 or later and/or Kotlin 2.2 or later.
+
+## Null Safety
+
+Starting with version 6.0.0, JUnit has adopted [JSpecify](https://jspecify.dev/).
+Its annotations are used to mark which of the types used in the API are nullable.
+JSpecify is supported in IDEs such as IntelliJ IDEA so you may notice new warnings when programming against JUnit's APIs.
+To check nullability during your build, we recommend using [Error Prone](https://errorprone.info/) and [NullAway](https://github.com/uber/NullAway).
+
+## JUnit Jupiter
+
+Due to the adoption of JSpecify, the `ExtensionContext.Store` API was revised.
+Jupiter extension implementations should be changed to call the new `computeIfAbsent` family of methods rather than the now deprecated `computeIfAbsent` ones.
+
+## JUnit Platform
+
+In order to support [cancellation of a running test execution](https://docs.junit.org/6.0.0-RC1/user-guide/#launcher-api-launcher-cancellation), the existing `execute` methods of the `Launcher` API have been deprecated.
+
+### `Launcher.execute(TestPlan, TestExecutionListener...)`
+
+#### Before
+
+```java
+launcher.execute(testPlan, testExecutionListener1, ..., testExecutionListenerN);
+```
+
+#### After
+
+```java
+launcher.execute(LauncherExecutionRequestBuilder.request(testPlan)
+    .listeners(testExecutionListener1, ..., testExecutionListenerN)
+    .build());
+```
+
+### `Launcher.execute(LauncherDiscoveryRequest, TestExecutionListener...)`
+
+#### Before
+
+```java
+LauncherDiscoveryRequest request = LauncherDiscoveryRequestBuilder.request()
+    .selectors(...)
+    .filters(...)
+    .build();
+launcher.execute(request, testExecutionListener1, ..., testExecutionListenerN);
+```
+
+#### After
+
+```java
+LauncherExecutionRequest request = LauncherDiscoveryRequestBuilder.request()
+    .selectors(...)
+    .filters(...)
+    .forExecution()
+    .listeners(testExecutionListener1, ..., testExecutionListenerN)
+    .build();
+launcher.execute(request);
+```
