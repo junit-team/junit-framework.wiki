@@ -41,9 +41,9 @@ store.getOrComputeIfAbsent("key", key -> new MyType(), MyType.class); // <3> ret
 #### 6.0.0
 
 ```java
-store.computeIfAbsent(MyType.class);                             // <1> returns MyType
-store.computeIfAbsent("key", key -> new MyType());               // <2> returns Object
-store.computeIfAbsent("key", key -> new MyType(), MyType.class); // <3> returns MyType
+store.computeIfAbsent(MyType.class);                                  // <1> returns MyType
+store.computeIfAbsent("key", key -> new MyType());                    // <2> returns Object
+store.computeIfAbsent("key", key -> new MyType(), MyType.class);      // <3> returns MyType
 ```
 
 ## JUnit Platform
