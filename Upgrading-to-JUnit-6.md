@@ -11,6 +11,7 @@ All other APIs continue to be supported, making version 6.0.0 a drop-in replacem
 ## New Versioning Scheme
 
 To simplify dependency management, all modules of JUnit Platform, Jupiter, and Vintage now use the same version number: `6.0.0`.
+See the [User Guide](https://docs.junit.org/6.0.0-RC1/user-guide/#dependency-metadata) for a list of all artifacts.
 
 ## New Baselines
 
