@@ -29,7 +29,7 @@ Its annotations are used to mark which of the types used in the API are nullable
 JSpecify is supported in IDEs such as IntelliJ IDEA so you may notice new warnings when programming against JUnit's APIs.
 To check nullability during your build, we recommend using [Error Prone](https://errorprone.info/) and [NullAway](https://github.com/uber/NullAway).
 
-## Replacements for Deprecated APIs
+## Deprecated APIs
 
 ### JUnit Jupiter
 
