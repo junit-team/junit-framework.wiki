@@ -53,3 +53,4 @@ Class [MethodReferenceTestKinds] must declare a single constructor
 - OpenJDK (https://github.com/openjdk/jdk)
   - [Convert virtual thread tests to JUnit](https://github.com/openjdk/jdk/pull/12426)
   - [Use JUnit in lib-test/jdk tests](https://github.com/openjdk/jdk/pull/15131)
+  - [Use JUnit in test/langtools/tools/javac](https://github.com/openjdk/jdk/pull/27046)
