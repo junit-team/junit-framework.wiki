@@ -58,7 +58,7 @@ Engine authors may also add a minimal working example to the [junit-multiple-eng
 - [Jimfs JUnit Jupiter](https://github.com/scordio/jimfs-junit-jupiter): A JUnit Jupiter `@TempDir` extension based on the in-memory file system [Jimfs](https://github.com/google/jimfs)
 - [JPA Unit](https://github.com/dadrus/jpa-unit): Enables easy testing of JPA entities with an arbitrary JPA provider
 - [json-snapshot](https://json-snapshot.github.io/): A way to implement snapshot testing for POJOs in a similar way to Jest, but compatible with JUnit.
-- [JUnit Converters](https://github.com/scordio/junit-converters): Collection of JUnit Jupiter converters for parameterized classes and tests 
+- [JUnit Converters](https://github.com/scordio/junit-converters): Collection of JUnit Framework converters for parameterized classes and tests
 - [JUnit Extensions](https://glytching.github.io/junit-extensions/): JUnit Jupiter equivalents of some of the common JUnit 4 rules: `ExpectedException`, `TemporaryFolder`, etc.
 - [junit-json-params](http://www.joshka.net/junit-json-params/): Use JSON as a source in parameterized tests
 system for performance-testing.
