@@ -24,7 +24,7 @@ See the [User Guide](https://docs.junit.org/6.0.0-RC3/user-guide/#dependency-met
 
 ## Removed Modules
 
-- `junit-platform-jfr` (now included in `junit-platform-launcher`, see [User Guide](https://docs.junit.org/6.0.0-RC2/user-guide/#running-tests-listeners-flight-recorder))
+- `junit-platform-jfr` (now included in `junit-platform-launcher`, see [User Guide](https://docs.junit.org/6.0.0-RC3/user-guide/#running-tests-listeners-flight-recorder))
 - `junit-platform-runner` (without replacement)
 - `junit-platform-suite-commons` (now integrated into `junit-platform-suite`)
 
