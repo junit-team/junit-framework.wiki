@@ -1,3 +1,7 @@
+## Overview
+
+Among a few bug fixes and improvements, JUnit 5.14 deprecates a few APIs and provides new alternatives. Thus, upgrading from 5.x to 5.14 before going to 6.0 allows getting rid of these deprecations while keeping to the Java 8 baseline.
+
 ## Deprecated APIs
 
 ### JUnit Jupiter
