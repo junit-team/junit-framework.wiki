@@ -21,10 +21,10 @@ The `org.junit.jupiter.params.support.ParameterInfo` type is now deprecated. Ple
 The `OutputDirectoryProvider` interface is now deprecated in favor of the new `OutputDirectoryCreator`. Please change your implementations to call the new APIs that take/return the latter rather than the former:
 
 * `EngineDiscoveryRequest.getOutputDirectoryProvider()` ➡&nbsp;`getOutputDirectoryCreator()`
-* `ExecutionRequest.getOutputDirectoryProvider()` ➡ `getOutputDirectoryCreator()`
-* `TestPlan.getOutputDirectoryProvider()` ➡ `getOutputDirectoryCreator()`
-* `LauncherDiscoveryRequestBuilder.outputDirectoryProvider(OutputDirectoryProvider)` ➡ `outputDirectoryCreator(OutputDirectoryCreator)`
-* `EngineTestKit.Builder.outputDirectoryProvider(OutputDirectoryProvider)` ➡ `outputDirectoryCreator(OutputDirectoryCreator)`
+* `ExecutionRequest.getOutputDirectoryProvider()` ➡&nbsp;`getOutputDirectoryCreator()`
+* `TestPlan.getOutputDirectoryProvider()` ➡&nbsp;`getOutputDirectoryCreator()`
+* `LauncherDiscoveryRequestBuilder.outputDirectoryProvider(OutputDirectoryProvider)` ➡&nbsp;`outputDirectoryCreator(OutputDirectoryCreator)`
+* `EngineTestKit.Builder.outputDirectoryProvider(OutputDirectoryProvider)` ➡&nbsp;`outputDirectoryCreator(OutputDirectoryCreator)`
 
 #### Resource
 
@@ -34,8 +34,8 @@ Calls to `Resource`-related methods on `ReflectionSupport` should be changed to 
 
 Resource-aware test engines should switch to the following APIs:
 
-* `EngineDiscoveryRequestResolver.Builder.addResourceContainerSelectorResolver(Predicate)` ➡ `addResourceContainerSelectorResolver(ResourceFilter)`
-* `ClasspathResourceSelector.getClasspathResources()` ➡ `getResources()`
+* `EngineDiscoveryRequestResolver.Builder.addResourceContainerSelectorResolver(Predicate)` ➡&nbsp;`addResourceContainerSelectorResolver(ResourceFilter)`
+* `ClasspathResourceSelector.getClasspathResources()` ➡&nbsp;`getResources()`
 
 Implementations of `ClasspathScanner` should remove the following methods:
 
