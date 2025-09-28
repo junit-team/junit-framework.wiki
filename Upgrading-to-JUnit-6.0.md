@@ -1,7 +1,5 @@
 _This page provides guidance on upgrading from JUnit 5.x.y to 6.0.0_
 
-This is currently a work in progress.
-
 ## Overview
 
 Migrating from JUnit 5.x.y to 6.0.0 should be much easier than migrating from 4.x to 5.x.
