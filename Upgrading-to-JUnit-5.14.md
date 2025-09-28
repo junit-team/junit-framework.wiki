@@ -20,7 +20,7 @@ The `org.junit.jupiter.params.support.ParameterInfo` type is now deprecated. Ple
 
 The `OutputDirectoryProvider` interface is now deprecated in favor of the new `OutputDirectoryCreator`. Please change your implementations to call the new APIs that take/return the latter rather than the former:
 
-* `EngineDiscoveryRequest.getOutputDirectoryProvider()` ➡ `getOutputDirectoryCreator()`
+* `EngineDiscoveryRequest.getOutputDirectoryProvider()` ➡&nbsp;`getOutputDirectoryCreator()`
 * `ExecutionRequest.getOutputDirectoryProvider()` ➡ `getOutputDirectoryCreator()`
 * `TestPlan.getOutputDirectoryProvider()` ➡ `getOutputDirectoryCreator()`
 * `LauncherDiscoveryRequestBuilder.outputDirectoryProvider(OutputDirectoryProvider)` ➡ `outputDirectoryCreator(OutputDirectoryCreator)`
