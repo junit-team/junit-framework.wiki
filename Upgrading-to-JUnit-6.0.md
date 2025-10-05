@@ -18,17 +18,17 @@ Therefore, if your project uses earlier versions of Java and/or Kotlin, you shou
 ## New Versioning Scheme
 
 To simplify dependency management, all modules of JUnit Platform, Jupiter, and Vintage now use the same version number: `6.0.0`.
-See the [User Guide](https://docs.junit.org/6.0.0-RC3/user-guide/#dependency-metadata) for a list of all artifacts.
+See the [User Guide](https://docs.junit.org/6.0.0/user-guide/#dependency-metadata) for a list of all artifacts.
 
 ## Removed Modules
 
-- `junit-platform-jfr` (now included in `junit-platform-launcher`, see [User Guide](https://docs.junit.org/6.0.0-RC3/user-guide/#running-tests-listeners-flight-recorder))
+- `junit-platform-jfr` (now included in `junit-platform-launcher`, see [User Guide](https://docs.junit.org/6.0.0/user-guide/#running-tests-listeners-flight-recorder))
 - `junit-platform-runner` (without replacement)
 - `junit-platform-suite-commons` (now integrated into `junit-platform-suite`)
 
 ## Removed APIs
 
-Please refer to the [release notes](https://docs.junit.org/6.0.0-RC3/release-notes) for a list of all removed APIs.
+Please refer to the [release notes](https://docs.junit.org/6.0.0/release-notes) for a list of all removed APIs.
 
 ## Null Safety
 
