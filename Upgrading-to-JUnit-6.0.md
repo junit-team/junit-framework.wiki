@@ -47,7 +47,7 @@ Due to the baseline change from Java 8 to 17, some usages of Jupiter's JRE-relat
 
 For example, if a test class or method is annotated with `@EnabledOnJre(JRE.JAVA_8)`, it is now always skipped. Similarly, if a `@DisabledOnJre(JRE.JAVA_8)` annotation is present, it is never skipped. In both cases, the annotation should be removed.
 
-Since 17 is now the default, using one of the range-based annotations with 17 as the minimum version will now fail (as it did previously when using 8 as minimum). For example, `@EnabledForJreRange(minVersion = 17)` is redundant and should be removed, `@EnabledForJreRange(minVersion = 17, maxVersion = 21)` should be changed to `@EnabledForJreRange(maxVersion = 21)`.
+Since 17 is now the default, using one of the range-based annotations with 17 as the minimum version will now fail (as it did previously when using 8 as minimum). For example, `@EnabledForJreRange(minVersion = 17)` is redundant and should be removed.
 
 #### Extensions
 
