@@ -11,7 +11,7 @@ All other APIs continue to be supported, making version 6.0.0 a drop-in replacem
 JUnit 6.0.0 increases the following baselines:
 
 - Java 17 (was 8)
-- Kotlin 2.2 (was 1.6)
+- Kotlin 2.1 (was 1.6)
 
 Therefore, if your project uses earlier versions of Java and/or Kotlin, you should first switch to Java 17 or later and/or Kotlin 2.2 or later.
 
