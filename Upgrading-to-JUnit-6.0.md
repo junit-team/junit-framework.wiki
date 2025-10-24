@@ -43,7 +43,7 @@ To check nullability during your build, we recommend using [Error Prone](https:/
 
 #### Execution Conditions
 
-Due to the baseline change from Java 8 to 17, some usages of Jupiter's JRE-related conditional execution annotations (`@EnabledOnJre`, `@DisabledOnJre`, `@EnabledForJreRange`, or `@DisabledForJreRange`) are redundant or even invalid after upgrading to 6.0. Moreover, the `JRE.JAVA_8` to `JRE.JAVA_16` enum constants are now deprecated since JUnit requires Java 17 or later.
+Due to the baseline change from Java 8 to 17, some usages of Jupiter's JRE-related conditional execution annotations (`@EnabledOnJre`, `@DisabledOnJre`, `@EnabledForJreRange`, or `@DisabledForJreRange`) are redundant or even invalid after upgrading to 6.0. Moreover, the `JRE.JAVA_8` to `JRE.JAVA_16` enum constants have been deprecated.
 
 For example, if a test class or method is annotated with `@EnabledOnJre(JRE.JAVA_8)`, it is now always skipped. Similarly, if a `@DisabledOnJre(JRE.JAVA_8)` annotation is present, it is never skipped. In both cases, the annotation should be removed; in the former case along with the test class/method.
 
