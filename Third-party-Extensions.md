@@ -1,6 +1,6 @@
 On this page, the JUnit community collects a list of third-party test engines and extensions.
 
-Feel free to add your own!
+To add your own, please [raise an issue](https://github.com/junit-team/junit-framework/issues/new/choose).
 
 ## JUnit Platform Test Engines
 
