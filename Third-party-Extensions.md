@@ -99,6 +99,7 @@ system for performance-testing.
 - [Togglz](https://github.com/togglz/togglz): Feature Flags for the Java platform
 - [Unroll Extension for Kotlin](https://github.com/blindpirate/junit5-unroll-extension): provide Spock-like `where` and `@Unroll` support for Kotlin
 - [upREST](https://github.com/selesy/uprest): Verify your REST services
+- [Variist](https://github.com/tegonal/variist)
 - [Wiremock](https://github.com/lanwen/wiremock-junit5): Inject ready-to-use WireMock server in test methods
 - [wiremock-extension](https://github.com/JensPiegsa/wiremock-extension): use WireMock in JUnit Jupiter by annotating test classes and fields (also supports mocking multiple servers and custom configuration)
 - [wiremock-junit-jupiter](https://github.com/sparkmuse/wiremock-junit-jupiter): JUnit Jupiter minimalistic extension to automatically start and inject WireMock servers with a single annotation `@Wiremock`
