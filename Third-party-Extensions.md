@@ -5,19 +5,19 @@ To add your own, please [raise an issue](https://github.com/junit-team/junit-fra
 ## JUnit Platform Test Engines
 
 - [Bnd JUnit Platform Tester/Bundle Engine](https://bnd.bndtools.org/chapters/310-testing.html): running JUnit Platform tests in an OSGi environment
-- [Cucumber](https://github.com/cucumber/cucumber-jvm/tree/main/cucumber-junit-platform-engine)
-- [Drools Scenario](https://github.com/tisoft/junit-drools-testscenario-engine)
-- [jqwik](http://jqwik.net/)
-- [jovial - Clojure JUnit TestEngine](https://github.com/clojurephant/jovial)
-- [Kotest](https://github.com/kotest/kotest)
-- [Mainrunner](https://github.com/sormuras/mainrunner)
-- [ScalaTest](https://github.com/helmethair-co/scalatest-junit-runner)
-- [Specsy](http://specsy.org/)
-- [Spek](https://github.com/JetBrains/spek)
-- [Spock](https://spockframework.org/)
-- [TestNG](https://github.com/junit-team/testng-engine)
-- [Verifyica](https://github.com/verifyica-team/verifyica): parameterized class / scenario / integration testing test engine
-- [Vintage Timeout](https://github.com/snazy/junitvintagetimeout): run JUnit Vintage (JUnit 4) with per-test-class timeouts
+- [Cucumber](https://github.com/cucumber/cucumber-jvm/tree/main/cucumber-junit-platform-engine): Use the JUnit Platform to execute Cucumber scenarios.
+- [Drools Scenario](https://github.com/tisoft/junit-drools-testscenario-engine): A JUnit5 test engine capable of running Drools test scenarios.
+- [jqwik](http://jqwik.net/): brings Property-Based Testing to the JVM. 
+- [jovial - Clojure JUnit TestEngine](https://git.sr.ht/~ajoberstar/jovial): JUnit Platform engines for Clojure test frameworks.
+- [Kotest](https://github.com/kotest/kotest): test framework for Kotlin with assertions, property testing and data driven tests.
+- [Mainrunner](https://github.com/sormuras/mainrunner): JUnit Platform Test Engine launching Java programs.
+- [ScalaTest](https://github.com/helmethair-co/scalatest-junit-runner): JUnit Platform engine for ScalaTest tests.
+- [Specsy](http://specsy.org/): Specsy is a BDD-style unit-level testing framework for Scala, Groovy, Java.
+- [Spek](https://github.com/JetBrains/spek): A Test Framework for Kotlin.
+- [Spock](https://spockframework.org/): a testing, specification, and mocking framework for JVM developers.
+- [TestNG](https://github.com/junit-team/testng-engine): Allows executing TestNG tests on the JUnit Platform.
+- [Verifyica](https://github.com/verifyica-team/verifyica): parameterized class / scenario / integration testing test engine.
+- [Vintage Timeout](https://github.com/snazy/junitvintagetimeout): run JUnit Vintage (JUnit 4) with per-test-class timeouts.
 
 Engine authors may also add a minimal working example to the [junit-multiple-engines](https://github.com/junit-team/junit5-samples/tree/main/junit-multiple-engines) project.
 
